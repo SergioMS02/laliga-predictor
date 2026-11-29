@@ -5,7 +5,7 @@ Generado: 2026-11-29 15:30 UTC
 | Fecha | Partido | 1 | X | 2 | Evolución 1 | xG | Marcador más probable | +2.5 | Ambos marcan | Info |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 29/11 18:30 | Celta – Villarreal | 33% | 29% | 38% | ▃▃▃▃▃▃▃▃ 36→33% ▼ | 1.37–1.42 | 1-1 (12%) | 53% | 57% | 🚑 Abdoulaye Faye, Miguel Román, Hugo González, Yoel Lago, Alassane Diatta, Juan Foyth |
-| 29/11 21:00 | Sociedad – Sevilla | 46% | 28% | 26% | ▄▄▄▄▄▄ 49→46% ▼ | 1.86–1.29 | 1-1 (11%) | 61% | 62% | 🚑 Ander Barrenetxea, Álvaro Odriozola, Yangel Herrera, Alfonso González, José Ángel Carmona, Marcão |
+| 29/11 21:00 | Sociedad – Sevilla | 46% | 28% | 26% | ▄▄▄▄▄▄▄ 49→46% ▼ | 1.85–1.30 | 1-1 (11%) | 61% | 62% | 🚑 Ander Barrenetxea, Álvaro Odriozola, Yangel Herrera, Alfonso González, José Ángel Carmona, Marcão |
 | 30/11 21:00 | Espanol – Getafe | 48% | 30% | 22% | ▄▄▄▄▄ 46→48% ▲ | 1.20–0.71 | 1-0 (17%) | 30% | 36% | 🚑 Urko Gonzalez, Kike García, Álex Calatrava, Clemens Riedel, Christantus Uche, Daniel Carvajal? |
 | 02/12 19:00 | Sociedad – Real Madrid | 21% | 23% | 57% | ▂▂▂ 21→21% = | 1.21–2.08 | 1-2 (10%) | 64% | 62% | 🚑 Ander Barrenetxea, Raúl Asencio, Endrick, Rodrygo Goes |
 | 02/12 21:30 | Barcelona – Ath Madrid | 66% | 19% | 16% | ▆▆▆ 65→66% = | 2.46–1.24 | 2-1 (9%) | 71% | 65% | 🚑 Xavi Espart, Roony Bardghji, Ademola Lookman |

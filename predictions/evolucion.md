@@ -1,6 +1,6 @@
 # Evolución de las probabilidades
 
-Actualizado: 2026-11-29 15:30 UTC. Umbral de cambio importante: 4 puntos.
+Actualizado: 2026-11-29 18:30 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Celta – Villarreal (2026-11-29)
 
