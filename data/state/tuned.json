@@ -23,25 +23,25 @@
     "stacker_log_loss": 0.9772107510138927
   },
   "availability": {
-    "attack_coef": 0.129,
-    "defence_coef": 0.2807,
-    "n_matches": 1930,
-    "market_weight_lineup": 0.0,
+    "attack_coef": 0.1252,
+    "defence_coef": 0.2811,
+    "n_matches": 1940,
+    "market_weight_lineup": 0.006,
     "market_weight_eval": {
-      "n": 1930,
+      "n": 1940,
       "previas": {
-        "n": 1930,
-        "w": 0.0,
-        "log_loss_casas": 0.96223,
-        "log_loss_con_once": 0.96223,
-        "log_loss_w1": 0.96342
+        "n": 1940,
+        "w": 0.006,
+        "log_loss_casas": 0.96348,
+        "log_loss_con_once": 0.96348,
+        "log_loss_w1": 0.9646
       },
       "cierre": {
-        "n": 1930,
+        "n": 1940,
         "w": 0.0,
-        "log_loss_casas": 0.96124,
-        "log_loss_con_once": 0.96124,
-        "log_loss_w1": 0.96345
+        "log_loss_casas": 0.96246,
+        "log_loss_con_once": 0.96246,
+        "log_loss_w1": 0.96458
       }
     }
   }

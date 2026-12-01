@@ -28,12 +28,12 @@
   2024,
   2025
  ],
- "updated": "2026-11-24",
+ "updated": "2026-12-01",
  "sin_cuotas": {
-  "n": 2029,
-  "modelo_sin_cuotas": 0.9812,
-  "ratings_mercado": 0.9741,
-  "mezcla": 0.9736,
+  "n": 2039,
+  "modelo_sin_cuotas": 0.9826,
+  "ratings_mercado": 0.9752,
+  "mezcla": 0.9747,
   "w": 0.75
  }
 }
