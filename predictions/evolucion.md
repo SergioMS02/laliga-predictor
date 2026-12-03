@@ -1,44 +1,6 @@
 # Evolución de las probabilidades
 
-Actualizado: 2026-12-02 02:19 UTC. Umbral de cambio importante: 4 puntos.
-
-## Sociedad – Real Madrid (2026-12-02)
-
-1 ▂▂▂▂▂ · X ▂▂▂▂▂ · 2 ▅▅▅▅▆
-
-| Momento (Madrid) | 1 | X | 2 | Alineación |
-|---|---|---|---|---|
-| 25/11 18:11 | 21% | 23% | 56% |  |
-| 27/11 17:38 | 21% | 23% | 56% |  |
-| 28/11 16:29 | 21% | 23% | 57% |  |
-| 30/11 20:06 | 20% | 22% | 58% |  |
-| 02/12 03:19 | 14% | 17% | 69% |  |
-
-**Cambios importantes**
-
-- 02/12 03:19 — Sociedad – Real Madrid: gana Sociedad 20% → 14%
-  - -15.7 pts · Precio de Polymarket: empieza a usarse (14 / 17 / 70 %, 90 % del peso)
-  - -12.5 pts · Cuotas de mercado: primeras cuotas disponibles 5.81/5.19/1.43
-  - +2.9 pts · Modelo: cambio de modelo (stacker → stacker_mercado)
-  - +7.8 pts · Fuerza según las cuotas: cuotas de los partidos ya jugados
-
-## Barcelona – Ath Madrid (2026-12-02)
-
-1 ▆▆▆▆ · X ▂▂▂▂ · 2 ▂▂▂▂
-
-| Momento (Madrid) | 1 | X | 2 | Alineación |
-|---|---|---|---|---|
-| 25/11 18:11 | 65% | 19% | 15% |  |
-| 28/11 16:29 | 65% | 19% | 16% |  |
-| 30/11 20:06 | 66% | 19% | 15% |  |
-| 02/12 03:19 | 71% | 16% | 13% |  |
-
-**Cambios importantes**
-
-- 02/12 03:19 — Barcelona – Ath Madrid: empate 19% → 16%
-  - -8.1 pts · Cuotas de mercado: primeras cuotas disponibles 1.38/5.43/6.24
-  - +1.6 pts · Modelo: cambio de modelo (stacker → stacker_mercado)
-  - +3.7 pts · Fuerza según las cuotas: cuotas de los partidos ya jugados
+Actualizado: 2026-12-03 07:12 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Alaves – Espanol (2026-12-04)
 
@@ -54,13 +16,14 @@ Actualizado: 2026-12-02 02:19 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Santander – La Coruna (2026-12-05)
 
-1 ▄▄▄ · X ▃▂▃ · 2 ▃▃▃
+1 ▄▄▄▄ · X ▃▂▃▃ · 2 ▃▃▃▃
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 28/11 16:29 | 43% | 25% | 32% |  |
 | 30/11 20:06 | 44% | 25% | 31% |  |
 | 02/12 03:19 | 44% | 25% | 31% |  |
+| 03/12 08:12 | 44% | 25% | 31% |  |
 
 ## Vallecano – Levante (2026-12-05)
 
@@ -74,12 +37,13 @@ Actualizado: 2026-12-02 02:19 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Villarreal – Sociedad (2026-12-05)
 
-1 ▅▅ · X ▂▂ · 2 ▂▂
+1 ▅▅▅ · X ▂▂▂ · 2 ▂▂▂
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 28/11 16:29 | 53% | 23% | 24% |  |
 | 30/11 20:06 | 53% | 23% | 24% |  |
+| 03/12 08:12 | 54% | 23% | 24% |  |
 
 ## Barcelona – Celta (2026-12-05)
 
@@ -113,32 +77,35 @@ Actualizado: 2026-12-02 02:19 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Getafe – Valencia (2026-12-06)
 
-1 ▄▄▄ · X ▃▃▃ · 2 ▃▃▃
+1 ▄▄▄▄ · X ▃▃▃▃ · 2 ▃▃▃▃
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 29/11 16:30 | 40% | 32% | 29% |  |
 | 30/11 20:06 | 39% | 32% | 29% |  |
 | 02/12 03:19 | 39% | 32% | 29% |  |
+| 03/12 08:12 | 39% | 32% | 29% |  |
 
 ## Ath Madrid – Betis (2026-12-06)
 
-1 ▅▅▅ · X ▂▂▂ · 2 ▂▂▂
+1 ▅▅▅▅ · X ▂▂▂▂ · 2 ▂▂▂▂
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 29/11 16:30 | 59% | 23% | 19% |  |
 | 30/11 20:06 | 58% | 23% | 19% |  |
 | 02/12 03:19 | 58% | 23% | 19% |  |
+| 03/12 08:12 | 58% | 23% | 19% |  |
 
 ## Sevilla – Malaga (2026-12-07)
 
-1 ▅▅ · X ▂▂ · 2 ▂▂
+1 ▅▅▅ · X ▂▂▂ · 2 ▂▂▂
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 30/11 20:06 | 62% | 23% | 16% |  |
 | 02/12 03:19 | 62% | 23% | 16% |  |
+| 03/12 08:12 | 62% | 23% | 16% |  |
 
 ## Vallecano – Ath Bilbao (2026-12-09)
 
