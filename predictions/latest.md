@@ -1,10 +1,10 @@
 # Predicciones LaLiga
 
-Generado: 2026-12-04 14:48 UTC
+Generado: 2026-12-04 18:41 UTC
 
 | Fecha | Partido | 1 | X | 2 | Evolución 1 | xG | Marcador más probable | +2.5 | Ambos marcan | Info |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 04/12 21:00 | Alaves – Espanol | 52% | 27% | 21% | ▄▄▄▄▄▅ 48→52% ▲ | 1.31–0.94 | 1-1 (14%) | 39% | 45% | 🚑 Facundo Garcés, Hugo Novoa, Mikel Rodríguez, Urko Gonzalez, Kike García, Álex Calatrava |
+| 04/12 21:00 | Alaves – Espanol | 50% | 28% | 22% | ▄▄▄▄▄▅▄ 48→50% ▲ | 1.33–0.94 | 1-1 (13%) | 40% | 45% | 🚑 Facundo Garcés, Hugo Novoa, Mikel Rodríguez, Urko Gonzalez, Kike García, Roger Hinojo |
 | 05/12 14:00 | Santander – La Coruna | 42% | 24% | 34% | ▄▄▄▄▄ 43→42% = | 1.93–1.63 | 1-1 (9%) | 69% | 69% | 🚑 Alvaro Mantilla, Andrés Martín, Maguette Gueye, Pablo García, Noé Carrillo, Bright Ede? |
 | 05/12 16:15 | Vallecano – Levante | 55% | 24% | 22% | ▅▅▅▅ 52→55% ▲ | 1.57–1.04 | 1-1 (13%) | 48% | 52% | 🚑 Luiz Felipe, Augusto Batalla, Sergio Camello, Oriol Rey, Jeremy Toljan, Manu Sánchez |
 | 05/12 18:30 | Villarreal – Sociedad | 55% | 22% | 22% | ▅▅▅▅ 53→55% ▲ | 2.37–1.30 | 2-1 (9%) | 71% | 66% | 🚑 Alassane Diatta, Juan Foyth, Ilias Akhomach, Nathan Saliba, Renato Veiga?, Ander Barrenetxea |

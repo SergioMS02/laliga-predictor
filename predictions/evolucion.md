@@ -1,10 +1,10 @@
 # Evolución de las probabilidades
 
-Actualizado: 2026-12-04 14:48 UTC. Umbral de cambio importante: 4 puntos.
+Actualizado: 2026-12-04 18:41 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Alaves – Espanol (2026-12-04)
 
-1 ▄▄▄▄▄▅ · X ▃▃▃▃▃▃ · 2 ▂▂▂▂▃▂
+1 ▄▄▄▄▄▅▄ · X ▃▃▃▃▃▃▃ · 2 ▂▂▂▂▃▂▂
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -14,6 +14,7 @@ Actualizado: 2026-12-04 14:48 UTC. Umbral de cambio importante: 4 puntos.
 | 30/11 20:06 | 47% | 28% | 25% |  |
 | 02/12 03:19 | 47% | 28% | 25% |  |
 | 04/12 15:48 | 52% | 27% | 21% |  |
+| 04/12 19:41 | 50% | 28% | 22% |  |
 
 **Cambios importantes**
 
