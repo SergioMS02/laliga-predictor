@@ -5,7 +5,7 @@ Generado: 2026-12-05 15:35 UTC
 | Fecha | Partido | 1 | X | 2 | Evolución 1 | xG | Marcador más probable | +2.5 | Ambos marcan | Info |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 05/12 18:30 | Villarreal – Sociedad | 55% | 22% | 23% | ▅▅▅▅▅ 53→55% ▲ | 2.36–1.32 | 2-1 (9%) | 71% | 67% | 🚑 Alassane Diatta, Juan Foyth, Ilias Akhomach, Renato Veiga, Nathan Saliba, Ander Barrenetxea |
-| 05/12 21:00 | Barcelona – Celta | 83% | 11% | 5% | ▇▇▇▇▇ 80→83% ▲ | 2.83–0.88 | 2-0 (10%) | 72% | 55% | 🚑 Lamine Yamal, Xavi Espart, Roony Bardghji, Frenkie de Jong, Miguel Román, Hugo González |
+| 05/12 21:00 | Barcelona – Celta | 84% | 10% | 6% | ▇▇▇▇▇▇ 80→84% ▲ | 2.83–0.88 | 2-0 (10%) | 72% | 55% | 🚑 Lamine Yamal, Xavi Espart, Roony Bardghji, Frenkie de Jong, Miguel Román, Hugo González |
 | 06/12 14:00 | Osasuna – Elche | 45% | 28% | 27% | ▄▄▄▄▄ 49→45% ▼ | 1.42–1.33 | 1-1 (13%) | 52% | 56% | 🚑 Aitor Fernández, Moi Gómez, Abel Bretones, Rockson Yeboah, Yago Santiago, Rubén Sánchez |
 | 06/12 16:15 | Ath Bilbao – Real Madrid | 20% | 23% | 58% | ▃▂▂▂▂ 25→20% ▼ | 1.02–1.76 | 1-1 (12%) | 53% | 53% | 🚑 Gorka Guruzeta, Unai Egiluz, Iñigo Ruiz de Galarreta, Raúl Asencio, Rodrygo Goes |
 | 06/12 18:30 | Getafe – Valencia | 39% | 35% | 26% | ▄▄▄▄▄▄ 40→39% ▼ | 0.96–0.84 | 0-0 (17%) | 27% | 35% | 🚑 Daniel Carvajal, Juanmi Jiménez, Christantus Uche, Sergi Canós, Aliou Dieng, Diego López |

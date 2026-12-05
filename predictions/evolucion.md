@@ -1,6 +1,6 @@
 # Evolución de las probabilidades
 
-Actualizado: 2026-12-05 15:35 UTC. Umbral de cambio importante: 4 puntos.
+Actualizado: 2026-12-05 18:38 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Villarreal – Sociedad (2026-12-05)
 
@@ -16,7 +16,7 @@ Actualizado: 2026-12-05 15:35 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Barcelona – Celta (2026-12-05)
 
-1 ▇▇▇▇▇ · X ▂▂▁▁▁ · 2 ▁▁▁▁▁
+1 ▇▇▇▇▇▇ · X ▂▂▁▁▁▁ · 2 ▁▁▁▁▁▁
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -25,6 +25,7 @@ Actualizado: 2026-12-05 15:35 UTC. Umbral de cambio importante: 4 puntos.
 | 02/12 03:19 | 81% | 12% | 7% |  |
 | 04/12 15:48 | 85% | 9% | 6% |  |
 | 05/12 16:35 | 83% | 11% | 5% |  |
+| 05/12 19:38 | 84% | 10% | 6% |  |
 
 ## Osasuna – Elche (2026-12-06)
 
