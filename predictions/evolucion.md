@@ -1,6 +1,6 @@
 # Evolución de las probabilidades
 
-Actualizado: 2026-12-06 15:38 UTC. Umbral de cambio importante: 4 puntos.
+Actualizado: 2026-12-06 18:30 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Getafe – Valencia (2026-12-06)
 
@@ -18,7 +18,7 @@ Actualizado: 2026-12-06 15:38 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Ath Madrid – Betis (2026-12-06)
 
-1 ▅▅▅▅▅ · X ▂▂▂▂▂ · 2 ▂▂▂▂▂
+1 ▅▅▅▅▅▆ · X ▂▂▂▂▂▂ · 2 ▂▂▂▂▂▂
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -27,6 +27,7 @@ Actualizado: 2026-12-06 15:38 UTC. Umbral de cambio importante: 4 puntos.
 | 02/12 03:19 | 58% | 23% | 19% |  |
 | 03/12 08:12 | 58% | 23% | 19% |  |
 | 04/12 15:48 | 60% | 22% | 18% |  |
+| 06/12 19:30 | 64% | 21% | 15% |  |
 
 ## Sevilla – Malaga (2026-12-07)
 

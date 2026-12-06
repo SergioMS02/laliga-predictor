@@ -5,7 +5,7 @@ Generado: 2026-12-06 15:38 UTC
 | Fecha | Partido | 1 | X | 2 | Evolución 1 | xG | Marcador más probable | +2.5 | Ambos marcan | Info |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 06/12 18:30 | Getafe – Valencia | 38% | 35% | 27% | ▄▄▄▄▄▄▄ 40→38% ▼ | 0.95–0.87 | 0-0 (17%) | 27% | 36% | 🚑 Daniel Carvajal, Djené, Abdel Abqar, Juanmi Jiménez, Kiko Femenía, Christantus Uche |
-| 06/12 21:00 | Ath Madrid – Betis | 60% | 22% | 18% | ▅▅▅▅▅▅ 59→60% ▲ | 1.79–1.02 | 1-1 (11%) | 53% | 54% | 🚑 Ademola Lookman, Giovani Lo Celso |
+| 06/12 21:00 | Ath Madrid – Betis | 64% | 21% | 15% | ▅▅▅▅▅▆ 59→64% ▲ | 1.80–1.02 | 1-1 (11%) | 53% | 54% | 🚑 Ademola Lookman, Giovani Lo Celso |
 | 07/12 21:00 | Sevilla – Malaga | 70% | 18% | 12% | ▅▅▅▆▆▆ 62→70% ▲ | 2.22–0.88 | 2-0 (11%) | 60% | 53% | 🚑 Alfonso González, José Ángel Carmona, Miguel Sierra, Marcão?, Carlos Dotor, Julen Lobete |
 | 09/12 20:00 | Vallecano – Ath Bilbao | 22% | 31% | 47% | ▂▂▂▂ 19→22% ▲ | 1.28–1.09 | 1-1 (14%) | 42% | 48% | ✅ alineaciones |
 | 11/12 21:00 | Elche – Sevilla | 35% | 28% | 37% | ▃▃▃ 35→35% = | 1.53–1.32 | 1-1 (12%) | 54% | 58% | 🚑 Rubén Sánchez, Facundo Buonanotte, Alfonso González, José Ángel Carmona, Miguel Sierra |
