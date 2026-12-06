@@ -1,5 +1,5 @@
 {
- "at": "2026-12-06T02:41+00:00",
+ "at": "2026-12-06T15:39+00:00",
  "sources": {
   "football-data (histórico)": {
    "ok": true,
@@ -46,6 +46,30 @@
   "Wikidata (entrenadores)": {
    "ok": true,
    "rows": 215,
+   "error": null,
+   "note": null
+  },
+  "futbolfantasy (lesionados y sancionados)": {
+   "ok": true,
+   "rows": 82,
+   "error": null,
+   "note": null
+  },
+  "ESPN (alineaciones y árbitro del partido)": {
+   "ok": true,
+   "rows": 13,
+   "error": null,
+   "note": null
+  },
+  "Google News (bajas)": {
+   "ok": true,
+   "rows": null,
+   "error": null,
+   "note": "en reserva: futbolfantasy ha respondido"
+  },
+  "Polymarket (precios de partidos)": {
+   "ok": true,
+   "rows": 14,
    "error": null,
    "note": null
   }
