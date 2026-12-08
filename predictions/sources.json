@@ -1,15 +1,15 @@
 {
- "at": "2026-12-07T19:14+00:00",
+ "at": "2026-12-08T02:55+00:00",
  "sources": {
   "football-data (histórico)": {
    "ok": true,
-   "rows": 8121,
+   "rows": 8131,
    "error": null,
    "note": null
   },
   "football-data (temporada actual)": {
    "ok": true,
-   "rows": 141,
+   "rows": 151,
    "error": null,
    "note": null
   },
@@ -39,37 +39,13 @@
   },
   "Europa y Copa (calendario)": {
    "ok": true,
-   "rows": 1592,
+   "rows": 1593,
    "error": null,
    "note": null
   },
   "Wikidata (entrenadores)": {
    "ok": true,
    "rows": 215,
-   "error": null,
-   "note": null
-  },
-  "futbolfantasy (lesionados y sancionados)": {
-   "ok": true,
-   "rows": 83,
-   "error": null,
-   "note": null
-  },
-  "ESPN (alineaciones y árbitro del partido)": {
-   "ok": true,
-   "rows": 12,
-   "error": null,
-   "note": null
-  },
-  "Google News (bajas)": {
-   "ok": true,
-   "rows": null,
-   "error": null,
-   "note": "en reserva: futbolfantasy ha respondido"
-  },
-  "Polymarket (precios de partidos)": {
-   "ok": true,
-   "rows": 12,
    "error": null,
    "note": null
   }
