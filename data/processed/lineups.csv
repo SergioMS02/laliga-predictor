@@ -90203,52 +90203,6 @@ event_id,date,team,player_id,name,position,starter
 401882778,2026-12-07,Malaga,192430,Einar Galilea,SUB,False
 401882778,2026-12-07,Malaga,270610,Eneko Jauregui,SUB,False
 401882778,2026-12-07,Malaga,3110513,Juani,SUB,False
-401882849,2026-12-09,Vallecano,207834,Emil Audero,G,True
-401882849,2026-12-09,Vallecano,265996,Mujaid Sadick,CD-L,True
-401882849,2026-12-09,Vallecano,140754,Florian Lejeune,CD-R,True
-401882849,2026-12-09,Vallecano,277292,Adrià Pedrosa,LB,True
-401882849,2026-12-09,Vallecano,158151,Iván Balliu,RB,True
-401882849,2026-12-09,Vallecano,294228,Pathé Ciss,CM,True
-401882849,2026-12-09,Vallecano,203711,Unai López,LM,True
-401882849,2026-12-09,Vallecano,264078,Pedro Díaz,RM,True
-401882849,2026-12-09,Vallecano,276652,Sergio Camello,F,True
-401882849,2026-12-09,Vallecano,125200,Álvaro García,LF,True
-401882849,2026-12-09,Vallecano,260740,Jorge de Frutos,RF,True
-401882849,2026-12-09,Vallecano,225637,Luiz Felipe,SUB,False
-401882849,2026-12-09,Vallecano,324505,Fran Pérez,SUB,False
-401882849,2026-12-09,Vallecano,313024,Alexandre Alemão,SUB,False
-401882849,2026-12-09,Vallecano,3128651,Iván Alonso Martín,SUB,False
-401882849,2026-12-09,Vallecano,261403,Marash Kumbulla,SUB,False
-401882849,2026-12-09,Vallecano,3115984,Gnangoro Bouare Samake,SUB,False
-401882849,2026-12-09,Vallecano,264197,Isi Palazón,SUB,False
-401882849,2026-12-09,Vallecano,319231,Jozhua Vertrouwd,SUB,False
-401882849,2026-12-09,Vallecano,192893,Daniel Cárdenas,SUB,False
-401882849,2026-12-09,Vallecano,276847,Randy Nteka,SUB,False
-401882849,2026-12-09,Vallecano,276067,Giorgi Tsitaishvili,SUB,False
-401882849,2026-12-09,Vallecano,264217,Óscar Valentín,SUB,False
-401882849,2026-12-09,Ath Bilbao,222375,Unai Simón,G,True
-401882849,2026-12-09,Ath Bilbao,308254,Aitor Paredes,CD-L,True
-401882849,2026-12-09,Ath Bilbao,217225,Yeray,CD-R,True
-401882849,2026-12-09,Ath Bilbao,133768,Yuri Berchiche,LB,True
-401882849,2026-12-09,Ath Bilbao,300876,Jesús Areso,RB,True
-401882849,2026-12-09,Ath Bilbao,388805,Peio Canales,AM,True
-401882849,2026-12-09,Ath Bilbao,157708,Iñigo Ruiz de Galarreta,LM,True
-401882849,2026-12-09,Ath Bilbao,388803,Beñat Gerenabarrena,RM,True
-401882849,2026-12-09,Ath Bilbao,214412,Iñaki Williams,F,True
-401882849,2026-12-09,Ath Bilbao,209579,Álex Berenguer,AM-L,True
-401882849,2026-12-09,Ath Bilbao,276996,Robert Navarro,AM-R,True
-401882849,2026-12-09,Ath Bilbao,347411,Álex Padilla,SUB,False
-401882849,2026-12-09,Ath Bilbao,323971,Nico Serrano,SUB,False
-401882849,2026-12-09,Ath Bilbao,318785,Beñat Prados,SUB,False
-401882849,2026-12-09,Ath Bilbao,403371,Alejandro Rego,SUB,False
-401882849,2026-12-09,Ath Bilbao,274016,Dani Vivian,SUB,False
-401882849,2026-12-09,Ath Bilbao,231905,Gorka Guruzeta,SUB,False
-401882849,2026-12-09,Ath Bilbao,362572,Hugo Rincón,SUB,False
-401882849,2026-12-09,Ath Bilbao,347033,Álvaro Djaló,SUB,False
-401882849,2026-12-09,Ath Bilbao,422929,Christian Imga,SUB,False
-401882849,2026-12-09,Ath Bilbao,393762,Maroan Sannadi,SUB,False
-401882849,2026-12-09,Ath Bilbao,377792,Mikel Jauregizar,SUB,False
-401882849,2026-12-09,Ath Bilbao,333214,Johaneko Louis Jean,SUB,False
 401882698,2026-12-02,Sociedad,217319,Álex Remiro,G,True
 401882698,2026-12-02,Sociedad,355433,Mamadou Sarr,CD-L,True
 401882698,2026-12-02,Sociedad,366885,Jon Martín,CD-R,True
@@ -90743,3 +90697,49 @@ event_id,date,team,player_id,name,position,starter
 401882784,2026-12-06,Betis,269655,Junior Firpo,SUB,False
 401882784,2026-12-06,Betis,283827,Álvaro Fidalgo,SUB,False
 401882784,2026-12-06,Betis,181530,Diego Llorente,SUB,False
+401882849,2026-12-09,Vallecano,207834,Emil Audero,G,True
+401882849,2026-12-09,Vallecano,265996,Mujaid Sadick,CD-L,True
+401882849,2026-12-09,Vallecano,140754,Florian Lejeune,CD-R,True
+401882849,2026-12-09,Vallecano,277292,Adrià Pedrosa,LB,True
+401882849,2026-12-09,Vallecano,158151,Iván Balliu,RB,True
+401882849,2026-12-09,Vallecano,294228,Pathé Ciss,CM,True
+401882849,2026-12-09,Vallecano,203711,Unai López,LM,True
+401882849,2026-12-09,Vallecano,264078,Pedro Díaz,RM,True
+401882849,2026-12-09,Vallecano,276652,Sergio Camello,F,True
+401882849,2026-12-09,Vallecano,125200,Álvaro García,LF,True
+401882849,2026-12-09,Vallecano,260740,Jorge de Frutos,RF,True
+401882849,2026-12-09,Vallecano,225637,Luiz Felipe,SUB,False
+401882849,2026-12-09,Vallecano,324505,Fran Pérez,SUB,False
+401882849,2026-12-09,Vallecano,313024,Alexandre Alemão,SUB,False
+401882849,2026-12-09,Vallecano,3128651,Iván Alonso Martín,SUB,False
+401882849,2026-12-09,Vallecano,261403,Marash Kumbulla,SUB,False
+401882849,2026-12-09,Vallecano,3115984,Gnangoro Bouare Samake,SUB,False
+401882849,2026-12-09,Vallecano,264197,Isi Palazón,SUB,False
+401882849,2026-12-09,Vallecano,319231,Jozhua Vertrouwd,SUB,False
+401882849,2026-12-09,Vallecano,192893,Daniel Cárdenas,SUB,False
+401882849,2026-12-09,Vallecano,276847,Randy Nteka,SUB,False
+401882849,2026-12-09,Vallecano,276067,Giorgi Tsitaishvili,SUB,False
+401882849,2026-12-09,Vallecano,264217,Óscar Valentín,SUB,False
+401882849,2026-12-09,Ath Bilbao,222375,Unai Simón,G,True
+401882849,2026-12-09,Ath Bilbao,308254,Aitor Paredes,CD-L,True
+401882849,2026-12-09,Ath Bilbao,217225,Yeray,CD-R,True
+401882849,2026-12-09,Ath Bilbao,133768,Yuri Berchiche,LB,True
+401882849,2026-12-09,Ath Bilbao,300876,Jesús Areso,RB,True
+401882849,2026-12-09,Ath Bilbao,388805,Peio Canales,AM,True
+401882849,2026-12-09,Ath Bilbao,157708,Iñigo Ruiz de Galarreta,LM,True
+401882849,2026-12-09,Ath Bilbao,388803,Beñat Gerenabarrena,RM,True
+401882849,2026-12-09,Ath Bilbao,214412,Iñaki Williams,F,True
+401882849,2026-12-09,Ath Bilbao,209579,Álex Berenguer,AM-L,True
+401882849,2026-12-09,Ath Bilbao,276996,Robert Navarro,AM-R,True
+401882849,2026-12-09,Ath Bilbao,347411,Álex Padilla,SUB,False
+401882849,2026-12-09,Ath Bilbao,323971,Nico Serrano,SUB,False
+401882849,2026-12-09,Ath Bilbao,318785,Beñat Prados,SUB,False
+401882849,2026-12-09,Ath Bilbao,403371,Alejandro Rego,SUB,False
+401882849,2026-12-09,Ath Bilbao,274016,Dani Vivian,SUB,False
+401882849,2026-12-09,Ath Bilbao,231905,Gorka Guruzeta,SUB,False
+401882849,2026-12-09,Ath Bilbao,362572,Hugo Rincón,SUB,False
+401882849,2026-12-09,Ath Bilbao,347033,Álvaro Djaló,SUB,False
+401882849,2026-12-09,Ath Bilbao,422929,Christian Imga,SUB,False
+401882849,2026-12-09,Ath Bilbao,393762,Maroan Sannadi,SUB,False
+401882849,2026-12-09,Ath Bilbao,377792,Mikel Jauregizar,SUB,False
+401882849,2026-12-09,Ath Bilbao,333214,Johaneko Louis Jean,SUB,False
