@@ -1,124 +1,124 @@
 {
- "n": 474,
- "n_all": 515,
+ "n": 486,
+ "n_all": 527,
  "min_volume": 50000.0,
  "since": "2025-08-15",
  "logloss": {
-  "polymarket": 0.9535,
-  "cierre_casas": 0.9529,
-  "modelo": 0.9628,
-  "mezcla": 0.954
+  "polymarket": 0.951,
+  "cierre_casas": 0.9504,
+  "modelo": 0.9602,
+  "mezcla": 0.9516
  },
  "blend": [
   {
    "w_model": 0.0,
-   "logloss": 0.9535
+   "logloss": 0.951
   },
   {
    "w_model": 0.05,
-   "logloss": 0.9537
+   "logloss": 0.9513
   },
   {
    "w_model": 0.1,
-   "logloss": 0.954
+   "logloss": 0.9516
   },
   {
    "w_model": 0.15,
-   "logloss": 0.9543
+   "logloss": 0.9519
   },
   {
    "w_model": 0.2,
-   "logloss": 0.9546
+   "logloss": 0.9522
   },
   {
    "w_model": 0.25,
-   "logloss": 0.955
+   "logloss": 0.9525
   },
   {
    "w_model": 0.3,
-   "logloss": 0.9553
+   "logloss": 0.9529
   },
   {
    "w_model": 0.35,
-   "logloss": 0.9557
+   "logloss": 0.9532
   },
   {
    "w_model": 0.4,
-   "logloss": 0.9561
+   "logloss": 0.9536
   },
   {
    "w_model": 0.45,
-   "logloss": 0.9566
+   "logloss": 0.9541
   },
   {
    "w_model": 0.5,
-   "logloss": 0.957
+   "logloss": 0.9545
   },
   {
    "w_model": 0.55,
-   "logloss": 0.9575
+   "logloss": 0.955
   },
   {
    "w_model": 0.6,
-   "logloss": 0.958
+   "logloss": 0.9555
   },
   {
    "w_model": 0.65,
-   "logloss": 0.9585
+   "logloss": 0.956
   },
   {
    "w_model": 0.7,
-   "logloss": 0.959
+   "logloss": 0.9565
   },
   {
    "w_model": 0.75,
-   "logloss": 0.9596
+   "logloss": 0.9571
   },
   {
    "w_model": 0.8,
-   "logloss": 0.9602
+   "logloss": 0.9576
   },
   {
    "w_model": 0.85,
-   "logloss": 0.9608
+   "logloss": 0.9583
   },
   {
    "w_model": 0.9,
-   "logloss": 0.9614
+   "logloss": 0.9589
   },
   {
    "w_model": 0.95,
-   "logloss": 0.9621
+   "logloss": 0.9595
   },
   {
    "w_model": 1.0,
-   "logloss": 0.9628
+   "logloss": 0.9602
   }
  ],
  "best_model_weight": 0.0,
  "model_weight_used": 0.1,
  "diff_vs_close": {
-  "mean": 0.0006,
+  "mean": 0.0007,
   "ci95": [
-   -0.0017,
+   -0.0015,
    0.0027
   ]
  },
  "goals": {
   "over25": {
-   "n": 382,
-   "polymarket": 0.6554,
-   "modelo": 0.6728,
-   "polymarket_mismos": 0.6554,
-   "cierre_casas": 0.6569,
-   "polymarket_mismos_casas": 0.6554
+   "n": 394,
+   "polymarket": 0.6533,
+   "modelo": 0.6714,
+   "polymarket_mismos": 0.6533,
+   "cierre_casas": 0.655,
+   "polymarket_mismos_casas": 0.6533
   },
   "btts": {
-   "n": 332,
-   "polymarket": 0.6645,
-   "modelo": 0.6804,
-   "polymarket_mismos": 0.6645
+   "n": 341,
+   "polymarket": 0.6625,
+   "modelo": 0.6775,
+   "polymarket_mismos": 0.6625
   }
  },
- "updated": "2026-12-01"
+ "updated": "2026-12-08"
 }
