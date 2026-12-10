@@ -1,10 +1,10 @@
 # Evolución de las probabilidades
 
-Actualizado: 2026-12-09 20:53 UTC. Umbral de cambio importante: 4 puntos.
+Actualizado: 2026-12-10 22:35 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Elche – Sevilla (2026-12-11)
 
-1 ▃▃▃▃▃ · X ▃▃▃▃▃ · 2 ▃▃▃▃▃
+1 ▃▃▃▃▃▃ · X ▃▃▃▃▃▃ · 2 ▃▃▃▃▃▃
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -13,6 +13,7 @@ Actualizado: 2026-12-09 20:53 UTC. Umbral de cambio importante: 4 puntos.
 | 07/12 20:13 | 35% | 28% | 37% |  |
 | 08/12 19:18 | 35% | 28% | 37% |  |
 | 09/12 21:53 | 34% | 28% | 37% |  |
+| 10/12 23:35 | 34% | 28% | 37% |  |
 
 ## Levante – Alaves (2026-12-12)
 
@@ -25,7 +26,7 @@ Actualizado: 2026-12-09 20:53 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Villarreal – Vallecano (2026-12-12)
 
-1 ▅▅▅▅ · X ▂▂▂▂ · 2 ▂▂▂▂
+1 ▅▅▅▅▅ · X ▂▂▂▂▂ · 2 ▂▂▂▂▂
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -33,16 +34,18 @@ Actualizado: 2026-12-09 20:53 UTC. Umbral de cambio importante: 4 puntos.
 | 06/12 16:38 | 57% | 23% | 20% |  |
 | 07/12 20:13 | 56% | 23% | 20% |  |
 | 09/12 21:53 | 57% | 23% | 20% |  |
+| 10/12 23:35 | 57% | 23% | 20% |  |
 
 ## Malaga – Barcelona (2026-12-12)
 
-1 ▁▁▁ · X ▂▁▁ · 2 ▇▇▇
+1 ▁▁▁▁ · X ▂▁▁▁ · 2 ▇▇▇▇
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 05/12 16:35 | 7% | 13% | 80% |  |
 | 08/12 19:18 | 6% | 9% | 85% |  |
 | 09/12 21:53 | 6% | 8% | 86% |  |
+| 10/12 23:35 | 5% | 8% | 87% |  |
 
 **Cambios importantes**
 
@@ -52,7 +55,7 @@ Actualizado: 2026-12-09 20:53 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Betis – Santander (2026-12-12)
 
-1 ▆▆▆▆ · X ▂▂▂▂ · 2 ▂▂▂▂
+1 ▆▆▆▆▆ · X ▂▂▂▂▂ · 2 ▂▂▂▂▂
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -60,6 +63,7 @@ Actualizado: 2026-12-09 20:53 UTC. Umbral de cambio importante: 4 puntos.
 | 06/12 16:38 | 69% | 18% | 14% |  |
 | 08/12 19:18 | 68% | 18% | 14% |  |
 | 09/12 21:53 | 68% | 18% | 14% |  |
+| 10/12 23:35 | 68% | 18% | 14% |  |
 
 ## Ath Madrid – Valencia (2026-12-13)
 
@@ -103,11 +107,12 @@ Actualizado: 2026-12-09 20:53 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Espanol – Celta (2026-12-14)
 
-1 ▄▄▄ · X ▃▃▃ · 2 ▃▃▃
+1 ▄▄▄▄ · X ▃▃▃▃ · 2 ▃▃▃▃
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 07/12 20:13 | 39% | 29% | 32% |  |
 | 08/12 19:18 | 38% | 30% | 32% |  |
 | 09/12 21:53 | 38% | 30% | 32% |  |
+| 10/12 23:35 | 38% | 29% | 32% |  |
 
