@@ -1,5 +1,5 @@
 {
- "at": "2026-12-10T22:36+00:00",
+ "at": "2026-12-11T23:25+00:00",
  "sources": {
   "football-data (histórico)": {
    "ok": true,
@@ -14,14 +14,14 @@
    "note": null
   },
   "football-data (próximos partidos y cuotas)": {
-   "ok": false,
-   "rows": 0,
+   "ok": true,
+   "rows": 10,
    "error": null,
    "note": null
   },
   "ESPN (calendario, horarios, alineaciones)": {
    "ok": true,
-   "rows": 162,
+   "rows": 166,
    "error": null,
    "note": null
   },
@@ -51,13 +51,13 @@
   },
   "futbolfantasy (lesionados y sancionados)": {
    "ok": true,
-   "rows": 85,
+   "rows": 78,
    "error": null,
    "note": null
   },
   "ESPN (alineaciones y árbitro del partido)": {
    "ok": true,
-   "rows": 10,
+   "rows": 13,
    "error": null,
    "note": null
   },
@@ -69,7 +69,7 @@
   },
   "Polymarket (precios de partidos)": {
    "ok": true,
-   "rows": 10,
+   "rows": 13,
    "error": null,
    "note": null
   }
