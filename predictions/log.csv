@@ -860,3 +860,12 @@ generated_at,season,date,home,away,p_home,p_draw,p_away,model,lineup_confirmed
 2026-12-12T12:42:37.673681+00:00,2026,2026-12-19,Valencia,Espanol,0.4415,0.2876,0.2709,stacker,False
 2026-12-12T12:42:37.673681+00:00,2026,2026-12-19,Osasuna,Villarreal,0.3146,0.2658,0.4196,stacker,False
 2026-12-12T12:42:37.673681+00:00,2026,2026-12-19,Barcelona,Sociedad,0.821,0.1117,0.0673,stacker,False
+2026-12-12T22:05:58.500159+00:00,2026,2026-12-13,Ath Madrid,Valencia,0.759,0.1554,0.0856,stacker_mercado,False
+2026-12-12T22:05:58.500159+00:00,2026,2026-12-13,La Coruna,Ath Bilbao,0.2826,0.2949,0.4226,stacker_mercado,False
+2026-12-12T22:05:58.500159+00:00,2026,2026-12-13,Sociedad,Getafe,0.6258,0.2199,0.1543,stacker_mercado,False
+2026-12-12T22:05:58.500159+00:00,2026,2026-12-13,Real Madrid,Osasuna,0.89,0.0713,0.0388,stacker_mercado,False
+2026-12-12T22:05:58.500159+00:00,2026,2026-12-14,Espanol,Celta,0.3689,0.3171,0.3141,stacker_mercado,False
+2026-12-12T22:05:58.500159+00:00,2026,2026-12-19,Sevilla,Santander,0.6087,0.2115,0.1798,stacker,False
+2026-12-12T22:05:58.500159+00:00,2026,2026-12-19,Valencia,Espanol,0.4411,0.2878,0.2711,stacker,False
+2026-12-12T22:05:58.500159+00:00,2026,2026-12-19,Osasuna,Villarreal,0.3141,0.2653,0.4206,stacker,False
+2026-12-12T22:05:58.500159+00:00,2026,2026-12-19,Barcelona,Sociedad,0.8222,0.111,0.0668,stacker,False

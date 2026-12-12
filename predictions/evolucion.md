@@ -1,63 +1,6 @@
 # Evolución de las probabilidades
 
-Actualizado: 2026-12-12 12:42 UTC. Umbral de cambio importante: 4 puntos.
-
-## Levante – Alaves (2026-12-12)
-
-1 ▄▄▃▃ · X ▃▃▃▃ · 2 ▃▃▃▃
-
-| Momento (Madrid) | 1 | X | 2 | Alineación |
-|---|---|---|---|---|
-| 05/12 16:35 | 40% | 28% | 32% |  |
-| 08/12 19:18 | 39% | 28% | 33% |  |
-| 12/12 00:25 | 35% | 31% | 34% |  |
-| 12/12 13:42 | 37% | 30% | 33% | ✅ |
-
-## Villarreal – Vallecano (2026-12-12)
-
-1 ▅▅▅▅▅▅▅ · X ▂▂▂▂▂▂▂ · 2 ▂▂▂▂▂▂▂
-
-| Momento (Madrid) | 1 | X | 2 | Alineación |
-|---|---|---|---|---|
-| 05/12 16:35 | 57% | 23% | 20% |  |
-| 06/12 16:38 | 57% | 23% | 20% |  |
-| 07/12 20:13 | 56% | 23% | 20% |  |
-| 09/12 21:53 | 57% | 23% | 20% |  |
-| 10/12 23:35 | 57% | 23% | 20% |  |
-| 12/12 00:25 | 58% | 23% | 19% |  |
-| 12/12 13:42 | 58% | 23% | 19% |  |
-
-## Malaga – Barcelona (2026-12-12)
-
-1 ▁▁▁▁▁▁ · X ▂▁▁▁▁▁ · 2 ▇▇▇▇█▇
-
-| Momento (Madrid) | 1 | X | 2 | Alineación |
-|---|---|---|---|---|
-| 05/12 16:35 | 7% | 13% | 80% |  |
-| 08/12 19:18 | 6% | 9% | 85% |  |
-| 09/12 21:53 | 6% | 8% | 86% |  |
-| 10/12 23:35 | 5% | 8% | 87% |  |
-| 12/12 00:25 | 5% | 8% | 88% |  |
-| 12/12 13:42 | 6% | 9% | 84% |  |
-
-**Cambios importantes**
-
-- 08/12 19:18 — Malaga – Barcelona: empate 13% → 9%
-  - -3.6 pts · Precio de Polymarket: empieza a usarse (6 / 9 / 86 %, 90 % del peso)
-  - +0.5 pts · Efecto combinado de varios factores
-
-## Betis – Santander (2026-12-12)
-
-1 ▆▆▆▆▆▆ · X ▂▂▂▂▂▂ · 2 ▂▂▂▂▂▂
-
-| Momento (Madrid) | 1 | X | 2 | Alineación |
-|---|---|---|---|---|
-| 05/12 16:35 | 68% | 18% | 14% |  |
-| 06/12 16:38 | 69% | 18% | 14% |  |
-| 08/12 19:18 | 68% | 18% | 14% |  |
-| 09/12 21:53 | 68% | 18% | 14% |  |
-| 10/12 23:35 | 68% | 18% | 14% |  |
-| 12/12 00:25 | 69% | 16% | 15% |  |
+Actualizado: 2026-12-12 22:06 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Ath Madrid – Valencia (2026-12-13)
 
@@ -80,7 +23,7 @@ Actualizado: 2026-12-12 12:42 UTC. Umbral de cambio importante: 4 puntos.
 
 ## La Coruna – Ath Bilbao (2026-12-13)
 
-1 ▃▃▃▃▃ · X ▃▃▃▃▃ · 2 ▄▄▄▄▄
+1 ▃▃▃▃▃▃ · X ▃▃▃▃▃▃ · 2 ▄▄▄▄▄▄
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -89,10 +32,11 @@ Actualizado: 2026-12-12 12:42 UTC. Umbral de cambio importante: 4 puntos.
 | 09/12 21:53 | 28% | 28% | 44% |  |
 | 12/12 00:25 | 28% | 30% | 42% |  |
 | 12/12 13:42 | 28% | 29% | 42% |  |
+| 12/12 23:05 | 28% | 29% | 42% |  |
 
 ## Sociedad – Getafe (2026-12-13)
 
-1 ▅▅▅▅▅▆ · X ▃▃▃▃▂▂ · 2 ▂▂▂▂▂▂
+1 ▅▅▅▅▅▆▆ · X ▃▃▃▃▂▂▂ · 2 ▂▂▂▂▂▂▂
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -102,6 +46,7 @@ Actualizado: 2026-12-12 12:42 UTC. Umbral de cambio importante: 4 puntos.
 | 09/12 21:53 | 55% | 26% | 19% |  |
 | 12/12 00:25 | 61% | 23% | 16% |  |
 | 12/12 13:42 | 63% | 22% | 15% |  |
+| 12/12 23:05 | 63% | 22% | 15% |  |
 
 **Cambios importantes**
 
@@ -130,7 +75,7 @@ Actualizado: 2026-12-12 12:42 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Espanol – Celta (2026-12-14)
 
-1 ▄▄▄▄▃▃ · X ▃▃▃▃▃▃ · 2 ▃▃▃▃▃▃
+1 ▄▄▄▄▃▃▃ · X ▃▃▃▃▃▃▃ · 2 ▃▃▃▃▃▃▃
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -140,6 +85,7 @@ Actualizado: 2026-12-12 12:42 UTC. Umbral de cambio importante: 4 puntos.
 | 10/12 23:35 | 38% | 29% | 32% |  |
 | 12/12 00:25 | 37% | 32% | 31% |  |
 | 12/12 13:42 | 37% | 32% | 31% |  |
+| 12/12 23:05 | 37% | 32% | 31% |  |
 
 ## Sevilla – Santander (2026-12-19)
 
@@ -160,17 +106,19 @@ Actualizado: 2026-12-12 12:42 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Osasuna – Villarreal (2026-12-19)
 
-1 ▃ · X ▃ · 2 ▄
+1 ▃▃ · X ▃▃ · 2 ▄▄
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 12/12 00:25 | 31% | 27% | 42% |  |
+| 12/12 23:05 | 31% | 27% | 42% |  |
 
 ## Barcelona – Sociedad (2026-12-19)
 
-1 ▇ · X ▁ · 2 ▁
+1 ▇▇ · X ▁▁ · 2 ▁▁
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 12/12 00:25 | 82% | 11% | 7% |  |
+| 12/12 23:05 | 82% | 11% | 7% |  |
 
