@@ -6,7 +6,7 @@
  "logloss": {
   "polymarket": 0.951,
   "cierre_casas": 0.9504,
-  "modelo": 0.9602,
+  "modelo": 0.9601,
   "mezcla": 0.9516
  },
  "blend": [
@@ -24,7 +24,7 @@
   },
   {
    "w_model": 0.15,
-   "logloss": 0.9519
+   "logloss": 0.9518
   },
   {
    "w_model": 0.2,
@@ -36,7 +36,7 @@
   },
   {
    "w_model": 0.3,
-   "logloss": 0.9529
+   "logloss": 0.9528
   },
   {
    "w_model": 0.35,
@@ -48,7 +48,7 @@
   },
   {
    "w_model": 0.45,
-   "logloss": 0.9541
+   "logloss": 0.954
   },
   {
    "w_model": 0.5,
@@ -56,23 +56,23 @@
   },
   {
    "w_model": 0.55,
-   "logloss": 0.955
+   "logloss": 0.9549
   },
   {
    "w_model": 0.6,
-   "logloss": 0.9555
+   "logloss": 0.9554
   },
   {
    "w_model": 0.65,
-   "logloss": 0.956
+   "logloss": 0.9559
   },
   {
    "w_model": 0.7,
-   "logloss": 0.9565
+   "logloss": 0.9564
   },
   {
    "w_model": 0.75,
-   "logloss": 0.9571
+   "logloss": 0.957
   },
   {
    "w_model": 0.8,
@@ -80,19 +80,19 @@
   },
   {
    "w_model": 0.85,
-   "logloss": 0.9583
+   "logloss": 0.9582
   },
   {
    "w_model": 0.9,
-   "logloss": 0.9589
+   "logloss": 0.9588
   },
   {
    "w_model": 0.95,
-   "logloss": 0.9595
+   "logloss": 0.9594
   },
   {
    "w_model": 1.0,
-   "logloss": 0.9602
+   "logloss": 0.9601
   }
  ],
  "best_model_weight": 0.0,
@@ -120,5 +120,5 @@
    "polymarket_mismos": 0.6625
   }
  },
- "updated": "2026-12-08"
+ "updated": "2026-12-12"
 }
