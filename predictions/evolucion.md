@@ -1,20 +1,21 @@
 # Evolución de las probabilidades
 
-Actualizado: 2026-12-11 23:25 UTC. Umbral de cambio importante: 4 puntos.
+Actualizado: 2026-12-12 12:42 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Levante – Alaves (2026-12-12)
 
-1 ▄▄▃ · X ▃▃▃ · 2 ▃▃▃
+1 ▄▄▃▃ · X ▃▃▃▃ · 2 ▃▃▃▃
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 05/12 16:35 | 40% | 28% | 32% |  |
 | 08/12 19:18 | 39% | 28% | 33% |  |
 | 12/12 00:25 | 35% | 31% | 34% |  |
+| 12/12 13:42 | 37% | 30% | 33% | ✅ |
 
 ## Villarreal – Vallecano (2026-12-12)
 
-1 ▅▅▅▅▅▅ · X ▂▂▂▂▂▂ · 2 ▂▂▂▂▂▂
+1 ▅▅▅▅▅▅▅ · X ▂▂▂▂▂▂▂ · 2 ▂▂▂▂▂▂▂
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -24,10 +25,11 @@ Actualizado: 2026-12-11 23:25 UTC. Umbral de cambio importante: 4 puntos.
 | 09/12 21:53 | 57% | 23% | 20% |  |
 | 10/12 23:35 | 57% | 23% | 20% |  |
 | 12/12 00:25 | 58% | 23% | 19% |  |
+| 12/12 13:42 | 58% | 23% | 19% |  |
 
 ## Malaga – Barcelona (2026-12-12)
 
-1 ▁▁▁▁▁ · X ▂▁▁▁▁ · 2 ▇▇▇▇█
+1 ▁▁▁▁▁▁ · X ▂▁▁▁▁▁ · 2 ▇▇▇▇█▇
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -36,6 +38,7 @@ Actualizado: 2026-12-11 23:25 UTC. Umbral de cambio importante: 4 puntos.
 | 09/12 21:53 | 6% | 8% | 86% |  |
 | 10/12 23:35 | 5% | 8% | 87% |  |
 | 12/12 00:25 | 5% | 8% | 88% |  |
+| 12/12 13:42 | 6% | 9% | 84% |  |
 
 **Cambios importantes**
 
@@ -58,7 +61,7 @@ Actualizado: 2026-12-11 23:25 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Ath Madrid – Valencia (2026-12-13)
 
-1 ▆▆▆▇ · X ▂▂▂▂ · 2 ▁▁▁▁
+1 ▆▆▆▇▇ · X ▂▂▂▂▂ · 2 ▁▁▁▁▁
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -66,6 +69,7 @@ Actualizado: 2026-12-11 23:25 UTC. Umbral de cambio importante: 4 puntos.
 | 07/12 20:13 | 69% | 19% | 12% |  |
 | 09/12 21:53 | 69% | 20% | 12% |  |
 | 12/12 00:25 | 76% | 16% | 9% |  |
+| 12/12 13:42 | 76% | 16% | 9% |  |
 
 **Cambios importantes**
 
@@ -76,7 +80,7 @@ Actualizado: 2026-12-11 23:25 UTC. Umbral de cambio importante: 4 puntos.
 
 ## La Coruna – Ath Bilbao (2026-12-13)
 
-1 ▃▃▃▃ · X ▃▃▃▃ · 2 ▄▄▄▄
+1 ▃▃▃▃▃ · X ▃▃▃▃▃ · 2 ▄▄▄▄▄
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -84,10 +88,11 @@ Actualizado: 2026-12-11 23:25 UTC. Umbral de cambio importante: 4 puntos.
 | 07/12 20:13 | 29% | 28% | 43% |  |
 | 09/12 21:53 | 28% | 28% | 44% |  |
 | 12/12 00:25 | 28% | 30% | 42% |  |
+| 12/12 13:42 | 28% | 29% | 42% |  |
 
 ## Sociedad – Getafe (2026-12-13)
 
-1 ▅▅▅▅▅ · X ▃▃▃▃▂ · 2 ▂▂▂▂▂
+1 ▅▅▅▅▅▆ · X ▃▃▃▃▂▂ · 2 ▂▂▂▂▂▂
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -96,6 +101,7 @@ Actualizado: 2026-12-11 23:25 UTC. Umbral de cambio importante: 4 puntos.
 | 08/12 19:18 | 55% | 26% | 19% |  |
 | 09/12 21:53 | 55% | 26% | 19% |  |
 | 12/12 00:25 | 61% | 23% | 16% |  |
+| 12/12 13:42 | 63% | 22% | 15% |  |
 
 **Cambios importantes**
 
@@ -106,13 +112,14 @@ Actualizado: 2026-12-11 23:25 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Real Madrid – Osasuna (2026-12-13)
 
-1 ▇▇█ · X ▂▂▁ · 2 ▁▁▁
+1 ▇▇██ · X ▂▂▁▁ · 2 ▁▁▁▁
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 06/12 16:38 | 81% | 13% | 6% |  |
 | 07/12 20:13 | 82% | 13% | 6% |  |
 | 12/12 00:25 | 89% | 7% | 4% |  |
+| 12/12 13:42 | 89% | 7% | 4% |  |
 
 **Cambios importantes**
 
@@ -123,7 +130,7 @@ Actualizado: 2026-12-11 23:25 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Espanol – Celta (2026-12-14)
 
-1 ▄▄▄▄▃ · X ▃▃▃▃▃ · 2 ▃▃▃▃▃
+1 ▄▄▄▄▃▃ · X ▃▃▃▃▃▃ · 2 ▃▃▃▃▃▃
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -132,6 +139,7 @@ Actualizado: 2026-12-11 23:25 UTC. Umbral de cambio importante: 4 puntos.
 | 09/12 21:53 | 38% | 30% | 32% |  |
 | 10/12 23:35 | 38% | 29% | 32% |  |
 | 12/12 00:25 | 37% | 32% | 31% |  |
+| 12/12 13:42 | 37% | 32% | 31% |  |
 
 ## Sevilla – Santander (2026-12-19)
 
@@ -143,11 +151,12 @@ Actualizado: 2026-12-11 23:25 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Valencia – Espanol (2026-12-19)
 
-1 ▄ · X ▃ · 2 ▃
+1 ▄▄ · X ▃▃ · 2 ▃▃
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 12/12 00:25 | 44% | 29% | 27% |  |
+| 12/12 13:42 | 44% | 29% | 27% |  |
 
 ## Osasuna – Villarreal (2026-12-19)
 
