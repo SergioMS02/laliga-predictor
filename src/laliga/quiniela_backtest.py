@@ -46,6 +46,9 @@ def collect(settings: Settings, online: bool = True, max_back: int = 45) -> list
     date = page.get("prev") if page else None
     if page and q._finished(page):
         date = page["date"]
+    if not date:  # sin conexión con la web de la quiniela: se sigue con lo guardado
+        cached = sorted(d.glob("cg_*.json"))
+        date = cached[-1].stem[3:] if cached else None
     first_jornada = None
     for _ in range(max_back):
         if not date or date in seen:
@@ -72,6 +75,22 @@ def collect(settings: Settings, online: bool = True, max_back: int = 45) -> list
         if jn == 1:
             break
         date = pg.get("prev")
+    # las jornadas guardadas que la cadena no alcanzó (un enlace caído o sin conexión) también cuentan
+    have = {pg["date"] for pg in out}
+    cached = sorted(d.glob("cg_*.json"))
+    if cached:
+        last = cached[-1].stem[3:]
+        y = int(last[:4]) if int(last[5:7]) >= 7 else int(last[:4]) - 1
+        for f in cached:
+            day = f.stem[3:]
+            if day >= f"{y}-07-15" and day not in have:
+                try:
+                    pg = json.loads(f.read_text(encoding="utf-8"))
+                except (OSError, json.JSONDecodeError):
+                    continue
+                if q._finished(pg) and pg.get("prizes"):
+                    out.append(pg)
+                    have.add(day)
     return out
 
 
@@ -148,5 +167,14 @@ def run(settings: Settings, online: bool = True) -> dict:
            "diagnostico": diag,
            "nota": "Probabilidades del mercado (Betfair) y porcentajes de Loterías publicados por eduardolosilla.es; "
                    "premios y resultados oficiales de combinacionganadora.com."}
-    (settings.predictions_dir / "quiniela_backtest.json").write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
+    path = settings.predictions_dir / "quiniela_backtest.json"
+    if not rows_out and path.exists():  # un fallo de descarga no borra la medición anterior
+        try:
+            prev = json.loads(path.read_text(encoding="utf-8"))
+            if prev.get("jornadas"):
+                prev["diagnostico"] = diag
+                return prev
+        except (OSError, json.JSONDecodeError):
+            pass
+    path.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
     return out

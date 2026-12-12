@@ -831,7 +831,8 @@ function betRows(list, done) {
   return list.map((x) => {
     const meta = STRATS[x.strategy] || { short: x.strategy };
     const when = done ? new Date(x.date).toLocaleDateString("es-ES", { day: "numeric", month: "short" }) : fmtWhen(x.kickoff_utc, x.date);
-    const clv = x.clv != null && isFinite(x.clv) ? `<td class="${x.clv > 0 ? "up" : x.clv < 0 ? "down" : ""}">${pctSigned(x.clv, 0)}</td>` : "<td>–</td>";
+    const cv = x.clv_fair != null && isFinite(x.clv_fair) ? x.clv_fair : null;
+    const clv = cv != null ? `<td class="${cv > 0 ? "up" : cv < 0 ? "down" : ""}">${pctSigned(cv, 0)}</td>` : "<td>–</td>";
     return `<tr><th scope="row" class="l">${esc(name(x.home))} – ${esc(name(x.away))} <span class="quiet small">${esc(when)}</span></th>
       <td><span class="tag" style="--accent:${meta.color}">${meta.short}</span></td><td class="l">${esc(pickName(x))}</td>
       <td>${dec(x.odds, 2)}${x.odds_first && Math.abs(x.odds_first - x.odds) > 0.005 ? ` <small>(vista a ${dec(x.odds_first, 2)})</small>` : ""}</td>
@@ -855,7 +856,7 @@ function betsHtml() {
   const chips = `<div class="chips-filter" role="group" aria-label="Filtrar por estrategia">${["todas", ...Object.keys(STRATS)].map((k) =>
     `<button type="button" data-f="${k}" aria-pressed="${BET_FILTER === k}">${k === "todas" ? "Todas" : STRATS[k].short}</button>`).join("")}</div>`;
   const openT = open.length ? `<h4>Apuestas abiertas</h4><div class="tbl-wrap"><table class="track"><thead><tr><th scope="col" class="l">Partido</th><th scope="col">Estrategia</th><th scope="col" class="l">Apuesta</th><th scope="col">Cuota</th><th scope="col">Importe</th><th scope="col">Prob. del modelo</th><th scope="col">Valor esperado</th></tr></thead><tbody>${betRows(BET_ALL.open ? open : open.slice(0, LIMIT), false)}</tbody></table></div>${moreBtn("open", open.length)}` : "";
-  const doneT = done.length ? `<h4>Historial</h4><div class="tbl-wrap"><table class="track"><thead><tr><th scope="col" class="l">Partido</th><th scope="col">Estrategia</th><th scope="col" class="l">Apuesta</th><th scope="col">Cuota</th><th scope="col">Importe</th><th scope="col">Resultado</th><th scope="col">Frente al cierre</th><th scope="col">Ganancia</th></tr></thead><tbody>${betRows(BET_ALL.done ? done : done.slice(0, LIMIT), true)}</tbody></table></div>${moreBtn("done", done.length)}`
+  const doneT = done.length ? `<h4>Historial</h4><div class="tbl-wrap"><table class="track"><thead><tr><th scope="col" class="l">Partido</th><th scope="col">Estrategia</th><th scope="col" class="l">Apuesta</th><th scope="col">Cuota</th><th scope="col">Importe</th><th scope="col">Resultado</th><th scope="col" title="Frente a la probabilidad de cierre de Pinnacle sin margen">CLV</th><th scope="col">Ganancia</th></tr></thead><tbody>${betRows(BET_ALL.done ? done : done.slice(0, LIMIT), true)}</tbody></table></div>${moreBtn("done", done.length)}`
     : '<p class="quiet">Aún no hay apuestas liquidadas con este filtro: el balance se actualiza unos minutos después de que acabe cada partido.</p>';
   return `<div class="strats">${Object.keys(STRATS).map((k) => stratCard(k, st[k], true)).join("")}</div>
     ${chart ? `<h4>Beneficio acumulado</h4>${chart}` : ""}
@@ -983,7 +984,7 @@ function quinielaHtml() {
       <div class="qside">
         ${tcard("Apuesta sencilla", single, res && res.sencilla)}
         ${tcard("Reducida", red, res && res.reducida, `<p class="quiet small">Dobles y triples donde el partido está más abierto, eligiendo la combinación con más probabilidad de 14 dentro de ${DATA.quiniela.config ? DATA.quiniela.config.max_bets : 16} apuestas.</p>`)}
-        ${j.tickets.valor ? tcard("Contra la mayoría", j.tickets.valor, res && res.valor, `<p class="quiet small">Columna «Val.» del boleto. Los premios se reparten entre los acertantes, así que busca resultados probables que la gente juega poco (según los porcentajes de Loterías). Acierta menos veces, pero cuando acierta cobra más. El premio esperado es una estimación con mucha incertidumbre: casi todo viene de plenos muy improbables.</p>`) : `<p class="quiet small">El boleto «contra la mayoría» aparecerá cuando Loterías publique qué juega la gente en esta jornada.</p>`}
+        ${j.tickets.valor ? tcard("Contra la mayoría", { ...j.tickets.valor, ev: null }, res && res.valor, `<p class="quiet small">Columna «Val.» del boleto. Los premios se reparten entre los acertantes, así que busca resultados probables que la gente juega poco (según los porcentajes de Loterías). No se muestra su premio esperado: con jornadas reales, el cálculo resultó muy optimista (mira «¿Funciona con jornadas reales?»).</p>`) : `<p class="quiet small">El boleto «contra la mayoría» aparecerá cuando Loterías publique qué juega la gente en esta jornada.</p>`}
         <p class="quiet small">Fuentes de cada partido: <b>Modelo</b> (el de esta web, para LaLiga), <b>Casas</b> (probabilidades del mercado de apuestas Betfair o cuotas de Segunda), <b>Elo</b> (fuerza calculada con las ligas europeas, Champions/Europa League o la Liga F) y <b>Aprox.</b> (equipos sin datos, como los de categorías regionales: estimación por categoría, poco fiable). «Gente»: porcentaje de apuestas a 1/X/2 en Loterías.</p>
       </div>
     </div>`;
