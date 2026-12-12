@@ -91,6 +91,8 @@ betting:
   max_odds: 8.0             # no apostar a cuotas mayores
   min_prob: 0.0
   ou_min_edge: 0.02         # estrategia "goles" (más/menos 2,5): margen mínimo
+  sharp_min_edge: 0.03      # estrategia "mercado": mejor cuota × prob. de Pinnacle ≥ 1,03
+  sharp_max_edge: 0.25      # por encima, casi siempre es una cuota errónea: no se apuesta
 
 polymarket:                 # precios de Polymarket (solo lectura; el proyecto no opera allí)
   enabled: true

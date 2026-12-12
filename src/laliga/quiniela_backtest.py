@@ -125,7 +125,8 @@ def run(settings: Settings, online: bool = True) -> dict:
             continue
         rows_out.append({"date": pg["date"], "jornada": pg["jornada"], "recaudacion": rec,
                          **{k: {"hits": res[k]["hits"], "prize": res[k]["prize"], "cost": tickets[k]["cost"],
-                                "ev": tickets[k].get("ev"), "p10": tickets[k].get("p10plus")}
+                                "ev": tickets[k].get("ev"), "ev_sin14": tickets[k].get("ev_sin14"),
+                                "p10": tickets[k].get("p10plus")}
                             for k in tickets}})
     summary = {}
     for k in ("sencilla", "reducida", "valor"):
@@ -135,11 +136,14 @@ def run(settings: Settings, online: bool = True) -> dict:
         cost = sum(x["cost"] for x in r)
         prize = sum(x["prize"] for x in r)
         evs = [x["ev"] for x in r if x.get("ev") is not None]
+        ev13 = [x["ev_sin14"] for x in r if x.get("ev_sin14") is not None]
         summary[k] = {"jornadas": len(r), "coste": round(cost, 2), "premios": round(prize, 2),
                       "roi": round(prize / cost - 1, 4) if cost else None,
                       "con_premio": int(sum(x["prize"] > 0 for x in r)),
                       "aciertos_medios": round(float(np.mean([x["hits"] for x in r])), 2),
-                      "ev_estimado": round(float(np.sum(evs)), 2) if evs else None}
+                      "ev_estimado": round(float(np.sum(evs)), 2) if evs else None,
+                      "ev_sin14": round(float(np.sum(ev13)), 2) if ev13 else None,
+                      "con_14": int(sum(x["hits"] >= 14 for x in r))}
     out = {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "jornadas": rows_out, "summary": summary,
            "diagnostico": diag,
            "nota": "Probabilidades del mercado (Betfair) y porcentajes de Loterías publicados por eduardolosilla.es; "

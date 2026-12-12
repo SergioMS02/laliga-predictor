@@ -498,7 +498,20 @@ def best_value_ticket(probs, public, max_bets: int, recaudacion: float, start=No
             best = (v, cover, beta)
     outs_b = simulate_outcomes(probs, int(n_sims * 2.5), seed=23)
     prizes_b = prize_matrix(winners_by_outcome(public, outs_b, rec_cols), recaudacion)
-    return {"picks": best[1], "ev": cover_ev(best[1], outs_b, prizes_b), "beta": best[2]}
+    return {"picks": best[1], "ev": cover_ev(best[1], outs_b, prizes_b),
+            "ev_sin14": cover_ev(best[1], outs_b, without_14(prizes_b)), "beta": best[2]}
+
+
+def without_14(prizes: np.ndarray) -> np.ndarray:
+    """Premios sin la categoría de 14 aciertos.
+
+    El premio esperado de un boleto «contra la mayoría» sale casi entero de acertar las 14, algo
+    que pasa una vez entre cientos de miles de jornadas: esa parte no se puede comprobar nunca con
+    datos y depende de supuestos (que la gente juegue cada partido por separado) que exageran el
+    premio. Por eso se informa aparte y la cifra principal es la de 10 a 13 aciertos."""
+    out = prizes.copy()
+    out[:, 14] = 0.0
+    return out
 
 
 def ticket_stats(probs: list[list[float]], cover: list[list[str]], price: float) -> dict:
@@ -520,13 +533,16 @@ def build_tickets(rows: list[dict], c: dict, public: list | None = None, recauda
         rec = recaudacion or DEFAULT_RECAUDACION
         outs = simulate_outcomes(probs, 150000, seed=23)
         prizes = prize_matrix(winners_by_outcome(public[:14], outs, rec / 0.75), rec)
+        p13 = without_14(prizes)
         for k in ("sencilla", "reducida"):
             t[k]["ev"] = round(cover_ev(t[k]["picks"], outs, prizes), 3)
+            t[k]["ev_sin14"] = round(cover_ev(t[k]["picks"], outs, p13), 3)
         v = best_value_ticket(probs, public[:14], int(c["max_bets"]), rec, start=reduced)
         t["valor"] = {"picks": v["picks"], **ticket_stats(probs, v["picks"], c["price"]), "ev": round(v["ev"], 3),
-                      "beta": v["beta"]}
+                      "ev_sin14": round(v["ev_sin14"], 3), "beta": v["beta"]}
         for k in t:
             t[k]["roi"] = round(t[k]["ev"] / t[k]["cost"] - 1, 4) if t[k]["cost"] else None
+            t[k]["roi_sin14"] = round(t[k]["ev_sin14"] / t[k]["cost"] - 1, 4) if t[k]["cost"] else None
     return t
 
 

@@ -516,7 +516,7 @@ function rowHtml(m, n) {
   const label = `${name(m.home)} contra ${name(m.away)}: local ${pct(p[0])} %, empate ${pct(p[1])} %, visitante ${pct(p[2])} %`;
   const quiet = m.history.length < 2 && status.filter((x) => !x.includes("live-slot")).length === 1 && status[status.length - 1].startsWith("<span>Sin");
   return `<div class="row${quiet ? " row--quiet" : ""}" role="listitem">
-    <button class="row__main" aria-expanded="false" aria-controls="${id}" aria-label="${esc(label)}">
+    <button class="row__main" aria-expanded="false" aria-controls="${id}" title="${esc(label)}">
       <span class="row__num">${n}</span>
       <span class="match"><span class="match__teams">${esc(name(m.home))}<span class="vs">–</span>${esc(name(m.away))}</span><br>
         <span class="match__when">${esc(fmtWhen(m.kickoff_utc, m.date))}</span></span>
@@ -796,8 +796,8 @@ function multiLine(series, W = 620, H = 220) {
   return `<div class="chart"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Beneficio acumulado">${g}</svg></div>`;
 }
 const STRATS = {
-  favorito: { title: "Favorito del modelo", short: "Favorito", color: "var(--slip)" },
-  valor: { title: "Apuesta de valor", short: "Valor", color: "var(--ink)", dash: true },
+  mercado: { title: "Mejor cuota contra Pinnacle", short: "Pinnacle", color: "var(--slip)" },
+  valor: { title: "Apuesta de valor del modelo", short: "Valor", color: "var(--ink)", dash: true },
   goles: { title: "Más/menos 2,5 goles", short: "Goles", color: "var(--c3)" },
 };
 const pickName = (b) => (b.market === "ou25"
@@ -819,8 +819,8 @@ function stratCard(key, s, live) {
       <div><dt>Acertadas</dt><dd>${s.bets ? `${s.won} <small>(${Math.round((100 * s.won) / s.bets)} %)</small>` : "–"}</dd></div>
       <div><dt>Rentabilidad</dt><dd class="${cls}">${pctSigned(s.roi)}</dd></div>
       <div><dt>Cuota media</dt><dd>${s.avg_odds != null ? dec(s.avg_odds, 2) : "–"}</dd></div>
-      <div><dt title="Cuota a la que lo vio primero frente a la cuota de cierre">Frente al cierre</dt><dd class="${s.clv > 0 ? "up" : s.clv < 0 ? "down" : ""}">${pctSigned(s.clv)}</dd></div>
-    </dl></article>`;
+      <div><dt title="Cuota tomada frente a la probabilidad de cierre de Pinnacle sin margen (CLV). Positivo: se apostó mejor que el precio final del mercado más fino.">CLV frente a Pinnacle</dt><dd class="${s.clv_fair > 0 ? "up" : s.clv_fair < 0 ? "down" : ""}">${pctSigned(s.clv_fair)}${s.beat_close_fair != null ? ` <small>(${Math.round(100 * s.beat_close_fair)} % a favor)</small>` : ""}</dd></div>
+    </dl>${!live && s.roi_ci90 ? `<p class="quiet small">Rentabilidad con un 90 % de confianza: de ${pctSigned(s.roi_ci90[0])} a ${pctSigned(s.roi_ci90[1])}.</p>` : ""}</article>`;
 }
 const seriesOf = (st) => Object.keys(STRATS).filter((k) => st[k]).map((k) => ({ label: STRATS[k].short, color: STRATS[k].color, dash: STRATS[k].dash, points: st[k].curve || [] }));
 let BET_FILTER = "todas";
@@ -846,7 +846,7 @@ function betsHtml() {
   if (!st) return '<p class="quiet">La cartera empezará a apostar en la próxima actualización, en cuanto haya cuotas de Bet365 para los partidos.</p>';
   const c = b.config || {};
   document.getElementById("bets-note").textContent =
-    `Dinero ficticio: ${c.stake} € por apuesta con las cuotas de Bet365. La apuesta se ajusta a la última cuota hasta que empieza el partido y se liquida al terminar.`;
+    `Dinero ficticio: ${c.stake} € por apuesta, con las cuotas de Bet365 (o la mejor del mercado en «contra Pinnacle»). La apuesta se ajusta a la última cuota hasta que empieza el partido y se liquida al terminar.`;
   const chart = multiLine(seriesOf(st));
   const bets = b.bets || [];
   const keep = (x) => BET_FILTER === "todas" || x.strategy === BET_FILTER;
@@ -860,8 +860,8 @@ function betsHtml() {
   return `<div class="strats">${Object.keys(STRATS).map((k) => stratCard(k, st[k], true)).join("")}</div>
     ${chart ? `<h4>Beneficio acumulado</h4>${chart}` : ""}
     ${chips}${openT}${doneT}
-    <details class="explain"><summary>¿Qué es «frente al cierre»?</summary>
-      <p>Compara la cuota a la que el modelo vio la apuesta por primera vez con la cuota final justo antes del partido. Si suele ser positiva, el modelo detecta cosas antes de que el mercado las corrija: es la mejor señal de que tiene ventaja real, y mucho menos ruidosa que el beneficio, que depende de la suerte de cada partido.</p></details>`;
+    <details class="explain"><summary>¿Qué es el CLV?</summary>
+      <p>Compara la cuota a la que se vio la apuesta por primera vez con la probabilidad de cierre de Pinnacle sin su margen: la casa que mejor acierta, justo antes del partido. Si suele ser positivo, se apuesta a mejor precio que el mercado final: es la mejor señal de ventaja real y mucho menos ruidosa que el beneficio, que depende de la suerte de cada partido. Es la métrica que usan los apostadores profesionales.</p></details>`;
 }
 function oddsCompareHtml(bb) {
   const oc = bb.odds_compare, q = bb.odds_quality;
@@ -873,6 +873,17 @@ function oddsCompareHtml(bb) {
     ${Object.entries(oc).map(([st, v]) => `<tr><th scope="row" class="l">${(STRATS[st] || {}).short || st}</th>${cols.map((k) => v[k] ? `<td class="${v[k].profit >= 0 ? "up" : "down"}">${pctSigned(v[k].roi)} <small>(${v[k].bets} ap.)</small></td>` : "<td>–</td>").join("")}</tr>`).join("")}
     </tbody></table></div>
     ${q ? `<p class="quiet small">Bet365 paga de media un ${dec(Math.abs(100 * q.b365_vs_avg), 1)} % ${q.b365_vs_avg < 0 ? "menos" : "más"} que la media de las casas y solo tiene la mejor cuota en el ${Math.round(100 * q.b365_is_best)} % de los casos. Su margen medio es del ${dec(100 * q.margin_b365, 1)} %; quedándose siempre con la mejor cuota de cada resultado, el margen baja al ${dec(100 * q.margin_max, 1)} %. Por eso la misma estrategia rinde tan distinto según dónde se apueste (la «mejor cuota» suma varias casas a la vez y no siempre está disponible).</p>` : ""}`;
+}
+function sharpHtml(m) {
+  if (!m || !m.sensitivity) return "";
+  const lab = { mejor: "Mejor cuota del mercado", bet365: "Solo Bet365" };
+  const rows = m.sensitivity.map((r) => `<tr><th scope="row" class="l">${lab[r.src] || r.src}</th><td class="num">${Math.round(100 * r.edge)} %</td><td class="num">${r.bets}</td>
+    <td class="num ${r.clv_fair > 0 ? "up" : "down"}">${pctSigned(r.clv_fair)}</td><td class="num ${r.roi > 0 ? "up" : "down"}">${pctSigned(r.roi)}</td>
+    <td class="num quiet">${r.roi_ci90 ? `${pctSigned(r.roi_ci90[0], 0)} a ${pctSigned(r.roi_ci90[1], 0)}` : "–"}</td><td class="num">${pctSigned(r.roi_2020)}</td></tr>`).join("");
+  return `<h4>Contra Pinnacle: ¿cuánto margen exigir?</h4>
+    <p class="quiet small">La estrategia no usa el modelo: toma la probabilidad de Pinnacle (la casa que mejor acierta) sin su margen y apuesta cuando otra casa paga más. Desde ${m.first_season}/${String(m.first_season + 1).slice(2)}, con distintos márgenes mínimos:</p>
+    <div class="tbl-wrap"><table class="track"><thead><tr><th scope="col" class="l">Dónde se apuesta</th><th scope="col" class="num">Margen mínimo</th><th scope="col" class="num">Apuestas</th><th scope="col" class="num">CLV</th><th scope="col" class="num">Rentabilidad</th><th scope="col" class="num">Intervalo 90 %</th><th scope="col" class="num">Desde 2020</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <p class="quiet small">Con la mejor cuota del mercado el CLV es positivo con cualquier margen: se apuesta mejor que el precio final. Aun así, la rentabilidad no se distingue de cero (el intervalo incluye pérdidas) y la «mejor cuota» mezcla casas de todo el mundo, algunas sin licencia en España, que además limitan a quien gana. Solo con Bet365 casi nunca aparece la ocasión.</p>`;
 }
 function betsBtHtml() {
   const bb = DATA.bets_backtest || {};
@@ -892,6 +903,7 @@ function betsBtHtml() {
       ${seasons.map((se) => `<tr><th scope="row" class="l">${se}/${String(se + 1).slice(2)}</th>${keys.map((k) => cell(st[k], se)).join("")}</tr>`).join("")}
     </tbody></table></div>
     ${ouNote}
+    ${sharpHtml(st.mercado)}
     ${oddsCompareHtml(bb)}
     <p class="quiet small">Las casas de apuestas aciertan algo más que el modelo (mira la pestaña Aciertos) y cobran un margen en cada cuota. Por eso lo esperable es perder dinero a la larga; este apartado sirve para comprobarlo con datos, no para apostar.</p>`;
 }
@@ -956,7 +968,8 @@ function quinielaHtml() {
       <div><dt>Aciertos esperados</dt><dd>${dec(t.expected_hits, 1)}</dd></div>
       <div><dt>Premio (10 o más)</dt><dd>${dec(100 * t.p10plus, 1)} %</dd></div>
       <div><dt>Pleno de 14</dt><dd>1 entre ${Math.round(1 / Math.max(t.p14, 1e-12)).toLocaleString("es-ES")}</dd></div>
-      ${t.ev != null ? `<div><dt title="Media de lo que cobraría ese boleto, teniendo en cuenta lo que juega la gente">Premio esperado</dt><dd>${dec(t.ev, 2)} € <small class="${t.roi > 0 ? "up" : "down"}">(${t.roi > 0 ? "+" : ""}${dec(100 * t.roi, 0)} %)</small></dd></div>` : ""}
+      ${t.ev != null ? (() => { const e = t.ev_sin14 != null ? t.ev_sin14 : t.ev, r = t.ev_sin14 != null ? t.roi_sin14 : t.roi;
+        return `<div><dt title="Media de lo que cobraría ese boleto con 10 a 13 aciertos, teniendo en cuenta lo que juega la gente. El pleno de 14 se cuenta aparte.">Premio esperado (10-13)</dt><dd>${dec(e, 2)} € <small class="${r > 0 ? "up" : "down"}">(${r > 0 ? "+" : ""}${dec(100 * r, 0)} %)</small></dd></div>`; })() : ""}
       ${r ? `<div><dt>Aciertos</dt><dd class="${r.hits >= 10 ? "up" : ""}">${r.hits}</dd></div><div><dt>Premio</dt><dd class="${r.prize > 0 ? "up" : ""}">${dec(r.prize, 2)} €</dd></div>` : ""}
     </dl>${extra || ""}</article>`;
   const status = j.settled ? "Jornada terminada" : j.frozen ? "Boleto cerrado: la jornada ya ha empezado" : `Boleto abierto: se actualiza hasta el primer partido${j.updated ? ` (última vez ${fmtTs(j.updated)})` : ""}`;
@@ -1015,9 +1028,9 @@ function glanceHtml() {
   cards.push(`<div class="gl"><span class="gl__k">Partido más abierto</span><span class="gl__v">${esc(name(open.m.home))} – ${esc(name(open.m.away))}</span><span class="gl__s">${pct(open.m.p_home)} / ${pct(open.m.p_draw)} / ${pct(open.m.p_away)} %</span></div>`);
   cards.push(`<a class="gl gl--live" href="#directo" id="gl-live"><span class="gl__k">En directo</span><span class="gl__v">Resultados al momento</span><span class="gl__s">Goles, tarjetas y estadísticas</span></a>`);
   const bets = ((DATA.bets || {}).bets || []).filter((x) => x.status === "pendiente");
-  const st = (DATA.bets || {}).strategies || {};
-  const tot = Object.values(st).reduce((a, x) => a + (x.profit || 0), 0);
-  cards.push(`<a class="gl" href="#apuestas"><span class="gl__k">Apuestas simuladas</span><span class="gl__v">${bets.length} abiertas</span><span class="gl__s">Balance total <b class="${tot >= 0 ? "up" : "down"}">${eur(tot)}</b></span></a>`);
+  const sharp = (((DATA.bets_backtest || {}).strategies) || {}).mercado;
+  cards.push(`<a class="gl" href="#apuestas"><span class="gl__k">Contra el mercado</span><span class="gl__v">${bets.length} apuestas abiertas</span><span class="gl__s">${sharp && sharp.beat_close_fair != null
+    ? `Histórico: el ${Math.round(100 * sharp.beat_close_fair)} % mejora el cierre de Pinnacle` : "Dinero ficticio, medido frente al cierre"}</span></a>`);
   const js = qJornadas();
   const qd = qDefault(js);
   const qj = js.find((j) => j.date === qd);
@@ -1066,17 +1079,32 @@ function route() {
   ROUTED = true;
 }
 let ROUTED = false;
+// pestañas que agrupan varios apartados (se eligen con la barra secundaria)
+const GROUPS = {
+  clasificacion: [["clasificacion", "Clasificación"], ["equipos", "Equipos"], ["jugadores", "Jugadores y árbitros"]],
+  aciertos: [["aciertos", "Aciertos"], ["apuestas", "Contra el mercado"], ["ligas", "Otras ligas"]],
+};
 function routeNow() {
   closeSheet();
   const h = decodeURIComponent(location.hash.slice(1) || "partidos");
   const [view, arg] = h.split("/");
-  const v = ["partidos", "directo", "quiniela", "clasificacion", "equipos", "aciertos", "apuestas", "equipo", "jugadores", "ligas"].includes(view) ? view : "partidos";
+  const v = ["partidos", "directo", "quiniela", "clasificacion", "equipos", "aciertos", "apuestas", "equipo", "jugadores", "ligas", "como"].includes(view) ? view : "partidos";
   const tabv = v === "equipo" ? "equipos" : v;
+  const group = Object.keys(GROUPS).find((g) => GROUPS[g].some(([k]) => k === tabv));
+  const top = group || tabv;
   document.querySelectorAll(".view").forEach((el) => (el.hidden = el.dataset.view !== tabv));
-  document.querySelectorAll(".tabs a, .bnav a, .sheet a").forEach((a) => a.setAttribute("aria-current", a.dataset.tab === tabv ? "page" : "false"));
-  const inSheet = ["apuestas", "equipos", "jugadores", "ligas", "aciertos"].includes(tabv);
+  document.querySelectorAll(".tabs a, .bnav a").forEach((a) => a.setAttribute("aria-current", a.dataset.tab === top ? "page" : "false"));
+  document.querySelectorAll(".sheet a").forEach((a) => a.setAttribute("aria-current", a.dataset.tab === tabv ? "page" : "false"));
+  const sub = document.getElementById("subnav");
+  if (sub) {
+    sub.hidden = !group;
+    sub.innerHTML = group ? GROUPS[group].map(([k, l]) => `<a href="#${k}" aria-current="${k === tabv ? "page" : "false"}">${l}</a>`).join("") : "";
+  }
+  // en el móvil «Liga» está abajo; el resto de apartados, en «Más»
+  const inSheet = ["apuestas", "ligas", "aciertos", "como"].includes(tabv);
   const mb = document.getElementById("more-btn");
   if (mb) mb.classList.toggle("is-current", inSheet);
+  if (window.innerWidth <= 760) document.querySelectorAll('.bnav a[data-tab="clasificacion"]').forEach((a) => a.setAttribute("aria-current", ["clasificacion", "equipos", "jugadores"].includes(tabv) ? "page" : "false"));
   if (tabv === "clasificacion") {
     document.getElementById("standings").innerHTML = standingsHtml();
     document.getElementById("positions").innerHTML = positionsHtml();
@@ -1103,6 +1131,7 @@ function routeNow() {
     document.getElementById("teams").innerHTML = teamsHtml(arg || (teams[0] || [])[0]);
   }
   if (tabv === "apuestas") renderBets();
+  if (tabv === "como") document.getElementById("how").innerHTML = HOW.howHtml();
   if (tabv === "directo" && window.renderLive) { window.renderLive(); if (window.startLive) window.startLive(); }
   if (tabv === "quiniela") {
     if (arg) Q_SEL = arg;
@@ -1191,6 +1220,7 @@ async function main() {
   document.getElementById("bt-table").innerHTML = trustHtml(DATA.backtest, DATA.live);
   document.getElementById("calib").innerHTML = calibChart((DATA.backtest || {}).calibration);
   document.getElementById("glance").innerHTML = glanceHtml();
+  document.getElementById("hero-stats").innerHTML = HOW.heroHtml();
   window.addEventListener("hashchange", route);
   route();
   // los marcadores en directo se piden a ESPN solo cuando se abre «En directo» (ver Privacidad)

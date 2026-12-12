@@ -4,7 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quiniela del modelo de LaLiga</title>
-<meta name="description" content="Probabilidades de cada partido de LaLiga, cómo han cambiado y por qué.">
+<meta name="description" content="Predicciones de LaLiga con un modelo propio, comparado con las casas de apuestas y medido partido a partido. Proyecto de ciencia de datos automatizado y gratuito.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Quiniela del modelo · predicciones de LaLiga">
+<meta property="og:description" content="Un modelo propio que predice cada partido de LaLiga, se compara con las casas de apuestas y publica todo lo que mide.">
+<meta property="og:image" content="https://sergioms02.github.io/laliga-predictor/og.png">
+<meta property="og:url" content="https://sergioms02.github.io/laliga-predictor/">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#D7182A">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23D7182A'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='700' font-size='18' text-anchor='middle' fill='white'%3E1X2%3C/text%3E%3C/svg%3E">
 <link rel="preload" href="fonts/barlow-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -40,22 +46,29 @@
 
 <div class="navbar" id="navbar">
   <nav class="tabs wrap" aria-label="Secciones">
-    <a href="#partidos" data-tab="partidos">Partidos</a>
+    <a href="#partidos" data-tab="partidos">Jornada</a>
     <a href="#directo" data-tab="directo">En directo</a>
+    <a href="#clasificacion" data-tab="clasificacion">Liga</a>
     <a href="#quiniela" data-tab="quiniela">Quiniela</a>
-    <a href="#apuestas" data-tab="apuestas">Apuestas</a>
-    <a href="#clasificacion" data-tab="clasificacion">Clasificación</a>
-    <a href="#equipos" data-tab="equipos">Equipos</a>
-    <a href="#jugadores" data-tab="jugadores">Jugadores</a>
-    <a href="#ligas" data-tab="ligas">Otras ligas</a>
-    <a href="#aciertos" data-tab="aciertos">Aciertos</a>
+    <a href="#aciertos" data-tab="aciertos">Análisis</a>
+    <a href="#como" data-tab="como">Cómo funciona</a>
   </nav>
 </div>
+<nav class="subnav wrap" id="subnav" aria-label="Apartados" hidden></nav>
 
 <main class="wrap">
  <div class="view" data-view="partidos">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__text">
+      <p class="hero__kicker">Proyecto de ciencia de datos</p>
+      <h2 id="hero-title" class="hero__title">Predicciones de LaLiga con un modelo propio, medido partido a partido</h2>
+      <p class="hero__lead">Se actualiza solo cada día con datos públicos y gratuitos. Validado en seis temporadas sin ver nunca el resultado de antemano.</p>
+      <a class="hero__cta" href="#como">Cómo funciona <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="hero__stats" id="hero-stats"><span class="skel" style="height:52px;margin:12px 16px"></span><span class="skel" style="height:52px;margin:12px 16px"></span><span class="skel" style="height:52px;margin:12px 16px"></span></div>
+  </section>
   <section class="glance-section" aria-label="Resumen">
-    <div class="glance" id="glance"></div>
+    <div class="glance" id="glance"><span class="skel skel-gl" aria-hidden="true"></span><span class="skel skel-gl" aria-hidden="true"></span><span class="skel skel-gl" aria-hidden="true"></span></div>
   </section>
   <section aria-labelledby="slip-title" class="slip-section">
     <div class="section-head">
@@ -225,7 +238,7 @@
  <div class="view" data-view="apuestas" hidden>
   <section aria-labelledby="bets-title">
     <div class="section-head">
-      <h2 id="bets-title" class="section-title">Apuestas simuladas</h2>
+      <h2 id="bets-title" class="section-title">Contra el mercado</h2>
       <p class="section-note" id="bets-note">Dinero ficticio: el modelo apuesta solo, con las cuotas de Bet365, y aquí queda todo lo que habría ganado o perdido.</p>
     </div>
     <div id="bets"></div>
@@ -237,6 +250,10 @@
     </div>
     <div id="bets-bt"></div>
   </section>
+ </div>
+
+ <div class="view" data-view="como" hidden>
+  <div id="how"></div>
  </div>
 
  <div class="view" data-view="aciertos" hidden>
@@ -299,7 +316,7 @@
   </div>
 </footer>
 <nav class="bnav" aria-label="Secciones principales">
-  <a href="#partidos" data-tab="partidos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M9 5v14M14.5 9.5l1.5 1.5 3-3"/></svg>Partidos</a>
+  <a href="#partidos" data-tab="partidos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M9 5v14M14.5 9.5l1.5 1.5 3-3"/></svg>Jornada</a>
   <a href="#directo" data-tab="directo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M12 7v5l3 2"/></svg>Directo</a>
   <a href="#quiniela" data-tab="quiniela"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18H6z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg>Quiniela</a>
   <a href="#clasificacion" data-tab="clasificacion"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Liga</a>
@@ -308,15 +325,17 @@
 <div class="scrim" id="scrim"></div>
 <div class="sheet" id="sheet" role="dialog" aria-label="Más secciones" aria-modal="true">
   <div class="sheet__grab" aria-hidden="true"></div>
-  <a href="#apuestas" data-tab="apuestas">Apuestas simuladas <span aria-hidden="true">›</span></a>
+  <a href="#como" data-tab="como">Cómo funciona <span aria-hidden="true">›</span></a>
+  <a href="#aciertos" data-tab="aciertos">Aciertos y fuentes <span aria-hidden="true">›</span></a>
+  <a href="#apuestas" data-tab="apuestas">Contra el mercado <span aria-hidden="true">›</span></a>
+  <a href="#ligas" data-tab="ligas">Otras ligas, copas y Europa <span aria-hidden="true">›</span></a>
   <a href="#equipos" data-tab="equipos">Equipos <span aria-hidden="true">›</span></a>
   <a href="#jugadores" data-tab="jugadores">Jugadores y árbitros <span aria-hidden="true">›</span></a>
-  <a href="#ligas" data-tab="ligas">Otras ligas, copas y Europa <span aria-hidden="true">›</span></a>
-  <a href="#aciertos" data-tab="aciertos">Aciertos y fuentes <span aria-hidden="true">›</span></a>
   <a href="legal.html">Aviso legal y privacidad <span aria-hidden="true">›</span></a>
 </div>
 <script src="i18n.js"></script>
 <script src="extra.js"></script>
+<script src="how.js"></script>
 <script src="app.js"></script>
 <script src="live.js"></script>
 <script>if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));</script>

@@ -2,6 +2,8 @@
 
 **Web en directo: [sergioms02.github.io/laliga-predictor](https://sergioms02.github.io/laliga-predictor/)** — partidos, quiniela oficial, apuestas simuladas, clasificación proyectada, equipos y aciertos. Se actualiza sola.
 
+**En resumen.** Un modelo propio (Dixon-Coles, Elo, fuerza deducida de las cuotas y un modelo apilado) que predice cada partido de LaLiga, se valida sin fuga de datos en seis temporadas y se compara con las casas de apuestas, Polymarket y la quiniela. Con cuotas queda a un 0,5 % del error de las casas; apostando no les gana, y la web lo publica igual que lo que sí funciona. La explicación completa, con el diagrama del proceso, está en la pestaña **Cómo funciona** de la web.
+
 Predicciones probabilísticas (1X2, goles esperados, marcador, +2.5, ambos marcan) para cada partido de LaLiga, actualizadas con toda la información disponible hasta el pitido inicial: resultados, tiros y xG de las últimas temporadas, cuotas de mercado y su movimiento, árbitro, estadio y desplazamiento, descanso real (incluidos partidos de Champions, Europa League, Conference y Copa), lo que se juega cada equipo en la clasificación, historial directo, sanciones probables, horario, parones internacionales, derbis, cambios de entrenador, clima previsto, bajas detectadas en noticias y, cuando se publica, la alineación oficial (separando el impacto en ataque y en defensa).
 
 Coste: 0 €. Todo funciona sin claves; las claves gratuitas (Telegram, Gemini) solo activan extras.
@@ -12,13 +14,16 @@ Walk-forward: cada partido se predice solo con información anterior a él. Hipe
 
 | Modelo | Log-loss ↓ | Brier ↓ | RPS ↓ | Acierto |
 |---|---|---|---|---|
-| Meta-modelo (final) | 0.9774 | 0.5812 | 0.1960 | 53.4% |
-| Dixon-Coles | 0.9833 | 0.5853 | 0.1977 | 53.0% |
-| Solo Elo | 0.9864 | 0.5865 | 0.1982 | 53.2% |
-| Frecuencias históricas 1X2 | 1.0660 | 0.6439 | 0.2254 | 45.7% |
-| Uniforme (1/3 cada uno) | 1.0986 | 0.6667 | 0.2343 | 45.7% |
+| Casas de apuestas (cierre) | 0.9612 | 0.5705 | 0.1914 | 54.4% |
+| Casas de apuestas (previas) | 0.9622 | 0.5711 | 0.1918 | 54.3% |
+| **Este modelo, con cuotas** | 0.9673 | 0.5743 | 0.1934 | 53.5% |
+| **Este modelo, sin cuotas** | 0.9819 | 0.5838 | 0.1972 | 53.2% |
+| Dixon-Coles | 0.9826 | 0.5847 | 0.1977 | 53.0% |
+| Solo Elo | 0.9862 | 0.5862 | 0.1983 | 53.3% |
+| Frecuencias históricas 1X2 | 1.0673 | 0.6448 | 0.2260 | 45.4% |
+| Uniforme (1/3 cada uno) | 1.0986 | 0.6667 | 0.2344 | 45.4% |
 
-1.969 partidos de test (2021/22 a 2026/27). ejecutado con el espejo sin cuotas y sin xG (ver *Limitaciones*).
+2.051 partidos de test (2021/22 a 2026/27). según el último reentrenamiento semanal (`data/processed/backtest.json`). Con cuotas. el modelo queda a un 0.5 % del error de las casas; sin ellas. mejora a Dixon-Coles y a Elo.
 
 Qué aportaron las variables nuevas en test: con solo las variables originales, el meta-modelo seleccionado da 0,9795; con todas disponibles y la selección actual, 0,9774. La selección final solo conserva `form_shots` y `timing` (vuelta de parón, primeras jornadas, entre semana). El resto de grupos con datos no superó el filtro: mejoras de ±0,001, indistinguibles del ruido.
 
@@ -122,23 +127,23 @@ Polymarket es un mercado de predicción: el precio del «Sí» de cada contrato 
 Cada jornada se lee el boleto real (14 partidos + Pleno al 15) de combinacionganadora.com (la web de Loterías bloquea las peticiones automáticas) y se rellena:
 
 - LaLiga: el modelo de esta web. El resto, por orden: probabilidades del mercado de Betfair que publica eduardolosilla.es para todos los partidos del boleto; cuotas de Segunda (en Segunda el mercado acierta claramente más que un Dixon-Coles propio: log-loss 1,037 frente a 1,057 en 2016-2025) o un Dixon-Coles de Segunda; un **Elo europeo** (`eurelo.py`: ligas de football-data.co.uk de 25 países y cruces de Champions/Europa/Conference de ESPN, escala con LaLiga = 1500) y un **Elo de la Liga F** (resultados de ESPN); y, para equipos sin datos (regionales), una estimación por categoría, marcada como tal.
-- **Contra la mayoría**: con los porcentajes de lo que juega la gente en Loterías (también de eduardolosilla.es) se calcula el premio esperado de cada boleto (los premios se reparten entre los acertantes) y se busca el reducido con más premio esperado. La estimación se valida con una simulación independiente para no sobreajustar al ruido, pero es muy incierta: casi todo el valor viene de plenos muy improbables.
+- **Contra la mayoría**: con los porcentajes de lo que juega la gente en Loterías (también de eduardolosilla.es) se calcula el premio esperado de cada boleto (los premios se reparten entre los acertantes) y se busca el reducido con más premio esperado. El premio esperado que se muestra cuenta solo de 10 a 13 aciertos: la parte del pleno de 14 sale de un caso rarísimo, no se puede comprobar y supone que cada persona juega cada partido por separado, lo que la exagera (en 13 jornadas reales se calculaban 329 € con el pleno y se cobraron 0 €).
 - Dos boletos: **sencillo** (1 apuesta) y **reducido** (dobles y triples elegidos con programación dinámica para maximizar la probabilidad de 14 dentro de `quiniela.max_bets` apuestas). Pleno al 15 con la matriz de marcadores.
 - El boleto se congela al empezar el primer partido y se liquida con los resultados y la **tabla oficial de premios**. Historial, aciertos, premios y balance en `predictions/quiniela.json`. Un boleto rellenado con la jornada ya empezada queda fuera del balance.
 
 ### Apuestas simuladas (dinero ficticio)
 
-Cada vez que se predice, el bot "apuesta" con las cuotas de **Bet365** (las de football-data.co.uk):
+Cada vez que se predice, el bot "apuesta" 10 € ficticios con tres estrategias:
 
-- **Favorito**: 10 € al resultado más probable.
-- **Valor**: 10 € solo cuando probabilidad del modelo × cuota ≥ 1,05 (y cuota ≤ 8).
-- **Goles**: 10 € a más/menos de 2,5 cuando esa cuota tiene valor (margen 2 %).
+- **Valor**: cuando probabilidad del modelo × cuota de Bet365 ≥ 1,05 (y cuota ≤ 8).
+- **Goles**: a más/menos de 2,5 cuando esa cuota de Bet365 tiene valor (margen 2 %).
+- **Contra Pinnacle**: sin usar el modelo, a la mejor cuota del mercado cuando paga al menos un 3 % más que la probabilidad de Pinnacle sin margen (y menos de un 25 %, que suele ser una cuota errónea). Es lo que hacen los apostadores profesionales: Pinnacle es la casa que mejor acierta y las demás a veces se quedan atrás.
 
-La apuesta se actualiza con la última cuota hasta que empieza el partido, se congela y se liquida **en cuanto termina** (una ejecución cada 30 minutos lo comprueba). Para cada apuesta se guarda la primera cuota a la que la vio el modelo y la de cierre: la métrica **«frente al cierre» (CLV)** dice si el modelo detecta algo antes que el mercado, y con pocas apuestas es mucho más fiable que el beneficio.
+La apuesta se actualiza con la última cuota hasta que empieza el partido, se congela y se liquida **en cuanto termina**. Para cada apuesta se guarda el **CLV**: la primera cuota vista frente a la probabilidad de cierre de Pinnacle sin margen. Si es positivo, se apostó mejor que el precio final del mercado más fino; con pocas apuestas es mucho más fiable que el beneficio.
 
-La simulación de temporadas pasadas también compara casas: la misma estrategia con la cuota de Bet365, la media del mercado y la mejor cuota disponible (en 2021-2026 el favorito pasa de −1,2 % con Bet365 a +2,6 % con la mejor cuota; Bet365 solo ofrece la mejor cuota en el 8 % de los casos). En cada partido se muestran la mejor cuota y la media.
+Resultados en temporadas pasadas: «valor» pierde (−9,4 % en 399 apuestas de 2021-2026) porque el modelo no supera a las casas. «Contra Pinnacle» (1.277 apuestas desde 2012-13) mejora el cierre de Pinnacle en el 71 % de las apuestas (CLV medio +4,5 %), pero su rentabilidad (−1,6 %, intervalo del 90 % de −10 % a +7 %) todavía no se distingue de cero; además, la «mejor cuota» mezcla casas de todo el mundo, algunas sin licencia en España, que limitan a quien gana. Con solo Bet365 casi nunca hay ocasión. Se retiraron «Kelly» (el importe según la ventaja solo amplifica pérdidas si la ventaja no existe) y «favorito» (apostar siempre al más probable pierde el margen de la casa por construcción).
 
-Todo queda en `predictions/bets.csv` (historial completo), `predictions/bets_summary.json` (balance) y `predictions/betting_backtest.json` (lo que habría pasado en temporadas pasadas). Se configura en `config.yaml → betting`. Resultados en temporadas de prueba (2021-2026): favorito −1,2 % (1.989 apuestas), valor −6,6 % (387), goles con muy pocas apuestas, porque en goles el modelo apenas añade nada al mercado. La estrategia Kelly (las de valor con importe según la ventaja) se quitó: apostaba lo mismo que «valor» y perdía más (−10,8 %), porque ajustar el importe a la ventaja solo tiene sentido si la ventaja existe. **No es un consejo de apuesta**: las casas aciertan algo más que el modelo y cobran margen, así que lo esperable es perder a la larga.
+Todo queda en `predictions/bets.csv`, `predictions/bets_summary.json` y `predictions/betting_backtest.json` (con la tabla de sensibilidad al margen mínimo). Se configura en `config.yaml → betting`. **No es un consejo de apuesta**: las casas aciertan algo más que el modelo y cobran margen, así que lo esperable es perder a la larga.
 
 Para activarla (una vez): *Settings → Pages → Build and deployment → Source:* **GitHub Actions**. Después, *Actions → Web → Run workflow*. Quedará en `https://<tu-usuario>.github.io/laliga-predictor/` (la de este repositorio: https://sergioms02.github.io/laliga-predictor/).
 

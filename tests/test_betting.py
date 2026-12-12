@@ -19,6 +19,10 @@ def test_decide():
     assert betting.decide(p, [1.8, 3.2, 4.5], "valor", C) is None  # ninguna supera el 5 %
     assert betting.decide(p, [1.8, 3.2, 12.0], "valor", C) is None  # 0.2*12 pero cuota demasiado alta
     assert betting.decide(p, [None, 3, 3], "favorito", C) is None
+    # mercado: 0.5 * 2.1 = 1.05 ≥ 1.03; una ventaja enorme (0.5 * 3 = 1.5) se descarta como cuota errónea
+    CM = {**C, "sharp_min_edge": 0.03, "sharp_max_edge": 0.25}
+    assert betting.decide(p, [2.1, 3.2, 4.8], "mercado", CM)[0] == 0
+    assert betting.decide(p, [3.0, 3.2, 4.8], "mercado", CM) is None
     # goles: 0.6 * 1.8 = 1.08 >= 1.03
     assert betting.decide([0.6, 0.4], [1.8, 2.0], "goles", C)[0] == 0
     assert betting.decide([0.5, 0.5], [1.9, 1.9], "goles", C) is None
@@ -41,10 +45,11 @@ def test_blend_ou():
 
 
 def _pred(home="Barcelona", away="Real Madrid", p=(0.5, 0.3, 0.2), b365=(1.8, 3.8, 4.0),
-          ko="2026-10-25T15:15:00+00:00", p_over=0.6, ou=(1.8, 2.0)):
+          ko="2026-10-25T15:15:00+00:00", p_over=0.6, ou=(1.8, 2.0), pin=(0.5, 0.3, 0.2), best=(2.1, 3.3, 4.8)):
     return {"season": 2026, "date": "2026-10-25", "kickoff_utc": ko, "home": home, "away": away,
             "p_home": p[0], "p_draw": p[1], "p_away": p[2], "b365": list(b365) if b365 else None,
-            "ou": {"p_over": p_over}, "b365_ou": list(ou) if ou else None}
+            "ou": {"p_over": p_over}, "b365_ou": list(ou) if ou else None,
+            "market": list(pin) if pin else None, "odds_market": {"max": list(best)} if best else None}
 
 
 def _matches(hg=np.nan, ag=np.nan, close=None):
@@ -59,7 +64,7 @@ def test_ledger_lifecycle(settings):
     t0 = pd.Timestamp("2026-10-24T10:00", tz="UTC")
     out = betting.update(settings, _matches(), [_pred()], now=t0)
     led = out["ledger"]
-    assert set(led.strategy) == {"favorito", "valor", "goles"}
+    assert set(led.strategy) == {"valor", "goles", "mercado"}
     assert (led.status == "pendiente").all() and len(out["placed"]) == 3
     assert led.set_index("strategy").loc["valor", "pick"] == "X"
     assert led.set_index("strategy").loc["goles", "pick"] == "+2.5"
@@ -68,35 +73,41 @@ def test_ledger_lifecycle(settings):
     out = betting.update(settings, _matches(), [_pred(b365=(1.75, 3.2, 4.5), ou=(1.75, 2.1))],
                          now=t0 + pd.Timedelta(hours=5))
     led = out["ledger"].set_index("strategy")
-    assert set(led.index) == {"favorito", "goles"} and led.loc["favorito", "odds"] == 1.75
-    assert led.loc["favorito", "odds_first"] == 1.8 and not out["placed"]
-    # una vez empezado el partido no se toca, aunque cambie la predicción
-    led = betting.update(settings, _matches(), [_pred(p=(0.2, 0.3, 0.5))],
-                         now=pd.Timestamp("2026-10-25T16:00", tz="UTC"))["ledger"]
-    assert led.set_index("strategy").loc["favorito", "pick"] == "1"
-    # liquidación con cuota de cierre de Bet365 disponible
-    out = betting.update(settings, _matches(2, 1, {"b365c_h": 1.6, "b365c_o25": 1.65}), [],
-                         now=pd.Timestamp("2026-10-25T20:00", tz="UTC"))
+    assert set(led.index) == {"mercado", "goles"} and led.loc["mercado", "odds"] == 2.1
+    assert not out["placed"]
+    out = betting.update(settings, _matches(), [_pred(b365=(1.75, 3.2, 4.5), ou=(1.75, 2.1), best=(2.08, 3.2, 4.5))],
+                         now=t0 + pd.Timedelta(hours=6))
     led = out["ledger"].set_index("strategy")
-    assert led.loc["favorito", "status"] == "ganada" and led.loc["favorito", "score"] == "2-1"
-    assert led.loc["favorito", "profit"] == pytest.approx(7.5)
-    assert led.loc["favorito", "clv"] == pytest.approx(1.8 / 1.6 - 1, abs=1e-4)
+    assert led.loc["mercado", "odds"] == 2.08 and led.loc["mercado", "odds_first"] == 2.1
+    # una vez empezado el partido no se toca, aunque cambie la predicción
+    led = betting.update(settings, _matches(), [_pred(pin=(0.2, 0.3, 0.5))],
+                         now=pd.Timestamp("2026-10-25T16:00", tz="UTC"))["ledger"]
+    assert led.set_index("strategy").loc["mercado", "pick"] == "1"
+    # liquidación con cuota de cierre de Bet365 disponible
+    close = {"b365c_h": 1.6, "b365c_o25": 1.65, "odds_close_h": 1.9, "odds_close_d": 3.6, "odds_close_a": 4.6}
+    out = betting.update(settings, _matches(2, 1, close), [], now=pd.Timestamp("2026-10-25T20:00", tz="UTC"))
+    led = out["ledger"].set_index("strategy")
+    assert led.loc["mercado", "status"] == "ganada" and led.loc["mercado", "score"] == "2-1"
+    assert led.loc["mercado", "profit"] == pytest.approx(10.8)
+    assert led.loc["mercado", "clv"] == pytest.approx(2.1 / 1.6 - 1, abs=1e-4)
+    q = np.array([1 / 1.9, 1 / 3.6, 1 / 4.6])
+    assert led.loc["mercado", "clv_fair"] == pytest.approx(2.1 * q[0] / q.sum() - 1, abs=1e-4)
     assert led.loc["goles", "status"] == "ganada"  # 3 goles: más de 2,5
     assert len(out["settled"]) == 2
     s = json.loads((settings.predictions_dir / "bets_summary.json").read_text())
-    fav = s["strategies"]["favorito"]
-    assert fav["bets"] == 1 and fav["profit"] == pytest.approx(7.5) and fav["roi"] == pytest.approx(0.75)
-    assert fav["curve"][-1][1] == pytest.approx(7.5) and fav["clv"] == pytest.approx(0.125)
+    fav = s["strategies"]["mercado"]
+    assert fav["bets"] == 1 and fav["profit"] == pytest.approx(10.8) and fav["roi"] == pytest.approx(1.08)
+    assert fav["curve"][-1][1] == pytest.approx(10.8) and fav["clv_fair"] is not None
     assert "ganada" in betting.format_settled(out["settled"], s["strategies"]) or "✅" in betting.format_settled(out["settled"])
     # ya liquidada: nuevas predicciones del mismo partido no crean otra apuesta
     led = betting.update(settings, _matches(2, 1), [_pred(ko="2026-12-01T15:00:00+00:00")],
                          now=pd.Timestamp("2026-10-26", tz="UTC"))["ledger"]
-    assert (led.strategy == "favorito").sum() == 1
+    assert (led.strategy == "mercado").sum() == 1
 
 
 def test_lost_bet_and_no_odds(settings):
     t0 = pd.Timestamp("2026-10-24T10:00", tz="UTC")
-    betting.update(settings, _matches(), [_pred(b365=None, ou=None)], now=t0)
+    betting.update(settings, _matches(), [_pred(b365=None, ou=None, best=None)], now=t0)
     assert betting.load_ledger(settings).empty  # sin cuotas de Bet365 no se apuesta
     betting.update(settings, _matches(), [_pred()], now=t0)
     led = betting.update(settings, _matches(0, 2), [], now=t0 + pd.Timedelta(days=2))["ledger"]
@@ -105,7 +116,7 @@ def test_lost_bet_and_no_odds(settings):
     s = json.loads((settings.predictions_dir / "bets_summary.json").read_text())
     assert "kelly" not in s["strategies"]
     # sin cuota de cierre de Bet365 se usa la última vista (CLV 0)
-    assert s["strategies"]["favorito"]["clv"] == pytest.approx(0.0)
+    assert s["strategies"]["valor"]["clv"] == pytest.approx(0.0)
 
 
 def test_backtest_strategies(settings):
@@ -114,19 +125,26 @@ def test_backtest_strategies(settings):
     p = rng.dirichlet([5, 3, 3], n)
     y = np.array([rng.choice(3, p=pp) for pp in p])
     fair = 1 / p
-    odds = fair * 0.95  # casa con margen y probabilidades "verdaderas": se debe perder dinero
+    odds = fair * 0.95  # casa con margen y probabilidades "verdaderas": el modelo no encuentra valor
+    best = fair * rng.uniform(0.94, 1.08, (n, 3))  # la mejor cuota a veces paga más de lo justo
+    hg, ag = np.where(y == 0, 1.0, np.where(y == 1, 0.0, 0.0)), np.where(y == 2, 1.0, 0.0)
     m = pd.DataFrame({"season": np.repeat([2023, 2024], n // 2), "date": pd.date_range("2023-08-01", periods=n),
-                      "home": "A", "away": "B", "hg": 1.0, "ag": 0.0,
+                      "home": "A", "away": "B", "hg": hg, "ag": ag,
                       "b365_h": odds[:, 0], "b365_d": odds[:, 1], "b365_a": odds[:, 2],
-                      "b365c_h": odds[:, 0], "b365c_d": odds[:, 1], "b365c_a": odds[:, 2]})
+                      "b365c_h": odds[:, 0], "b365c_d": odds[:, 1], "b365c_a": odds[:, 2],
+                      "odds_h": fair[:, 0] * 0.98, "odds_d": fair[:, 1] * 0.98, "odds_a": fair[:, 2] * 0.98,
+                      "odds_close_h": fair[:, 0] * 0.98, "odds_close_d": fair[:, 1] * 0.98, "odds_close_a": fair[:, 2] * 0.98,
+                      "max_h": best[:, 0], "max_d": best[:, 1], "max_a": best[:, 2]})
     bt = pd.DataFrame({"season": m.season, "y": y, "stacker_H": p[:, 0], "stacker_D": p[:, 1], "stacker_A": p[:, 2]},
                       index=m.index)
     bt.to_csv(settings.processed_dir / "backtest_predictions.csv")
     res = betting.backtest_strategies(settings, m)
-    fav = res["strategies"]["favorito"]
-    assert fav["bets"] == n and fav["roi"] < 0 and fav["clv"] == pytest.approx(0.0)
-    assert "valor" not in res["strategies"]  # con margen ninguna apuesta tiene valor
-    assert len(fav["by_season"]) == 2
+    assert "valor" not in res["strategies"] and "favorito" not in res["strategies"]
+    mk = res["strategies"]["mercado"]
+    # apostando solo cuando la mejor cuota supera la probabilidad justa, el CLV es positivo por construcción
+    assert mk["bets"] > 500 and mk["clv_fair"] > 0.03 and mk["roi"] > 0
+    assert len(mk["by_season"]) == 2 and mk["roi_ci90"][0] < mk["roi"] < mk["roi_ci90"][1]
+    assert {(r["src"], r["edge"]) for r in mk["sensitivity"]} >= {("mejor", 0.03), ("bet365", 0.03)}
     assert (settings.predictions_dir / "betting_backtest.json").exists()
 
 
@@ -156,7 +174,7 @@ def test_odds_compare_in_backtest(settings):
     n = 800
     p = rng.dirichlet([5, 3, 3], n)
     y = np.array([rng.choice(3, p=pp) for pp in p])
-    b = 0.93 / p
+    b = rng.uniform(0.9, 1.12, (n, 3)) / p
     m = pd.DataFrame({"season": 2024, "date": pd.date_range("2024-08-01", periods=n), "home": "A", "away": "B",
                       "hg": 1.0, "ag": 0.0, "b365_h": b[:, 0], "b365_d": b[:, 1], "b365_a": b[:, 2],
                       "max_h": b[:, 0] * 1.06, "max_d": b[:, 1] * 1.06, "max_a": b[:, 2] * 1.06,
@@ -164,6 +182,6 @@ def test_odds_compare_in_backtest(settings):
     pd.DataFrame({"season": m.season, "y": y, "stacker_H": p[:, 0], "stacker_D": p[:, 1], "stacker_A": p[:, 2]},
                  index=m.index).to_csv(settings.processed_dir / "backtest_predictions.csv")
     res = betting.backtest_strategies(settings, m)
-    oc = res["odds_compare"]["favorito"]
-    assert oc["mejor"]["roi"] > oc["bet365"]["roi"]
+    oc = res["odds_compare"]["valor"]
+    assert oc["mejor"]["bets"] >= oc["bet365"]["bets"] > 0
     assert res["odds_quality"]["b365_is_best"] < 0.5

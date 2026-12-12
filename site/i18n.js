@@ -7,10 +7,21 @@
    ====================================================================== */
 const I18N = (() => {
   let lang = "es";
-  try { lang = localStorage.getItem("lang") || ((navigator.language || "").startsWith("es") ? "es" : (navigator.language || "").startsWith("en") ? "en" : "es"); } catch (e) { /* sin almacenamiento */ }
+  try { lang = localStorage.getItem("lang") || ((navigator.language || "es").toLowerCase().startsWith("es") ? "es" : "en"); } catch (e) { /* sin almacenamiento */ }
 
   const EXACT = {
     "Quiniela del modelo": "The model's pools coupon", "gana el local": "home win", "empate": "draw", "gana el visitante": "away win",
+    "Proyecto de ciencia de datos": "Data science project",
+    "Predicciones de LaLiga con un modelo propio, medido partido a partido": "LaLiga predictions from an in-house model, measured match by match",
+    "Se actualiza solo cada día con datos públicos y gratuitos. Validado en seis temporadas sin ver nunca el resultado de antemano.":
+      "Updates itself every day from free public data. Validated on six seasons without ever seeing the result in advance.",
+    "Análisis": "Analysis", "Cómo funciona": "How it works", "Contra el mercado": "Against the market", "Apartados": "Subsections",
+    "Jornada": "Round", "Mejor cuota contra Pinnacle": "Best price against Pinnacle", "Apuesta de valor del modelo": "Model value bet",
+    "Pinnacle": "Pinnacle", "Contra Pinnacle: ¿cuánto margen exigir?": "Against Pinnacle: how much edge to require?",
+    "Dónde se apuesta": "Where the bet is placed", "Margen mínimo": "Minimum edge", "CLV": "CLV", "Intervalo 90 %": "90 % interval",
+    "Desde 2020": "Since 2020", "Mejor cuota del mercado": "Best market price", "Solo Bet365": "Bet365 only", "CLV frente a Pinnacle": "CLV vs Pinnacle",
+    "¿Qué es el CLV?": "What is CLV?", "Premio esperado (10-13)": "Expected prize (10-13)",
+    "Dinero ficticio, medido frente al cierre": "Play money, measured against the close",
     "Partidos": "Matches", "En directo": "Live", "Directo": "Live", "Quiniela": "Pools", "Apuestas": "Bets", "Clasificación": "Table",
     "Liga": "League", "Equipos": "Teams", "Jugadores": "Players", "Otras ligas": "Other leagues", "Aciertos": "Track record", "Más": "More",
     "Apuestas simuladas": "Simulated bets", "Jugadores y árbitros": "Players and referees", "Otras ligas, copas y Europa": "Other leagues, cups and Europe",
@@ -123,6 +134,7 @@ const I18N = (() => {
 
   // [patrón, reemplazo] para textos con cifras o nombres
   const PATTERNS = [
+    [/^(\d+) apuestas abiertas$/, "$1 open bets"], [/^Histórico: el (\d+) % mejora el cierre de Pinnacle$/, "Back-test: $1% beat Pinnacle's close"],
     [/^Actualizado el (.+?)\. (\d+) partidos en los próximos días\.$/, "Updated $1. $2 matches in the coming days."],
     [/^Actualizado el (.+)$/, "Updated $1"], [/^en (\d+) h (\d+) min$/, "in $1 h $2 min"], [/^en (\d+) min$/, "in $1 min"], [/^en (\d+) días?$/, "in $1 days"],
     [/^(\d+) % ante (.+)$/, "$1% against $2"], [/^(\d+) partidos más hoy$/, "$1 more matches today"], [/^(\d+) abiertas?$/, "$1 open"], [/^\+(\d+) abiertas?$/, "+$1 open"],
@@ -215,7 +227,7 @@ const I18N = (() => {
     const b = document.getElementById("lang");
     if (b) {
       b.textContent = lang === "en" ? "ES" : "EN";
-      b.setAttribute("aria-label", lang === "en" ? "Ver en español" : "View in English");
+      b.setAttribute("aria-label", lang === "en" ? "ES: ver en español" : "EN: view in English");
       b.addEventListener("click", () => {
         try { localStorage.setItem("lang", lang === "en" ? "es" : "en"); } catch (e) { /* sin almacenamiento */ }
         location.reload();
