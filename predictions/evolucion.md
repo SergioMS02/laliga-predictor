@@ -1,77 +1,6 @@
 # Evolución de las probabilidades
 
-Actualizado: 2026-12-12 22:06 UTC. Umbral de cambio importante: 4 puntos.
-
-## Ath Madrid – Valencia (2026-12-13)
-
-1 ▆▆▆▇▇ · X ▂▂▂▂▂ · 2 ▁▁▁▁▁
-
-| Momento (Madrid) | 1 | X | 2 | Alineación |
-|---|---|---|---|---|
-| 06/12 16:38 | 69% | 19% | 11% |  |
-| 07/12 20:13 | 69% | 19% | 12% |  |
-| 09/12 21:53 | 69% | 20% | 12% |  |
-| 12/12 00:25 | 76% | 16% | 9% |  |
-| 12/12 13:42 | 76% | 16% | 9% |  |
-
-**Cambios importantes**
-
-- 12/12 00:25 — Ath Madrid – Valencia: empate 20% → 16%
-  - -9.7 pts · Cuotas de mercado: primeras cuotas disponibles 1.31/5.23/8.92
-  - +2.0 pts · Modelo: cambio de modelo (stacker → stacker_mercado)
-  - +3.5 pts · Fuerza según las cuotas: cuotas de los partidos ya jugados
-
-## La Coruna – Ath Bilbao (2026-12-13)
-
-1 ▃▃▃▃▃▃ · X ▃▃▃▃▃▃ · 2 ▄▄▄▄▄▄
-
-| Momento (Madrid) | 1 | X | 2 | Alineación |
-|---|---|---|---|---|
-| 06/12 16:38 | 29% | 28% | 43% |  |
-| 07/12 20:13 | 29% | 28% | 43% |  |
-| 09/12 21:53 | 28% | 28% | 44% |  |
-| 12/12 00:25 | 28% | 30% | 42% |  |
-| 12/12 13:42 | 28% | 29% | 42% |  |
-| 12/12 23:05 | 28% | 29% | 42% |  |
-
-## Sociedad – Getafe (2026-12-13)
-
-1 ▅▅▅▅▅▆▆ · X ▃▃▃▃▂▂▂ · 2 ▂▂▂▂▂▂▂
-
-| Momento (Madrid) | 1 | X | 2 | Alineación |
-|---|---|---|---|---|
-| 06/12 16:38 | 54% | 26% | 19% |  |
-| 07/12 20:13 | 56% | 26% | 19% |  |
-| 08/12 19:18 | 55% | 26% | 19% |  |
-| 09/12 21:53 | 55% | 26% | 19% |  |
-| 12/12 00:25 | 61% | 23% | 16% |  |
-| 12/12 13:42 | 63% | 22% | 15% |  |
-| 12/12 23:05 | 63% | 22% | 15% |  |
-
-**Cambios importantes**
-
-- 12/12 00:25 — Sociedad – Getafe: gana Getafe 19% → 16%
-  - -5.7 pts · Cuotas de mercado: primeras cuotas disponibles 1.53/4.17/5.81
-  - +0.9 pts · Modelo: cambio de modelo (stacker → stacker_mercado)
-  - +1.1 pts · Fuerza según las cuotas: cuotas de los partidos ya jugados
-
-## Real Madrid – Osasuna (2026-12-13)
-
-1 ▇▇██ · X ▂▂▁▁ · 2 ▁▁▁▁
-
-| Momento (Madrid) | 1 | X | 2 | Alineación |
-|---|---|---|---|---|
-| 06/12 16:38 | 81% | 13% | 6% |  |
-| 07/12 20:13 | 82% | 13% | 6% |  |
-| 12/12 00:25 | 89% | 7% | 4% |  |
-| 12/12 13:42 | 89% | 7% | 4% |  |
-
-**Cambios importantes**
-
-- 12/12 00:25 — Real Madrid – Osasuna: empate 13% → 7%
-  - -14.7 pts · Cuotas de mercado: primeras cuotas disponibles 1.12/9.04/16.13
-  - +2.7 pts · Modelo: cambio de modelo (stacker → stacker_mercado)
-  - +6.4 pts · Fuerza según las cuotas: cuotas de los partidos ya jugados
+Actualizado: 2026-12-13 21:28 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Espanol – Celta (2026-12-14)
 
@@ -97,12 +26,13 @@ Actualizado: 2026-12-12 22:06 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Valencia – Espanol (2026-12-19)
 
-1 ▄▄ · X ▃▃ · 2 ▃▃
+1 ▄▄▄ · X ▃▃▃ · 2 ▃▃▃
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 12/12 00:25 | 44% | 29% | 27% |  |
 | 12/12 13:42 | 44% | 29% | 27% |  |
+| 13/12 22:28 | 44% | 29% | 27% |  |
 
 ## Osasuna – Villarreal (2026-12-19)
 
@@ -115,10 +45,51 @@ Actualizado: 2026-12-12 22:06 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Barcelona – Sociedad (2026-12-19)
 
-1 ▇▇ · X ▁▁ · 2 ▁▁
+1 ▇▇▇ · X ▁▁▁ · 2 ▁▁▁
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 12/12 00:25 | 82% | 11% | 7% |  |
 | 12/12 23:05 | 82% | 11% | 7% |  |
+| 13/12 22:28 | 82% | 11% | 7% |  |
+
+## Vallecano – Malaga (2026-12-20)
+
+1 ▆ · X ▂ · 2 ▂
+
+| Momento (Madrid) | 1 | X | 2 | Alineación |
+|---|---|---|---|---|
+| 13/12 22:28 | 63% | 21% | 16% |  |
+
+## Celta – Ath Madrid (2026-12-20)
+
+1 ▃ · X ▃ · 2 ▄
+
+| Momento (Madrid) | 1 | X | 2 | Alineación |
+|---|---|---|---|---|
+| 13/12 22:28 | 27% | 27% | 46% |  |
+
+## Alaves – Elche (2026-12-20)
+
+1 ▅ · X ▃ · 2 ▂
+
+| Momento (Madrid) | 1 | X | 2 | Alineación |
+|---|---|---|---|---|
+| 13/12 22:28 | 51% | 26% | 23% |  |
+
+## Getafe – Levante (2026-12-20)
+
+1 ▄ · X ▃ · 2 ▃
+
+| Momento (Madrid) | 1 | X | 2 | Alineación |
+|---|---|---|---|---|
+| 13/12 22:28 | 42% | 30% | 28% |  |
+
+## La Coruna – Real Madrid (2026-12-20)
+
+1 ▁ · X ▂ · 2 ▆
+
+| Momento (Madrid) | 1 | X | 2 | Alineación |
+|---|---|---|---|---|
+| 13/12 22:28 | 12% | 19% | 69% |  |
 
