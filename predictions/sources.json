@@ -1,15 +1,15 @@
 {
- "at": "2026-12-13T21:29+00:00",
+ "at": "2026-12-15T01:34+00:00",
  "sources": {
   "football-data (histórico)": {
    "ok": true,
-   "rows": 8132,
+   "rows": 8142,
    "error": null,
    "note": null
   },
   "football-data (temporada actual)": {
    "ok": true,
-   "rows": 152,
+   "rows": 162,
    "error": null,
    "note": null
   },
@@ -51,7 +51,7 @@
   },
   "futbolfantasy (lesionados y sancionados)": {
    "ok": true,
-   "rows": 85,
+   "rows": 86,
    "error": null,
    "note": null
   },
@@ -69,7 +69,7 @@
   },
   "Polymarket (precios de partidos)": {
    "ok": true,
-   "rows": 12,
+   "rows": 10,
    "error": null,
    "note": null
   }
