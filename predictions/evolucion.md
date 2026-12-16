@@ -1,19 +1,20 @@
 # Evolución de las probabilidades
 
-Actualizado: 2026-12-15 01:34 UTC. Umbral de cambio importante: 4 puntos.
+Actualizado: 2026-12-16 02:18 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Sevilla – Santander (2026-12-19)
 
-1 ▅▅ · X ▂▂ · 2 ▂▂
+1 ▅▅▅ · X ▂▂▂ · 2 ▂▂▂
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 12/12 00:25 | 61% | 21% | 18% |  |
 | 15/12 02:33 | 61% | 21% | 18% |  |
+| 16/12 03:18 | 61% | 21% | 18% |  |
 
 ## Valencia – Espanol (2026-12-19)
 
-1 ▄▄▄▄ · X ▃▃▃▃ · 2 ▃▃▃▃
+1 ▄▄▄▄▄ · X ▃▃▃▃▃ · 2 ▃▃▃▃▃
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -21,6 +22,7 @@ Actualizado: 2026-12-15 01:34 UTC. Umbral de cambio importante: 4 puntos.
 | 12/12 13:42 | 44% | 29% | 27% |  |
 | 13/12 22:28 | 44% | 29% | 27% |  |
 | 15/12 02:33 | 44% | 29% | 27% |  |
+| 16/12 03:18 | 44% | 29% | 27% |  |
 
 ## Osasuna – Villarreal (2026-12-19)
 
@@ -44,12 +46,13 @@ Actualizado: 2026-12-15 01:34 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Vallecano – Malaga (2026-12-20)
 
-1 ▆▆ · X ▂▂ · 2 ▂▂
+1 ▆▆▆ · X ▂▂▂ · 2 ▂▂▂
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 13/12 22:28 | 63% | 21% | 16% |  |
 | 15/12 02:33 | 63% | 21% | 16% |  |
+| 16/12 03:18 | 63% | 21% | 16% |  |
 
 ## Celta – Ath Madrid (2026-12-20)
 
@@ -62,12 +65,13 @@ Actualizado: 2026-12-15 01:34 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Alaves – Elche (2026-12-20)
 
-1 ▅▅ · X ▃▃ · 2 ▂▂
+1 ▅▅▅ · X ▃▃▃ · 2 ▂▂▂
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 13/12 22:28 | 51% | 26% | 23% |  |
 | 15/12 02:33 | 51% | 26% | 23% |  |
+| 16/12 03:18 | 51% | 26% | 23% |  |
 
 ## Getafe – Levante (2026-12-20)
 
@@ -80,18 +84,20 @@ Actualizado: 2026-12-15 01:34 UTC. Umbral de cambio importante: 4 puntos.
 
 ## La Coruna – Real Madrid (2026-12-20)
 
-1 ▁▁ · X ▂▂ · 2 ▆▆
+1 ▁▁▁ · X ▂▂▂ · 2 ▆▆▆
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 13/12 22:28 | 12% | 19% | 69% |  |
 | 15/12 02:33 | 11% | 19% | 70% |  |
+| 16/12 03:18 | 11% | 19% | 70% |  |
 
 ## Ath Bilbao – Betis (2026-12-21)
 
-1 ▄ · X ▃ · 2 ▃
+1 ▄▄ · X ▃▃ · 2 ▃▃
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 15/12 02:33 | 48% | 26% | 26% |  |
+| 16/12 03:18 | 48% | 26% | 26% |  |
 
