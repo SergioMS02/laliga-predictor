@@ -1,5 +1,5 @@
 {
- "at": "2026-12-16T02:19+00:00",
+ "at": "2026-12-16T17:12+00:00",
  "sources": {
   "football-data (histórico)": {
    "ok": true,
@@ -51,7 +51,7 @@
   },
   "futbolfantasy (lesionados y sancionados)": {
    "ok": true,
-   "rows": 89,
+   "rows": 88,
    "error": null,
    "note": null
   },
