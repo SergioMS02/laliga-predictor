@@ -1,19 +1,19 @@
 [
  {
-  "generated_at": "2026-12-16T17:11:53.803154+00:00",
+  "generated_at": "2026-12-17T12:58:58.521833+00:00",
   "season": 2026,
   "date": "2026-12-19",
   "kickoff_utc": "2026-12-19T13:00:00+00:00",
   "home": "Sevilla",
   "away": "Santander",
-  "p_home": 0.6068,
-  "p_draw": 0.213,
-  "p_away": 0.1802,
+  "p_home": 0.6076,
+  "p_draw": 0.2127,
+  "p_away": 0.1797,
   "model": "stacker",
   "p_model": [
-   0.6068,
-   0.213,
-   0.1802
+   0.6076,
+   0.2127,
+   0.1797
   ],
   "polymarket": {
    "p": [
@@ -21,36 +21,36 @@
     0.196,
     0.1658
    ],
-   "volume": 1907,
-   "liquidity": 79438,
+   "volume": 1937,
+   "liquidity": 63554,
    "url": "https://polymarket.com/event/lal-sev-rrc-2026-12-19",
    "slug": "lal-sev-rrc-2026-12-19",
    "overround": -0.005,
    "used": false,
-   "reason": "poco volumen (1.907 $)",
+   "reason": "poco volumen (1.937 $)",
    "model_weight": null,
    "more": {}
   },
   "dc": {
-   "p_home": 0.626,
-   "p_draw": 0.1919,
-   "p_away": 0.1821,
-   "xg_home": 2.4773,
-   "xg_away": 1.304,
-   "p_over25": 0.7281,
-   "p_btts": 0.6723,
+   "p_home": 0.6302,
+   "p_draw": 0.1907,
+   "p_away": 0.1791,
+   "xg_home": 2.4893,
+   "xg_away": 1.2946,
+   "p_over25": 0.7285,
+   "p_btts": 0.6706,
    "top_scores": [
     [
      "2-1",
-     0.09120671813422937
+     0.09119195433762793
     ],
     [
      "1-1",
-     0.07851128092800126
+     0.07811685463384457
     ],
     [
      "3-1",
-     0.07531554029828949
+     0.0756694471747781
     ]
    ]
   },
@@ -61,19 +61,19 @@
   "elo_diff": 83.0,
   "referee": null,
   "weather": {
-   "temp_c": 18.7,
+   "temp_c": 18.6,
    "precip_mm": 0.0,
-   "wind_kmh": 24.5
+   "wind_kmh": 20.1
   },
   "market": null,
   "lineup_confirmed": false,
   "availability_source": "lesionados y sancionados",
   "deficit": [
-   0.063,
+   0.021,
    0.115
   ],
   "deficit_defence": [
-   0.045,
+   0.02,
    0.227
   ],
   "context": {
@@ -109,18 +109,6 @@
      "status": "out",
      "reason": "injury",
      "source": "futbolfantasy: Fractura de tibia · Baja hasta junio"
-    },
-    {
-     "player": "Arouna Sangante",
-     "status": "doubtful",
-     "reason": "injury",
-     "source": "futbolfantasy: Molestias sin determinar · Duda para la jornada 17"
-    },
-    {
-     "player": "Isaac Romero",
-     "status": "doubtful",
-     "reason": "injury",
-     "source": "futbolfantasy: Molestias en los isquiotibiales · Duda para la jornada 17"
     },
     {
      "player": "Miguel Sierra",
@@ -291,20 +279,6 @@
       "imp": 0
      },
      {
-      "name": "Arouna Sangante",
-      "status": "doubtful",
-      "reason": "injury",
-      "source": "futbolfantasy: Molestias sin determinar · Duda para la jornada 17",
-      "imp": 0.2
-     },
-     {
-      "name": "Isaac Romero",
-      "status": "doubtful",
-      "reason": "injury",
-      "source": "futbolfantasy: Molestias en los isquiotibiales · Duda para la jornada 17",
-      "imp": 0.3
-     },
-     {
       "name": "Miguel Sierra",
       "status": "out",
       "reason": "injury",
@@ -460,35 +434,35 @@
   "b365": null,
   "b365_ou": null,
   "ou": {
-   "p_over": 0.7281,
-   "p_over_model": 0.7281,
+   "p_over": 0.7285,
+   "p_over_model": 0.7285,
    "p_over_market": null,
    "market_src": null,
-   "p_btts": 0.6723
+   "p_btts": 0.6706
   },
   "odds_market": null,
   "markets": {
    "double_chance": {
-    "1X": 0.8099,
-    "X2": 0.3969,
-    "12": 0.7932
+    "1X": 0.8101,
+    "X2": 0.3965,
+    "12": 0.7933
    },
    "draw_no_bet": {
-    "1": 0.7603,
-    "2": 0.2397
+    "1": 0.7606,
+    "2": 0.2394
    },
    "totals": {
-    "0.5": 0.9635,
-    "1.5": 0.8675,
-    "2.5": 0.6752,
-    "3.5": 0.4588,
-    "4.5": 0.2706
+    "0.5": 0.9636,
+    "1.5": 0.8677,
+    "2.5": 0.6756,
+    "3.5": 0.4592,
+    "4.5": 0.271
    },
    "team_totals": {
     "home": {
-     "0.5": 0.8958,
-     "1.5": 0.66,
-     "2.5": 0.3936
+     "0.5": 0.896,
+     "1.5": 0.6605,
+     "2.5": 0.3941
     },
     "away": {
      "0.5": 0.7042,
@@ -496,19 +470,19 @@
      "2.5": 0.1244
     }
    },
-   "btts": 0.6364,
+   "btts": 0.6365,
    "clean_sheet": {
     "home": 0.2958,
-    "away": 0.1042
+    "away": 0.104
    },
    "margin": {
-    "home3+": 0.206,
-    "home2": 0.1812,
+    "home3+": 0.2064,
+    "home2": 0.1813,
     "home1": 0.2158,
-    "draw": 0.2068,
-    "away1": 0.1137,
-    "away2": 0.0526,
-    "away3+": 0.0239
+    "draw": 0.2067,
+    "away1": 0.1135,
+    "away2": 0.0525,
+    "away3+": 0.0238
    },
    "exact": [
     {
@@ -517,7 +491,7 @@
     },
     {
      "score": "1-1",
-     "p": 0.0906
+     "p": 0.0904
     },
     {
      "score": "2-0",
@@ -529,7 +503,7 @@
     },
     {
      "score": "1-0",
-     "p": 0.0641
+     "p": 0.064
     },
     {
      "score": "3-0",
@@ -546,149 +520,149 @@
    ],
    "asian": {
     "-2.5": {
-     "win": 0.206,
+     "win": 0.2064,
      "push": 0.0,
-     "lose": 0.794,
-     "fair_home": 4.854,
-     "fair_away": 1.259
+     "lose": 0.7936,
+     "fair_home": 4.846,
+     "fair_away": 1.26
     },
     "-2.25": {
-     "win": 0.206,
-     "push": 0.0906,
-     "lose": 0.7034,
-     "fair_home": 4.414,
-     "fair_away": 1.293
+     "win": 0.2064,
+     "push": 0.0907,
+     "lose": 0.703,
+     "fair_home": 4.407,
+     "fair_away": 1.294
     },
     "-2.0": {
-     "win": 0.206,
-     "push": 0.1812,
-     "lose": 0.6128,
-     "fair_home": 3.975,
-     "fair_away": 1.336
+     "win": 0.2064,
+     "push": 0.1813,
+     "lose": 0.6123,
+     "fair_home": 3.967,
+     "fair_away": 1.337
     },
     "-1.75": {
-     "win": 0.2966,
-     "push": 0.0906,
-     "lose": 0.6128,
-     "fair_home": 3.066,
-     "fair_away": 1.484
+     "win": 0.297,
+     "push": 0.0907,
+     "lose": 0.6123,
+     "fair_home": 3.062,
+     "fair_away": 1.485
     },
     "-1.5": {
-     "win": 0.3872,
+     "win": 0.3877,
      "push": 0.0,
-     "lose": 0.6128,
-     "fair_home": 2.582,
-     "fair_away": 1.632
+     "lose": 0.6123,
+     "fair_home": 2.579,
+     "fair_away": 1.633
     },
     "-1.25": {
-     "win": 0.3872,
+     "win": 0.3877,
      "push": 0.1079,
-     "lose": 0.5049,
-     "fair_home": 2.304,
-     "fair_away": 1.767
+     "lose": 0.5044,
+     "fair_home": 2.301,
+     "fair_away": 1.769
     },
     "-1.0": {
-     "win": 0.3872,
+     "win": 0.3877,
      "push": 0.2158,
-     "lose": 0.3969,
-     "fair_home": 2.025,
-     "fair_away": 1.976
+     "lose": 0.3965,
+     "fair_home": 2.023,
+     "fair_away": 1.978
     },
     "-0.75": {
-     "win": 0.4951,
+     "win": 0.4956,
      "push": 0.1079,
-     "lose": 0.3969,
-     "fair_home": 1.802,
-     "fair_away": 2.247
+     "lose": 0.3965,
+     "fair_home": 1.8,
+     "fair_away": 2.25
     },
     "-0.5": {
-     "win": 0.6031,
+     "win": 0.6035,
      "push": 0.0,
-     "lose": 0.3969,
-     "fair_home": 1.658,
-     "fair_away": 2.519
+     "lose": 0.3965,
+     "fair_home": 1.657,
+     "fair_away": 2.522
     },
     "-0.25": {
-     "win": 0.6031,
-     "push": 0.1034,
-     "lose": 0.2935,
-     "fair_home": 1.487,
-     "fair_away": 3.055
+     "win": 0.6035,
+     "push": 0.1033,
+     "lose": 0.2932,
+     "fair_home": 1.486,
+     "fair_away": 3.058
     },
     "0.0": {
-     "win": 0.6031,
-     "push": 0.2068,
-     "lose": 0.1901,
+     "win": 0.6035,
+     "push": 0.2067,
+     "lose": 0.1899,
      "fair_home": 1.315,
-     "fair_away": 4.172
+     "fair_away": 4.178
     },
     "0.25": {
-     "win": 0.7065,
-     "push": 0.1034,
-     "lose": 0.1901,
+     "win": 0.7068,
+     "push": 0.1033,
+     "lose": 0.1899,
      "fair_home": 1.269,
-     "fair_away": 4.716
+     "fair_away": 4.722
     },
     "0.5": {
-     "win": 0.8099,
+     "win": 0.8101,
      "push": 0.0,
-     "lose": 0.1901,
-     "fair_home": 1.235,
-     "fair_away": 5.26
+     "lose": 0.1899,
+     "fair_home": 1.234,
+     "fair_away": 5.266
     },
     "0.75": {
-     "win": 0.8099,
+     "win": 0.8101,
      "push": 0.0568,
-     "lose": 0.1333,
-     "fair_home": 1.165,
-     "fair_away": 7.076
+     "lose": 0.1331,
+     "fair_home": 1.164,
+     "fair_away": 7.086
     },
     "1.0": {
-     "win": 0.8099,
-     "push": 0.1137,
-     "lose": 0.0764,
+     "win": 0.8101,
+     "push": 0.1135,
+     "lose": 0.0763,
      "fair_home": 1.094,
-     "fair_away": 11.594
+     "fair_away": 11.611
     },
     "1.25": {
-     "win": 0.8667,
+     "win": 0.8669,
      "push": 0.0568,
-     "lose": 0.0764,
+     "lose": 0.0763,
      "fair_home": 1.088,
-     "fair_away": 12.337
+     "fair_away": 12.355
     },
     "1.5": {
-     "win": 0.9236,
+     "win": 0.9237,
      "push": 0.0,
-     "lose": 0.0764,
+     "lose": 0.0763,
      "fair_home": 1.083,
-     "fair_away": 13.081
+     "fair_away": 13.099
     }
    },
    "half_time": {
-    "1": 0.4583,
-    "X": 0.3477,
-    "2": 0.194,
-    "over_0.5": 0.7841,
-    "over_1.5": 0.4531
+    "1": 0.4586,
+    "X": 0.3475,
+    "2": 0.1939,
+    "over_0.5": 0.7843,
+    "over_1.5": 0.4534
    },
    "ht_ft": {
-    "1/1": 0.3951,
+    "1/1": 0.3954,
     "1/X": 0.0465,
     "1/2": 0.0167,
     "X/1": 0.1754,
-    "X/X": 0.1026,
-    "X/2": 0.0697,
-    "2/1": 0.0382,
+    "X/X": 0.1025,
+    "X/2": 0.0696,
+    "2/1": 0.0383,
     "2/X": 0.0465,
-    "2/2": 0.1093
+    "2/2": 0.1092
    },
    "quinigol": {
     "home": [
-     0.1042,
-     0.2357,
-     0.2665,
-     0.3936
+     0.104,
+     0.2354,
+     0.2664,
+     0.3941
     ],
     "away": [
      0.2958,
@@ -698,14 +672,14 @@
     ],
     "joint": [
      [
-      0.0365,
+      0.0364,
       0.0319,
-      0.0229,
-      0.013
+      0.0228,
+      0.0129
      ],
      [
-      0.0641,
-      0.0906,
+      0.064,
+      0.0904,
       0.0517,
       0.0293
      ],
@@ -716,15 +690,15 @@
       0.0332
      ],
      [
-      0.1164,
-      0.1418,
-      0.0864,
+      0.1166,
+      0.142,
+      0.0865,
       0.049
      ]
     ]
    },
    "goals": [
-    2.261,
+    2.263,
     1.218
    ]
   },
@@ -733,39 +707,39 @@
    "home": [
     {
      "name": "Felix Correia",
-     "p": 0.369,
+     "p": 0.37,
      "xg90": 0.25
     },
     {
      "name": "Youssouf Fofana",
-     "p": 0.366,
+     "p": 0.368,
      "xg90": 0.25
     },
     {
      "name": "Lucas Stassin",
-     "p": 0.351,
+     "p": 0.353,
      "xg90": 0.25
     },
     {
      "name": "Rubén Vargas",
-     "p": 0.279,
+     "p": 0.28,
      "xg90": 0.18
     },
     {
      "name": "Juan Iglesias",
-     "p": 0.106,
+     "p": 0.107,
      "xg90": 0.06
     }
    ],
    "away": [
     {
      "name": "Yassir Zabiri",
-     "p": 0.425,
+     "p": 0.423,
      "xg90": 0.66
     },
     {
      "name": "Sergio Canales",
-     "p": 0.153,
+     "p": 0.152,
      "xg90": 0.19
     },
     {
@@ -775,12 +749,12 @@
     },
     {
      "name": "Jeanuël Belocian",
-     "p": 0.048,
+     "p": 0.047,
      "xg90": 0.05
     },
     {
      "name": "Iñigo Vicente",
-     "p": 0.035,
+     "p": 0.034,
      "xg90": 0.04
     }
    ]
@@ -839,8 +813,7 @@
      "att": 0.01,
      "goals": 0,
      "minutes": 290,
-     "status": "duda",
-     "source": "futbolfantasy: Molestias sin determinar · Duda para la jornada 17"
+     "status": "disponible"
     },
     {
      "name": "Kike Salas",
@@ -1086,8 +1059,7 @@
      "att": 0.23,
      "goals": 3,
      "minutes": 328,
-     "status": "duda",
-     "source": "futbolfantasy: Molestias en los isquiotibiales · Duda para la jornada 17"
+     "status": "disponible"
     },
     {
      "name": "Chidera Ejuke",
@@ -1395,7 +1367,7 @@
    "corners_total": 10.64,
    "p_corners_over": {
     "8.5": 0.735,
-    "9.5": 0.62,
+    "9.5": 0.619,
     "10.5": 0.497
    },
    "p_red": 0.236,
@@ -1454,8 +1426,8 @@
     1.31
    ],
    "xg_adj": [
-    2.48,
-    1.3
+    2.49,
+    1.29
    ],
    "p_full": [
     0.5996,
@@ -1463,16 +1435,16 @@
     0.1979
    ],
    "p_adj": [
-    0.626,
-    0.1919,
-    0.1821
+    0.6302,
+    0.1907,
+    0.1791
    ]
   },
   "ratings_mercado": {
    "p": [
     0.5888,
     0.2255,
-    0.1857
+    0.1858
    ],
    "w": 0.75
   },
@@ -1480,28 +1452,28 @@
    "home": "Sevilla",
    "away": "Santander",
    "date": "2026-12-19",
-   "from_ts": "2026-12-16T02:18:10.874828+00:00",
-   "to_ts": "2026-12-16T17:11:53.803154+00:00",
+   "from_ts": "2026-12-16T17:11:53.803154+00:00",
+   "to_ts": "2026-12-17T12:58:58.521833+00:00",
    "p_from": [
     0.6068,
     0.213,
     0.1802
    ],
    "p_to": [
-    0.6068,
-    0.213,
-    0.1802
+    0.6076,
+    0.2127,
+    0.1797
    ],
    "delta_pts": [
-    0.0,
-    0.0,
-    0.0
+    0.1,
+    -0.0,
+    -0.1
    ],
    "important": false
   }
  },
  {
-  "generated_at": "2026-12-16T17:11:53.803154+00:00",
+  "generated_at": "2026-12-17T12:58:58.521833+00:00",
   "season": 2026,
   "date": "2026-12-19",
   "kickoff_utc": "2026-12-19T15:15:00+00:00",
@@ -1509,62 +1481,62 @@
   "away": "Espanol",
   "p_home": 0.4375,
   "p_draw": 0.2883,
-  "p_away": 0.2741,
+  "p_away": 0.2742,
   "model": "stacker",
   "p_model": [
    0.4375,
    0.2883,
-   0.2741
+   0.2742
   ],
   "polymarket": {
    "p": [
-    0.4472,
-    0.2864,
-    0.2663
+    0.4527,
+    0.2836,
+    0.2637
    ],
-   "volume": 211,
-   "liquidity": 57037,
+   "volume": 268,
+   "liquidity": 62521,
    "url": "https://polymarket.com/event/lal-val-esp-2026-12-19",
    "slug": "lal-val-esp-2026-12-19",
-   "overround": -0.005,
+   "overround": 0.005,
    "used": false,
-   "reason": "poco volumen (211 $)",
+   "reason": "poco volumen (268 $)",
    "model_weight": null,
    "more": {}
   },
   "dc": {
-   "p_home": 0.4121,
+   "p_home": 0.412,
    "p_draw": 0.3086,
    "p_away": 0.2793,
-   "xg_home": 1.2118,
-   "xg_away": 0.9493,
-   "p_over25": 0.3668,
+   "xg_home": 1.2119,
+   "xg_away": 0.9494,
+   "p_over25": 0.3669,
    "p_btts": 0.4393,
    "top_scores": [
     [
      "1-1",
-     0.14129635809658544
+     0.14129306781854703
     ],
     [
      "1-0",
-     0.1308234534010146
+     0.13081015056983966
     ],
     [
      "0-0",
-     0.12397543581546236
+     0.12395553500005113
     ]
    ]
   },
   "xg_base": [
    1.224,
-   0.944
+   0.945
   ],
   "elo_diff": 95.1,
   "referee": null,
   "weather": {
-   "temp_c": 21.9,
+   "temp_c": 21.1,
    "precip_mm": 0.0,
-   "wind_kmh": 23.3
+   "wind_kmh": 26.7
   },
   "market": null,
   "lineup_confirmed": false,
@@ -1895,8 +1867,8 @@
   "b365": null,
   "b365_ou": null,
   "ou": {
-   "p_over": 0.3668,
-   "p_over_model": 0.3668,
+   "p_over": 0.3669,
+   "p_over_model": 0.3669,
    "p_over_market": null,
    "market_src": null,
    "p_btts": 0.4393
@@ -1904,55 +1876,55 @@
   "odds_market": null,
   "markets": {
    "double_chance": {
-    "1X": 0.74,
-    "X2": 0.566,
-    "12": 0.694
+    "1X": 0.7302,
+    "X2": 0.5772,
+    "12": 0.6926
    },
    "draw_no_bet": {
-    "1": 0.6254,
-    "2": 0.3746
+    "1": 0.6105,
+    "2": 0.3895
    },
    "totals": {
     "0.5": 0.8761,
-    "1.5": 0.6445,
+    "1.5": 0.6446,
     "2.5": 0.3668,
     "3.5": 0.173,
     "4.5": 0.0683
    },
    "team_totals": {
     "home": {
-     "0.5": 0.7144,
-     "1.5": 0.3564,
-     "2.5": 0.1322
+     "0.5": 0.7083,
+     "1.5": 0.3489,
+     "2.5": 0.1275
     },
     "away": {
-     "0.5": 0.5967,
-     "1.5": 0.2304,
-     "2.5": 0.0642
+     "0.5": 0.6051,
+     "1.5": 0.2381,
+     "2.5": 0.0677
     }
    },
-   "btts": 0.4349,
+   "btts": 0.4373,
    "clean_sheet": {
-    "home": 0.4033,
-    "away": 0.2856
+    "home": 0.3949,
+    "away": 0.2917
    },
    "margin": {
-    "home3+": 0.0691,
-    "home2": 0.13,
-    "home1": 0.2349,
-    "draw": 0.306,
-    "away1": 0.1679,
-    "away2": 0.0683,
-    "away3+": 0.0239
+    "home3+": 0.0654,
+    "home2": 0.1259,
+    "home1": 0.2315,
+    "draw": 0.3074,
+    "away1": 0.1724,
+    "away2": 0.0716,
+    "away3+": 0.0258
    },
    "exact": [
     {
      "score": "1-1",
-     "p": 0.1398
+     "p": 0.1406
     },
     {
      "score": "1-0",
-     "p": 0.1357
+     "p": 0.1332
     },
     {
      "score": "0-0",
@@ -1960,207 +1932,207 @@
     },
     {
      "score": "0-1",
-     "p": 0.0959
+     "p": 0.0983
     },
     {
      "score": "2-0",
-     "p": 0.0904
+     "p": 0.0874
     },
     {
      "score": "2-1",
-     "p": 0.0821
+     "p": 0.0812
     },
     {
      "score": "1-2",
-     "p": 0.0595
+     "p": 0.0612
     },
     {
      "score": "0-2",
-     "p": 0.0475
+     "p": 0.0497
     }
    ],
    "asian": {
     "-2.5": {
-     "win": 0.0691,
+     "win": 0.0654,
      "push": 0.0,
-     "lose": 0.9309,
-     "fair_home": 14.478,
-     "fair_away": 1.074
+     "lose": 0.9346,
+     "fair_home": 15.3,
+     "fair_away": 1.07
     },
     "-2.25": {
-     "win": 0.0691,
-     "push": 0.065,
-     "lose": 0.8659,
-     "fair_home": 13.537,
-     "fair_away": 1.08
+     "win": 0.0654,
+     "push": 0.063,
+     "lose": 0.8717,
+     "fair_home": 14.336,
+     "fair_away": 1.075
     },
     "-2.0": {
-     "win": 0.0691,
-     "push": 0.13,
-     "lose": 0.8009,
-     "fair_home": 12.596,
-     "fair_away": 1.086
+     "win": 0.0654,
+     "push": 0.1259,
+     "lose": 0.8087,
+     "fair_home": 13.373,
+     "fair_away": 1.081
     },
     "-1.75": {
-     "win": 0.1341,
-     "push": 0.065,
-     "lose": 0.8009,
-     "fair_home": 6.974,
-     "fair_away": 1.167
+     "win": 0.1283,
+     "push": 0.063,
+     "lose": 0.8087,
+     "fair_home": 7.302,
+     "fair_away": 1.159
     },
     "-1.5": {
-     "win": 0.1991,
+     "win": 0.1913,
      "push": 0.0,
-     "lose": 0.8009,
-     "fair_home": 5.023,
-     "fair_away": 1.249
+     "lose": 0.8087,
+     "fair_home": 5.227,
+     "fair_away": 1.237
     },
     "-1.25": {
-     "win": 0.1991,
-     "push": 0.1175,
-     "lose": 0.6835,
-     "fair_home": 4.433,
-     "fair_away": 1.291
+     "win": 0.1913,
+     "push": 0.1157,
+     "lose": 0.6929,
+     "fair_home": 4.622,
+     "fair_away": 1.276
     },
     "-1.0": {
-     "win": 0.1991,
-     "push": 0.2349,
-     "lose": 0.566,
-     "fair_home": 3.843,
-     "fair_away": 1.352
+     "win": 0.1913,
+     "push": 0.2315,
+     "lose": 0.5772,
+     "fair_home": 4.017,
+     "fair_away": 1.331
     },
     "-0.75": {
-     "win": 0.3165,
-     "push": 0.1175,
-     "lose": 0.566,
-     "fair_home": 2.788,
-     "fair_away": 1.559
+     "win": 0.3071,
+     "push": 0.1157,
+     "lose": 0.5772,
+     "fair_home": 2.88,
+     "fair_away": 1.532
     },
     "-0.5": {
-     "win": 0.434,
+     "win": 0.4228,
      "push": 0.0,
-     "lose": 0.566,
-     "fair_home": 2.304,
-     "fair_away": 1.767
+     "lose": 0.5772,
+     "fair_home": 2.365,
+     "fair_away": 1.733
     },
     "-0.25": {
-     "win": 0.434,
-     "push": 0.153,
-     "lose": 0.413,
-     "fair_home": 1.952,
-     "fair_away": 2.051
+     "win": 0.4228,
+     "push": 0.1537,
+     "lose": 0.4235,
+     "fair_home": 2.002,
+     "fair_away": 1.998
     },
     "0.0": {
-     "win": 0.434,
-     "push": 0.306,
-     "lose": 0.26,
-     "fair_home": 1.599,
-     "fair_away": 2.669
+     "win": 0.4228,
+     "push": 0.3074,
+     "lose": 0.2698,
+     "fair_home": 1.638,
+     "fair_away": 2.567
     },
     "0.25": {
-     "win": 0.587,
-     "push": 0.153,
-     "lose": 0.26,
-     "fair_home": 1.443,
-     "fair_away": 3.258
+     "win": 0.5765,
+     "push": 0.1537,
+     "lose": 0.2698,
+     "fair_home": 1.468,
+     "fair_away": 3.137
     },
     "0.5": {
-     "win": 0.74,
+     "win": 0.7302,
      "push": 0.0,
-     "lose": 0.26,
-     "fair_home": 1.351,
-     "fair_away": 3.846
+     "lose": 0.2698,
+     "fair_home": 1.369,
+     "fair_away": 3.707
     },
     "0.75": {
-     "win": 0.74,
-     "push": 0.0839,
-     "lose": 0.1761,
-     "fair_home": 1.238,
-     "fair_away": 5.203
+     "win": 0.7302,
+     "push": 0.0862,
+     "lose": 0.1836,
+     "fair_home": 1.251,
+     "fair_away": 4.978
     },
     "1.0": {
-     "win": 0.74,
-     "push": 0.1679,
-     "lose": 0.0921,
-     "fair_home": 1.125,
-     "fair_away": 9.031
+     "win": 0.7302,
+     "push": 0.1724,
+     "lose": 0.0974,
+     "fair_home": 1.133,
+     "fair_away": 8.5
     },
     "1.25": {
-     "win": 0.8239,
-     "push": 0.0839,
-     "lose": 0.0921,
-     "fair_home": 1.112,
-     "fair_away": 9.942
+     "win": 0.8164,
+     "push": 0.0862,
+     "lose": 0.0974,
+     "fair_home": 1.119,
+     "fair_away": 9.385
     },
     "1.5": {
-     "win": 0.9079,
+     "win": 0.9026,
      "push": 0.0,
-     "lose": 0.0921,
-     "fair_home": 1.101,
-     "fair_away": 10.853
+     "lose": 0.0974,
+     "fair_home": 1.108,
+     "fair_away": 10.27
     }
    },
    "half_time": {
-    "1": 0.3139,
-    "X": 0.476,
-    "2": 0.2101,
+    "1": 0.3073,
+    "X": 0.4765,
+    "2": 0.2161,
     "over_0.5": 0.6141,
     "over_1.5": 0.2467
    },
    "ht_ft": {
-    "1/1": 0.2556,
-    "1/X": 0.0456,
-    "1/2": 0.0127,
-    "X/1": 0.1683,
-    "X/X": 0.1974,
-    "X/2": 0.1103,
-    "2/1": 0.0188,
-    "2/X": 0.0456,
-    "2/2": 0.1457
+    "1/1": 0.2482,
+    "1/X": 0.046,
+    "1/2": 0.0132,
+    "X/1": 0.1648,
+    "X/X": 0.198,
+    "X/2": 0.1137,
+    "2/1": 0.0186,
+    "2/X": 0.046,
+    "2/2": 0.1516
    },
    "quinigol": {
     "home": [
-     0.2856,
-     0.3579,
-     0.2242,
-     0.1322
+     0.2917,
+     0.3594,
+     0.2214,
+     0.1275
     ],
     "away": [
-     0.4033,
-     0.3662,
-     0.1663,
-     0.0642
+     0.3949,
+     0.3669,
+     0.1704,
+     0.0677
     ],
     "joint": [
      [
       0.1239,
-      0.0959,
-      0.0475,
-      0.0183
+      0.0983,
+      0.0497,
+      0.0198
      ],
      [
-      0.1357,
-      0.1398,
-      0.0595,
-      0.023
+      0.1332,
+      0.1406,
+      0.0612,
+      0.0243
      ],
      [
-      0.0904,
-      0.0821,
-      0.0373,
-      0.0144
+      0.0874,
+      0.0812,
+      0.0377,
+      0.015
      ],
      [
-      0.0533,
-      0.0484,
-      0.022,
-      0.0085
+      0.0504,
+      0.0468,
+      0.0217,
+      0.0086
      ]
     ]
    },
    "goals": [
-    1.253,
-    0.908
+    1.232,
+    0.929
    ]
   },
   "espn_id": "401882757",
@@ -2850,12 +2822,12 @@
     0.95
    ],
    "p_full": [
-    0.4168,
+    0.4167,
     0.3075,
     0.2757
    ],
    "p_adj": [
-    0.4121,
+    0.412,
     0.3086,
     0.2793
    ]
@@ -2863,7 +2835,7 @@
   "ratings_mercado": {
    "p": [
     0.4477,
-    0.2787,
+    0.2786,
     0.2737
    ],
    "w": 0.75
@@ -2871,20 +2843,20 @@
   "movement": null
  },
  {
-  "generated_at": "2026-12-16T17:11:53.803154+00:00",
+  "generated_at": "2026-12-17T12:58:58.521833+00:00",
   "season": 2026,
   "date": "2026-12-19",
   "kickoff_utc": "2026-12-19T17:30:00+00:00",
   "home": "Osasuna",
   "away": "Villarreal",
-  "p_home": 0.2975,
+  "p_home": 0.2977,
   "p_draw": 0.2621,
-  "p_away": 0.4404,
+  "p_away": 0.4402,
   "model": "stacker",
   "p_model": [
-   0.2975,
+   0.2977,
    0.2621,
-   0.4404
+   0.4402
   ],
   "polymarket": {
    "p": [
@@ -2892,60 +2864,60 @@
     0.2637,
     0.4229
    ],
-   "volume": 2311,
-   "liquidity": 60874,
+   "volume": 2345,
+   "liquidity": 79983,
    "url": "https://polymarket.com/event/lal-osa-vil-2026-12-19",
    "slug": "lal-osa-vil-2026-12-19",
    "overround": 0.005,
    "used": false,
-   "reason": "poco volumen (2.311 $)",
+   "reason": "poco volumen (2.345 $)",
    "model_weight": null,
    "more": {}
   },
   "dc": {
-   "p_home": 0.2553,
-   "p_draw": 0.2471,
-   "p_away": 0.4976,
-   "xg_home": 1.223,
-   "xg_away": 1.781,
-   "p_over25": 0.5777,
-   "p_btts": 0.5939,
+   "p_home": 0.2567,
+   "p_draw": 0.247,
+   "p_away": 0.4963,
+   "xg_home": 1.2287,
+   "xg_away": 1.7809,
+   "p_over25": 0.579,
+   "p_btts": 0.5953,
    "top_scores": [
     [
      "1-1",
-     0.11516496323389172
+     0.11504694917610032
     ],
     [
      "1-2",
-     0.09618556574555413
+     0.09608204263433476
     ],
     [
      "0-1",
-     0.08116418315597729
+     0.08067265539275081
     ]
    ]
   },
   "xg_base": [
    1.167,
-   1.669
+   1.67
   ],
   "elo_diff": -75.4,
   "referee": null,
   "weather": {
-   "temp_c": 9.4,
+   "temp_c": 8.2,
    "precip_mm": 0.0,
-   "wind_kmh": 21.6
+   "wind_kmh": 18.1
   },
   "market": null,
   "lineup_confirmed": false,
   "availability_source": "lesionados y sancionados",
   "deficit": [
    0.104,
-   0.137
+   0.138
   ],
   "deficit_defence": [
    0.286,
-   0.209
+   0.225
   ],
   "context": {
    "stake_diff_late": -0.082,
@@ -3279,88 +3251,88 @@
   "b365": null,
   "b365_ou": null,
   "ou": {
-   "p_over": 0.5777,
-   "p_over_model": 0.5777,
+   "p_over": 0.579,
+   "p_over_model": 0.579,
    "p_over_market": null,
    "market_src": null,
-   "p_btts": 0.5939
+   "p_btts": 0.5953
   },
   "odds_market": null,
   "markets": {
    "double_chance": {
-    "1X": 0.5578,
+    "1X": 0.5575,
     "X2": 0.7086,
-    "12": 0.7336
+    "12": 0.7339
    },
    "draw_no_bet": {
-    "1": 0.3972,
-    "2": 0.6028
+    "1": 0.3971,
+    "2": 0.6029
    },
    "totals": {
-    "0.5": 0.9291,
-    "1.5": 0.7706,
-    "2.5": 0.5219,
-    "3.5": 0.3001,
-    "4.5": 0.1468
+    "0.5": 0.9294,
+    "1.5": 0.7714,
+    "2.5": 0.5231,
+    "3.5": 0.3012,
+    "4.5": 0.1475
    },
    "team_totals": {
     "home": {
-     "0.5": 0.7036,
-     "1.5": 0.3431,
-     "2.5": 0.124
+     "0.5": 0.7042,
+     "1.5": 0.3439,
+     "2.5": 0.1244
     },
     "away": {
-     "0.5": 0.7873,
-     "1.5": 0.4581,
-     "2.5": 0.2033
+     "0.5": 0.788,
+     "1.5": 0.4591,
+     "2.5": 0.2041
     }
    },
-   "btts": 0.5618,
+   "btts": 0.5627,
    "clean_sheet": {
-    "home": 0.2127,
-    "away": 0.2964
+    "home": 0.212,
+    "away": 0.2958
    },
    "margin": {
     "home3+": 0.0403,
     "home2": 0.0837,
-    "home1": 0.1675,
-    "draw": 0.2664,
-    "away1": 0.2154,
-    "away2": 0.1356,
-    "away3+": 0.0912
+    "home1": 0.1674,
+    "draw": 0.2661,
+    "away1": 0.2153,
+    "away2": 0.1357,
+    "away3+": 0.0915
    },
    "exact": [
     {
      "score": "1-1",
-     "p": 0.1265
+     "p": 0.1263
     },
     {
      "score": "1-2",
-     "p": 0.0918
+     "p": 0.0919
     },
     {
      "score": "0-1",
-     "p": 0.0897
+     "p": 0.0894
     },
     {
      "score": "0-2",
-     "p": 0.0755
+     "p": 0.0754
     },
     {
      "score": "2-1",
-     "p": 0.0721
+     "p": 0.0722
     },
     {
      "score": "0-0",
-     "p": 0.0709
+     "p": 0.0706
     },
     {
      "score": "1-0",
-     "p": 0.0688
+     "p": 0.0686
     },
     {
      "score": "2-2",
-     "p": 0.0558
+     "p": 0.056
     }
    ],
    "asian": {
@@ -3368,56 +3340,56 @@
      "win": 0.0403,
      "push": 0.0,
      "lose": 0.9597,
-     "fair_home": 24.84,
+     "fair_home": 24.791,
      "fair_away": 1.042
     },
     "-2.25": {
      "win": 0.0403,
      "push": 0.0418,
-     "lose": 0.9179,
-     "fair_home": 23.8,
+     "lose": 0.9178,
+     "fair_home": 23.754,
      "fair_away": 1.044
     },
     "-2.0": {
      "win": 0.0403,
      "push": 0.0837,
-     "lose": 0.8761,
-     "fair_home": 22.761,
+     "lose": 0.876,
+     "fair_home": 22.717,
      "fair_away": 1.046
     },
     "-1.75": {
-     "win": 0.0821,
+     "win": 0.0822,
      "push": 0.0418,
-     "lose": 0.8761,
-     "fair_home": 11.672,
+     "lose": 0.876,
+     "fair_home": 11.659,
      "fair_away": 1.094
     },
     "-1.5": {
-     "win": 0.1239,
+     "win": 0.124,
      "push": 0.0,
-     "lose": 0.8761,
-     "fair_home": 8.069,
-     "fair_away": 1.141
+     "lose": 0.876,
+     "fair_home": 8.063,
+     "fair_away": 1.142
     },
     "-1.25": {
-     "win": 0.1239,
+     "win": 0.124,
      "push": 0.0837,
      "lose": 0.7923,
-     "fair_home": 7.394,
-     "fair_away": 1.156
+     "fair_home": 7.388,
+     "fair_away": 1.157
     },
     "-1.0": {
-     "win": 0.1239,
-     "push": 0.1675,
+     "win": 0.124,
+     "push": 0.1674,
      "lose": 0.7086,
-     "fair_home": 6.718,
+     "fair_home": 6.713,
      "fair_away": 1.175
     },
     "-0.75": {
      "win": 0.2077,
      "push": 0.0837,
      "lose": 0.7086,
-     "fair_home": 4.412,
+     "fair_home": 4.411,
      "fair_away": 1.293
     },
     "-0.5": {
@@ -3429,122 +3401,122 @@
     },
     "-0.25": {
      "win": 0.2914,
-     "push": 0.1332,
-     "lose": 0.5754,
-     "fair_home": 2.974,
+     "push": 0.1331,
+     "lose": 0.5755,
+     "fair_home": 2.975,
      "fair_away": 1.506
     },
     "0.0": {
      "win": 0.2914,
-     "push": 0.2664,
-     "lose": 0.4422,
-     "fair_home": 2.517,
+     "push": 0.2661,
+     "lose": 0.4425,
+     "fair_home": 2.518,
      "fair_away": 1.659
     },
     "0.25": {
-     "win": 0.4246,
-     "push": 0.1332,
-     "lose": 0.4422,
-     "fair_home": 2.041,
-     "fair_away": 1.96
+     "win": 0.4245,
+     "push": 0.1331,
+     "lose": 0.4425,
+     "fair_home": 2.042,
+     "fair_away": 1.959
     },
     "0.5": {
-     "win": 0.5578,
+     "win": 0.5575,
      "push": 0.0,
-     "lose": 0.4422,
-     "fair_home": 1.793,
-     "fair_away": 2.262
+     "lose": 0.4425,
+     "fair_home": 1.794,
+     "fair_away": 2.26
     },
     "0.75": {
-     "win": 0.5578,
-     "push": 0.1077,
-     "lose": 0.3345,
-     "fair_home": 1.6,
-     "fair_away": 2.668
+     "win": 0.5575,
+     "push": 0.1076,
+     "lose": 0.3348,
+     "fair_home": 1.601,
+     "fair_away": 2.665
     },
     "1.0": {
-     "win": 0.5578,
-     "push": 0.2154,
-     "lose": 0.2268,
-     "fair_home": 1.407,
-     "fair_away": 3.46
+     "win": 0.5575,
+     "push": 0.2153,
+     "lose": 0.2272,
+     "fair_home": 1.408,
+     "fair_away": 3.454
     },
     "1.25": {
-     "win": 0.6655,
-     "push": 0.1077,
-     "lose": 0.2268,
-     "fair_home": 1.341,
-     "fair_away": 3.934
+     "win": 0.6652,
+     "push": 0.1076,
+     "lose": 0.2272,
+     "fair_home": 1.342,
+     "fair_away": 3.928
     },
     "1.5": {
-     "win": 0.7732,
+     "win": 0.7728,
      "push": 0.0,
-     "lose": 0.2268,
-     "fair_home": 1.293,
-     "fair_away": 4.409
+     "lose": 0.2272,
+     "fair_home": 1.294,
+     "fair_away": 4.401
     }
    },
    "half_time": {
-    "1": 0.2467,
-    "X": 0.4143,
-    "2": 0.339,
-    "over_0.5": 0.7041,
-    "over_1.5": 0.3438
+    "1": 0.2468,
+    "X": 0.4138,
+    "2": 0.3394,
+    "over_0.5": 0.7048,
+    "over_1.5": 0.3446
    },
    "ht_ft": {
     "1/1": 0.1693,
-    "1/X": 0.0511,
-    "1/2": 0.0263,
-    "X/1": 0.1107,
-    "X/X": 0.1484,
-    "X/2": 0.1552,
-    "2/1": 0.0193,
-    "2/X": 0.0511,
-    "2/2": 0.2686
+    "1/X": 0.0512,
+    "1/2": 0.0264,
+    "X/1": 0.1106,
+    "X/X": 0.1481,
+    "X/2": 0.1551,
+    "2/1": 0.0194,
+    "2/X": 0.0512,
+    "2/2": 0.2688
    },
    "quinigol": {
     "home": [
-     0.2964,
-     0.3604,
-     0.2191,
-     0.124
+     0.2958,
+     0.3603,
+     0.2194,
+     0.1244
     ],
     "away": [
-     0.2127,
-     0.3292,
-     0.2548,
-     0.2033
+     0.212,
+     0.3289,
+     0.255,
+     0.2041
     ],
     "joint": [
      [
-      0.0709,
-      0.0897,
-      0.0755,
-      0.0603
+      0.0706,
+      0.0894,
+      0.0754,
+      0.0604
      ],
      [
-      0.0688,
-      0.1265,
-      0.0918,
-      0.0733
+      0.0686,
+      0.1263,
+      0.0919,
+      0.0735
      ],
      [
-      0.0466,
-      0.0721,
-      0.0558,
-      0.0446
+      0.0465,
+      0.0722,
+      0.056,
+      0.0448
      ],
      [
       0.0264,
-      0.0408,
-      0.0316,
-      0.0252
+      0.0409,
+      0.0317,
+      0.0254
      ]
     ]
    },
    "goals": [
-    1.216,
-    1.548
+    1.218,
+    1.551
    ]
   },
   "espn_id": "401882760",
@@ -3552,7 +3524,7 @@
    "home": [
     {
      "name": "Ante Budimir",
-     "p": 0.365,
+     "p": 0.367,
      "xg90": 0.62
     },
     {
@@ -4225,45 +4197,45 @@
     1.67
    ],
    "xg_adj": [
-    1.22,
+    1.23,
     1.78
    ],
    "p_full": [
     0.2592,
-    0.2573,
-    0.4835
+    0.2572,
+    0.4836
    ],
    "p_adj": [
-    0.2553,
-    0.2471,
-    0.4976
+    0.2567,
+    0.247,
+    0.4963
    ]
   },
   "ratings_mercado": {
    "p": [
-    0.3301,
+    0.3302,
     0.2659,
-    0.4041
+    0.4039
    ],
    "w": 0.75
   },
   "movement": null
  },
  {
-  "generated_at": "2026-12-16T17:11:53.803154+00:00",
+  "generated_at": "2026-12-17T12:58:58.521833+00:00",
   "season": 2026,
   "date": "2026-12-19",
   "kickoff_utc": "2026-12-19T20:00:00+00:00",
   "home": "Barcelona",
   "away": "Sociedad",
-  "p_home": 0.8202,
-  "p_draw": 0.1116,
-  "p_away": 0.0683,
+  "p_home": 0.8199,
+  "p_draw": 0.1117,
+  "p_away": 0.0684,
   "model": "stacker",
   "p_model": [
-   0.8202,
-   0.1116,
-   0.0683
+   0.8199,
+   0.1117,
+   0.0684
   ],
   "polymarket": {
    "p": [
@@ -4271,18 +4243,18 @@
     0.0746,
     0.0547
    ],
-   "volume": 17726,
-   "liquidity": 388060,
+   "volume": 34319,
+   "liquidity": 357761,
    "url": "https://polymarket.com/event/lal-bar-rso-2026-12-19",
    "slug": "lal-bar-rso-2026-12-19",
    "overround": 0.005,
    "used": false,
-   "reason": "poco volumen (17.726 $)",
+   "reason": "poco volumen (34.319 $)",
    "model_weight": null,
    "more": {
     "totals": {
      "0.5": {
-      "p": 0.992,
+      "p": 0.9915,
       "volume": 2587
      }
     }
@@ -4293,21 +4265,21 @@
    "p_draw": 0.0962,
    "p_away": 0.0607,
    "xg_home": 3.7513,
-   "xg_away": 1.0733,
+   "xg_away": 1.0734,
    "p_over25": 0.8595,
    "p_btts": 0.6448,
    "top_scores": [
     [
      "3-1",
-     0.07595815789724983
+     0.07595781757220797
     ],
     [
      "4-1",
-     0.07123626523086735
+     0.07123576025643323
     ],
     [
      "3-0",
-     0.07077116871653555
+     0.07076467104947957
     ]
    ]
   },
@@ -4318,9 +4290,9 @@
   "elo_diff": 370.8,
   "referee": null,
   "weather": {
-   "temp_c": 15.3,
-   "precip_mm": 0.4,
-   "wind_kmh": 6.3
+   "temp_c": 13.0,
+   "precip_mm": 0.0,
+   "wind_kmh": 3.6
   },
   "market": null,
   "lineup_confirmed": false,
@@ -5571,7 +5543,7 @@
    "p_corners_over": {
     "8.5": 0.792,
     "9.5": 0.689,
-    "10.5": 0.574
+    "10.5": 0.573
    },
    "p_red": 0.236,
    "referee_factor": 1.0,
@@ -5645,38 +5617,38 @@
   },
   "ratings_mercado": {
    "p": [
-    0.8009,
-    0.1233,
-    0.0758
+    0.8006,
+    0.1235,
+    0.0759
    ],
    "w": 0.75
   },
   "movement": null
  },
  {
-  "generated_at": "2026-12-16T17:11:53.803154+00:00",
+  "generated_at": "2026-12-17T12:58:58.521833+00:00",
   "season": 2026,
   "date": "2026-12-20",
   "kickoff_utc": "2026-12-20T13:00:00+00:00",
   "home": "Vallecano",
   "away": "Malaga",
-  "p_home": 0.6291,
+  "p_home": 0.629,
   "p_draw": 0.213,
   "p_away": 0.158,
   "model": "stacker",
   "p_model": [
-   0.6291,
+   0.629,
    0.213,
    0.158
   ],
   "polymarket": {
    "p": [
-    0.6139,
+    0.6089,
     0.2228,
-    0.1634
+    0.1683
    ],
    "volume": 930,
-   "liquidity": 33610,
+   "liquidity": 38760,
    "url": "https://polymarket.com/event/lal-ray-mala-2026-12-20",
    "slug": "lal-ray-mala-2026-12-20",
    "overround": 0.01,
@@ -5686,25 +5658,25 @@
    "more": {}
   },
   "dc": {
-   "p_home": 0.7096,
+   "p_home": 0.7095,
    "p_draw": 0.1853,
-   "p_away": 0.1051,
-   "xg_home": 2.2917,
-   "xg_away": 0.7774,
+   "p_away": 0.1052,
+   "xg_home": 2.2915,
+   "xg_away": 0.7776,
    "p_over25": 0.5921,
-   "p_btts": 0.4912,
+   "p_btts": 0.4913,
    "top_scores": [
     [
      "2-0",
-     0.12201385684609754
+     0.12199746654011454
     ],
     [
      "1-0",
-     0.10100139428194205
+     0.10099721676186296
     ],
     [
      "2-1",
-     0.09485278440395577
+     0.09485936133192706
     ]
    ]
   },
@@ -5715,9 +5687,9 @@
   "elo_diff": 156.2,
   "referee": null,
   "weather": {
-   "temp_c": 12.3,
+   "temp_c": 11.1,
    "precip_mm": 0.0,
-   "wind_kmh": 20.3
+   "wind_kmh": 22.2
   },
   "market": null,
   "lineup_confirmed": false,
@@ -6122,7 +6094,7 @@
    "p_over_model": 0.5921,
    "p_over_market": null,
    "market_src": null,
-   "p_btts": 0.4912
+   "p_btts": 0.4913
   },
   "odds_market": null,
   "markets": {
@@ -7084,9 +7056,9 @@
     0.1268
    ],
    "p_adj": [
-    0.7096,
+    0.7095,
     0.1853,
-    0.1051
+    0.1052
    ]
   },
   "ratings_mercado": {
@@ -7097,59 +7069,37 @@
    ],
    "w": 0.75
   },
-  "movement": {
-   "home": "Vallecano",
-   "away": "Malaga",
-   "date": "2026-12-20",
-   "from_ts": "2026-12-16T02:18:10.874828+00:00",
-   "to_ts": "2026-12-16T17:11:53.803154+00:00",
-   "p_from": [
-    0.6278,
-    0.2135,
-    0.1587
-   ],
-   "p_to": [
-    0.6291,
-    0.213,
-    0.158
-   ],
-   "delta_pts": [
-    0.1,
-    -0.1,
-    -0.1
-   ],
-   "important": false
-  }
+  "movement": null
  },
  {
-  "generated_at": "2026-12-16T17:11:53.803154+00:00",
+  "generated_at": "2026-12-17T12:58:58.521833+00:00",
   "season": 2026,
   "date": "2026-12-20",
   "kickoff_utc": "2026-12-20T15:15:00+00:00",
   "home": "Celta",
   "away": "Ath Madrid",
-  "p_home": 0.2716,
+  "p_home": 0.2717,
   "p_draw": 0.2695,
-  "p_away": 0.4589,
+  "p_away": 0.4588,
   "model": "stacker",
   "p_model": [
-   0.2716,
+   0.2717,
    0.2695,
-   0.4589
+   0.4588
   ],
   "polymarket": {
    "p": [
-    0.2239,
-    0.2637,
-    0.5124
+    0.2261,
+    0.2663,
+    0.5075
    ],
-   "volume": 2187,
-   "liquidity": 37329,
+   "volume": 5842,
+   "liquidity": 82660,
    "url": "https://polymarket.com/event/lal-cel-mad-2026-12-20",
    "slug": "lal-cel-mad-2026-12-20",
-   "overround": 0.005,
+   "overround": -0.005,
    "used": false,
-   "reason": "poco volumen (2.187 $)",
+   "reason": "poco volumen (5.842 $)",
    "model_weight": null,
    "more": {}
   },
@@ -7159,20 +7109,20 @@
    "p_away": 0.4412,
    "xg_home": 1.2058,
    "xg_away": 1.5352,
-   "p_over25": 0.5164,
+   "p_over25": 0.5163,
    "p_btts": 0.5575,
    "top_scores": [
     [
      "1-1",
-     0.12731793009159428
+     0.12731890726775855
     ],
     [
      "1-2",
-     0.09166063039573819
+     0.09165829157732269
     ],
     [
      "0-1",
-     0.09112197403014033
+     0.09112875035318693
     ]
    ]
   },
@@ -7183,9 +7133,9 @@
   "elo_diff": -92.7,
   "referee": null,
   "weather": {
-   "temp_c": 13.2,
+   "temp_c": 13.8,
    "precip_mm": 0.0,
-   "wind_kmh": 23.5
+   "wind_kmh": 19.8
   },
   "market": null,
   "lineup_confirmed": false,
@@ -7531,8 +7481,8 @@
   "b365": null,
   "b365_ou": null,
   "ou": {
-   "p_over": 0.5164,
-   "p_over_model": 0.5164,
+   "p_over": 0.5163,
+   "p_over_model": 0.5163,
    "p_over_market": null,
    "market_src": null,
    "p_btts": 0.5575
@@ -7676,7 +7626,7 @@
      "win": 0.2655,
      "push": 0.0,
      "lose": 0.7345,
-     "fair_home": 3.767,
+     "fair_home": 3.766,
      "fair_away": 1.361
     },
     "-0.25": {
@@ -8493,66 +8443,66 @@
   },
   "ratings_mercado": {
    "p": [
-    0.2836,
-    0.2725,
-    0.4439
+    0.2837,
+    0.2726,
+    0.4437
    ],
    "w": 0.75
   },
   "movement": null
  },
  {
-  "generated_at": "2026-12-16T17:11:53.803154+00:00",
+  "generated_at": "2026-12-17T12:58:58.521833+00:00",
   "season": 2026,
   "date": "2026-12-20",
   "kickoff_utc": "2026-12-20T17:30:00+00:00",
   "home": "Alaves",
   "away": "Elche",
-  "p_home": 0.5089,
-  "p_draw": 0.2617,
-  "p_away": 0.2294,
+  "p_home": 0.5085,
+  "p_draw": 0.2618,
+  "p_away": 0.2297,
   "model": "stacker",
   "p_model": [
-   0.5089,
-   0.2617,
-   0.2294
+   0.5085,
+   0.2618,
+   0.2297
   ],
   "polymarket": {
    "p": [
-    0.535,
-    0.26,
-    0.205
+    0.5477,
+    0.2563,
+    0.196
    ],
-   "volume": 41,
-   "liquidity": 38693,
+   "volume": 122,
+   "liquidity": 39514,
    "url": "https://polymarket.com/event/lal-ala-elc-2026-12-20",
    "slug": "lal-ala-elc-2026-12-20",
-   "overround": 0.0,
+   "overround": -0.005,
    "used": false,
-   "reason": "poco volumen (41 $)",
+   "reason": "poco volumen (122 $)",
    "model_weight": null,
    "more": {}
   },
   "dc": {
-   "p_home": 0.4685,
-   "p_draw": 0.2636,
-   "p_away": 0.2679,
-   "xg_home": 1.5991,
-   "xg_away": 1.1564,
-   "p_over25": 0.5199,
-   "p_btts": 0.5547,
+   "p_home": 0.4666,
+   "p_draw": 0.264,
+   "p_away": 0.2693,
+   "xg_home": 1.5939,
+   "xg_away": 1.1587,
+   "p_over25": 0.5192,
+   "p_btts": 0.5545,
    "top_scores": [
     [
      "1-1",
-     0.12535647198798164
+     0.12555529693036255
     ],
     [
      "2-1",
-     0.09400008967275707
+     0.09384742207929772
     ],
     [
      "1-0",
-     0.0938817760130414
+     0.09382948018589056
     ]
    ]
   },
@@ -8563,19 +8513,19 @@
   "elo_diff": 116.4,
   "referee": null,
   "weather": {
-   "temp_c": 6.2,
-   "precip_mm": 1.7,
-   "wind_kmh": 25.1
+   "temp_c": 6.3,
+   "precip_mm": 0.8,
+   "wind_kmh": 25.4
   },
   "market": null,
   "lineup_confirmed": false,
   "availability_source": "lesionados y sancionados",
   "deficit": [
-   0.152,
+   0.176,
    0.192
   ],
   "deficit_defence": [
-   0.283,
+   0.289,
    0.124
   ],
   "context": {
@@ -8605,6 +8555,12 @@
      "status": "out",
      "reason": "injury",
      "source": "futbolfantasy: Rotura de lig. cruzado anterior · Baja hasta abril"
+    },
+    {
+     "player": "Hugo Novoa",
+     "status": "doubtful",
+     "reason": "injury",
+     "source": "futbolfantasy: Lesión de rodilla · Duda para la jornada 17"
     },
     {
      "player": "Lucas Boyé",
@@ -8781,6 +8737,13 @@
       "imp": 0
      },
      {
+      "name": "Hugo Novoa",
+      "status": "doubtful",
+      "reason": "injury",
+      "source": "futbolfantasy: Lesión de rodilla · Duda para la jornada 17",
+      "imp": 0.0
+     },
+     {
       "name": "Lucas Boyé",
       "status": "doubtful",
       "reason": "injury",
@@ -8951,68 +8914,68 @@
   "b365": null,
   "b365_ou": null,
   "ou": {
-   "p_over": 0.5199,
-   "p_over_model": 0.5199,
+   "p_over": 0.5192,
+   "p_over_model": 0.5192,
    "p_over_market": null,
    "market_src": null,
-   "p_btts": 0.5547
+   "p_btts": 0.5545
   },
   "odds_market": null,
   "markets": {
    "double_chance": {
-    "1X": 0.7765,
-    "X2": 0.4925,
-    "12": 0.731
+    "1X": 0.7764,
+    "X2": 0.4928,
+    "12": 0.7308
    },
    "draw_no_bet": {
-    "1": 0.6942,
-    "2": 0.3058
+    "1": 0.6941,
+    "2": 0.3059
    },
    "totals": {
-    "0.5": 0.9128,
-    "1.5": 0.7278,
-    "2.5": 0.4651,
-    "3.5": 0.2499,
-    "4.5": 0.1135
+    "0.5": 0.9125,
+    "1.5": 0.7272,
+    "2.5": 0.4644,
+    "3.5": 0.2493,
+    "4.5": 0.1131
    },
    "team_totals": {
     "home": {
-     "0.5": 0.7924,
-     "1.5": 0.466,
-     "2.5": 0.2094
+     "0.5": 0.792,
+     "1.5": 0.4653,
+     "2.5": 0.2089
     },
     "away": {
-     "0.5": 0.6183,
-     "1.5": 0.2506,
-     "2.5": 0.0736
+     "0.5": 0.6179,
+     "1.5": 0.2503,
+     "2.5": 0.0734
     }
    },
-   "btts": 0.4978,
+   "btts": 0.4973,
    "clean_sheet": {
-    "home": 0.3817,
-    "away": 0.2076
+    "home": 0.3821,
+    "away": 0.208
    },
    "margin": {
-    "home3+": 0.1118,
-    "home2": 0.1577,
-    "home1": 0.238,
-    "draw": 0.269,
-    "away1": 0.1427,
+    "home3+": 0.1115,
+    "home2": 0.1576,
+    "home1": 0.2381,
+    "draw": 0.2692,
+    "away1": 0.1428,
     "away2": 0.0592,
     "away3+": 0.0216
    },
    "exact": [
     {
      "score": "1-1",
-     "p": 0.1279
+     "p": 0.128
     },
     {
      "score": "1-0",
-     "p": 0.1167
+     "p": 0.1169
     },
     {
      "score": "2-0",
-     "p": 0.0979
+     "p": 0.098
     },
     {
      "score": "2-1",
@@ -9020,11 +8983,11 @@
     },
     {
      "score": "0-0",
-     "p": 0.0872
+     "p": 0.0875
     },
     {
      "score": "0-1",
-     "p": 0.0684
+     "p": 0.0685
     },
     {
      "score": "1-2",
@@ -9037,138 +9000,138 @@
    ],
    "asian": {
     "-2.5": {
-     "win": 0.1118,
+     "win": 0.1115,
      "push": 0.0,
-     "lose": 0.8882,
-     "fair_home": 8.946,
+     "lose": 0.8885,
+     "fair_home": 8.966,
      "fair_away": 1.126
     },
     "-2.25": {
-     "win": 0.1118,
-     "push": 0.0789,
-     "lose": 0.8094,
-     "fair_home": 8.241,
+     "win": 0.1115,
+     "push": 0.0788,
+     "lose": 0.8097,
+     "fair_home": 8.259,
      "fair_away": 1.138
     },
     "-2.0": {
-     "win": 0.1118,
-     "push": 0.1577,
-     "lose": 0.7305,
-     "fair_home": 7.535,
+     "win": 0.1115,
+     "push": 0.1576,
+     "lose": 0.7308,
+     "fair_home": 7.552,
      "fair_away": 1.153
     },
     "-1.75": {
-     "win": 0.1906,
-     "push": 0.0789,
-     "lose": 0.7305,
-     "fair_home": 4.832,
-     "fair_away": 1.261
+     "win": 0.1903,
+     "push": 0.0788,
+     "lose": 0.7308,
+     "fair_home": 4.84,
+     "fair_away": 1.26
     },
     "-1.5": {
-     "win": 0.2695,
+     "win": 0.2692,
      "push": 0.0,
-     "lose": 0.7305,
-     "fair_home": 3.711,
-     "fair_away": 1.369
+     "lose": 0.7308,
+     "fair_home": 3.715,
+     "fair_away": 1.368
     },
     "-1.25": {
-     "win": 0.2695,
+     "win": 0.2692,
      "push": 0.119,
-     "lose": 0.6115,
-     "fair_home": 3.269,
-     "fair_away": 1.441
+     "lose": 0.6118,
+     "fair_home": 3.273,
+     "fair_away": 1.44
     },
     "-1.0": {
-     "win": 0.2695,
-     "push": 0.238,
-     "lose": 0.4925,
-     "fair_home": 2.828,
-     "fair_away": 1.547
+     "win": 0.2692,
+     "push": 0.2381,
+     "lose": 0.4928,
+     "fair_home": 2.831,
+     "fair_away": 1.546
     },
     "-0.75": {
-     "win": 0.3885,
+     "win": 0.3882,
      "push": 0.119,
-     "lose": 0.4925,
-     "fair_home": 2.268,
-     "fair_away": 1.789
+     "lose": 0.4928,
+     "fair_home": 2.269,
+     "fair_away": 1.788
     },
     "-0.5": {
-     "win": 0.5075,
+     "win": 0.5072,
      "push": 0.0,
-     "lose": 0.4925,
-     "fair_home": 1.97,
-     "fair_away": 2.03
+     "lose": 0.4928,
+     "fair_home": 1.972,
+     "fair_away": 2.029
     },
     "-0.25": {
-     "win": 0.5075,
-     "push": 0.1345,
-     "lose": 0.358,
-     "fair_home": 1.705,
-     "fair_away": 2.417
+     "win": 0.5072,
+     "push": 0.1346,
+     "lose": 0.3582,
+     "fair_home": 1.706,
+     "fair_away": 2.416
     },
     "0.0": {
-     "win": 0.5075,
-     "push": 0.269,
-     "lose": 0.2235,
-     "fair_home": 1.44,
-     "fair_away": 3.27
+     "win": 0.5072,
+     "push": 0.2692,
+     "lose": 0.2236,
+     "fair_home": 1.441,
+     "fair_away": 3.269
     },
     "0.25": {
-     "win": 0.642,
-     "push": 0.1345,
-     "lose": 0.2235,
+     "win": 0.6418,
+     "push": 0.1346,
+     "lose": 0.2236,
      "fair_home": 1.348,
-     "fair_away": 3.872
+     "fair_away": 3.871
     },
     "0.5": {
-     "win": 0.7765,
+     "win": 0.7764,
      "push": 0.0,
-     "lose": 0.2235,
+     "lose": 0.2236,
      "fair_home": 1.288,
-     "fair_away": 4.473
+     "fair_away": 4.472
     },
     "0.75": {
-     "win": 0.7765,
+     "win": 0.7764,
      "push": 0.0714,
      "lose": 0.1522,
      "fair_home": 1.196,
-     "fair_away": 6.102
+     "fair_away": 6.101
     },
     "1.0": {
-     "win": 0.7765,
-     "push": 0.1427,
+     "win": 0.7764,
+     "push": 0.1428,
      "lose": 0.0808,
      "fair_home": 1.104,
-     "fair_away": 10.606
+     "fair_away": 10.61
     },
     "1.25": {
      "win": 0.8478,
      "push": 0.0714,
      "lose": 0.0808,
      "fair_home": 1.095,
-     "fair_away": 11.489
+     "fair_away": 11.493
     },
     "1.5": {
      "win": 0.9192,
      "push": 0.0,
      "lose": 0.0808,
      "fair_home": 1.088,
-     "fair_away": 12.372
+     "fair_away": 12.377
     }
    },
    "half_time": {
-    "1": 0.3715,
-    "X": 0.4308,
+    "1": 0.3712,
+    "X": 0.4311,
     "2": 0.1977,
-    "over_0.5": 0.6727,
-    "over_1.5": 0.3072
+    "over_0.5": 0.6723,
+    "over_1.5": 0.3067
    },
    "ht_ft": {
-    "1/1": 0.3113,
+    "1/1": 0.3111,
     "1/X": 0.0466,
     "1/2": 0.0136,
     "X/1": 0.1791,
-    "X/X": 0.1599,
+    "X/X": 0.1602,
     "X/2": 0.0918,
     "2/1": 0.025,
     "2/X": 0.0466,
@@ -9176,47 +9139,47 @@
    },
    "quinigol": {
     "home": [
-     0.2076,
-     0.3264,
-     0.2565,
-     0.2094
+     0.208,
+     0.3266,
+     0.2564,
+     0.2089
     ],
     "away": [
-     0.3817,
+     0.3821,
      0.3676,
-     0.177,
-     0.0736
+     0.1768,
+     0.0734
     ],
     "joint": [
      [
-      0.0872,
-      0.0684,
+      0.0875,
+      0.0685,
       0.0368,
       0.0153
      ],
      [
-      0.1167,
-      0.1279,
+      0.1169,
+      0.128,
       0.0578,
       0.024
      ],
      [
-      0.0979,
+      0.098,
       0.0943,
-      0.0454,
-      0.0189
+      0.0453,
+      0.0188
      ],
      [
-      0.0799,
-      0.077,
-      0.0371,
-      0.0154
+      0.0798,
+      0.0768,
+      0.0369,
+      0.0153
      ]
     ]
    },
    "goals": [
-    1.572,
-    0.963
+    1.57,
+    0.962
    ]
   },
   "espn_id": "401882766",
@@ -9224,7 +9187,7 @@
    "home": [
     {
      "name": "Lucas Boyé",
-     "p": 0.336,
+     "p": 0.335,
      "xg90": 0.44
     },
     {
@@ -9234,7 +9197,7 @@
     },
     {
      "name": "Pablo Ibáñez",
-     "p": 0.129,
+     "p": 0.128,
      "xg90": 0.14
     },
     {
@@ -9244,7 +9207,7 @@
     },
     {
      "name": "Denis Suárez",
-     "p": 0.097,
+     "p": 0.096,
      "xg90": 0.11
     }
    ],
@@ -9439,7 +9402,8 @@
      "att": null,
      "goals": 1,
      "minutes": 83,
-     "status": "disponible"
+     "status": "duda",
+     "source": "futbolfantasy: Lesión de rodilla · Duda para la jornada 17"
     },
     {
      "name": "Xanet Oláiz",
@@ -9907,25 +9871,25 @@
     1.09
    ],
    "xg_adj": [
-    1.6,
+    1.59,
     1.16
    ],
    "p_full": [
-    0.4765,
-    0.2673,
-    0.2562
+    0.4763,
+    0.2674,
+    0.2563
    ],
    "p_adj": [
-    0.4685,
-    0.2636,
-    0.2679
+    0.4666,
+    0.264,
+    0.2693
    ]
   },
   "ratings_mercado": {
    "p": [
-    0.5238,
+    0.5237,
     0.259,
-    0.2172
+    0.2173
    ],
    "w": 0.75
   },
@@ -9933,28 +9897,28 @@
    "home": "Alaves",
    "away": "Elche",
    "date": "2026-12-20",
-   "from_ts": "2026-12-16T02:18:10.874828+00:00",
-   "to_ts": "2026-12-16T17:11:53.803154+00:00",
+   "from_ts": "2026-12-16T17:11:53.803154+00:00",
+   "to_ts": "2026-12-17T12:58:58.521833+00:00",
    "p_from": [
-    0.5107,
-    0.261,
-    0.2284
-   ],
-   "p_to": [
     0.5089,
     0.2617,
     0.2294
    ],
+   "p_to": [
+    0.5085,
+    0.2618,
+    0.2297
+   ],
    "delta_pts": [
-    -0.2,
-    0.1,
-    0.1
+    -0.0,
+    0.0,
+    0.0
    ],
    "important": false
   }
  },
  {
-  "generated_at": "2026-12-16T17:11:53.803154+00:00",
+  "generated_at": "2026-12-17T12:58:58.521833+00:00",
   "season": 2026,
   "date": "2026-12-20",
   "kickoff_utc": "2026-12-20T17:30:00+00:00",
@@ -9962,62 +9926,62 @@
   "away": "Levante",
   "p_home": 0.4168,
   "p_draw": 0.2964,
-  "p_away": 0.2868,
+  "p_away": 0.2869,
   "model": "stacker",
   "p_model": [
    0.4168,
    0.2964,
-   0.2868
+   0.2869
   ],
   "polymarket": {
    "p": [
-    0.39,
-    0.305,
-    0.305
+    0.393,
+    0.3035,
+    0.3035
    ],
-   "volume": 838,
-   "liquidity": 46990,
+   "volume": 841,
+   "liquidity": 51118,
    "url": "https://polymarket.com/event/lal-get-lev-2026-12-20",
    "slug": "lal-get-lev-2026-12-20",
-   "overround": 0.0,
+   "overround": 0.005,
    "used": false,
-   "reason": "poco volumen (838 $)",
+   "reason": "poco volumen (841 $)",
    "model_weight": null,
    "more": {}
   },
   "dc": {
    "p_home": 0.3667,
    "p_draw": 0.3081,
-   "p_away": 0.3253,
-   "xg_home": 1.1452,
-   "xg_away": 1.0628,
-   "p_over25": 0.3794,
-   "p_btts": 0.4551,
+   "p_away": 0.3252,
+   "xg_home": 1.1454,
+   "xg_away": 1.0629,
+   "p_over25": 0.3795,
+   "p_btts": 0.4552,
    "top_scores": [
     [
      "1-1",
-     0.14264836613871545
+     0.14264073905445013
     ],
     [
      "0-0",
-     0.11878713344568115
+     0.11875333058974628
     ],
     [
      "1-0",
-     0.11702223089794137
+     0.11701207308131395
     ]
    ]
   },
   "xg_base": [
-   1.08,
+   1.081,
    1.033
   ],
   "elo_diff": 39.4,
   "referee": null,
   "weather": {
-   "temp_c": 9.6,
+   "temp_c": 8.8,
    "precip_mm": 0.0,
-   "wind_kmh": 14.4
+   "wind_kmh": 16.1
   },
   "market": null,
   "lineup_confirmed": false,
@@ -10415,16 +10379,16 @@
   "b365": null,
   "b365_ou": null,
   "ou": {
-   "p_over": 0.3794,
-   "p_over_model": 0.3794,
+   "p_over": 0.3795,
+   "p_over_model": 0.3795,
    "p_over_market": null,
    "market_src": null,
-   "p_btts": 0.4551
+   "p_btts": 0.4552
   },
   "odds_market": null,
   "markets": {
    "double_chance": {
-    "1X": 0.7209,
+    "1X": 0.7208,
     "X2": 0.5914,
     "12": 0.6878
    },
@@ -10573,33 +10537,33 @@
     "0.0": {
      "win": 0.4086,
      "push": 0.3122,
-     "lose": 0.2791,
+     "lose": 0.2792,
      "fair_home": 1.683,
      "fair_away": 2.464
     },
     "0.25": {
      "win": 0.5647,
      "push": 0.1561,
-     "lose": 0.2791,
+     "lose": 0.2792,
      "fair_home": 1.494,
      "fair_away": 3.023
     },
     "0.5": {
-     "win": 0.7209,
+     "win": 0.7208,
      "push": 0.0,
-     "lose": 0.2791,
+     "lose": 0.2792,
      "fair_home": 1.387,
      "fair_away": 3.582
     },
     "0.75": {
-     "win": 0.7209,
+     "win": 0.7208,
      "push": 0.0889,
      "lose": 0.1903,
      "fair_home": 1.264,
      "fair_away": 4.789
     },
     "1.0": {
-     "win": 0.7209,
+     "win": 0.7208,
      "push": 0.1778,
      "lose": 0.1014,
      "fair_home": 1.141,
@@ -10698,7 +10662,7 @@
     },
     {
      "name": "Ramón Terrats",
-     "p": 0.182,
+     "p": 0.183,
      "xg90": 0.18
     },
     {
@@ -11294,7 +11258,7 @@
    "yellow_total": 4.88,
    "p_cards_over": {
     "3.5": 0.717,
-    "4.5": 0.538,
+    "4.5": 0.537,
     "5.5": 0.362
    },
    "corners": [
@@ -11374,7 +11338,7 @@
    "p_adj": [
     0.3667,
     0.3081,
-    0.3253
+    0.3252
    ]
   },
   "ratings_mercado": {
@@ -11385,82 +11349,60 @@
    ],
    "w": 0.75
   },
-  "movement": {
-   "home": "Getafe",
-   "away": "Levante",
-   "date": "2026-12-20",
-   "from_ts": "2026-12-15T01:33:51.878520+00:00",
-   "to_ts": "2026-12-16T17:11:53.803154+00:00",
-   "p_from": [
-    0.4154,
-    0.2963,
-    0.2882
-   ],
-   "p_to": [
-    0.4168,
-    0.2964,
-    0.2868
-   ],
-   "delta_pts": [
-    0.1,
-    0.0,
-    -0.1
-   ],
-   "important": false
-  }
+  "movement": null
  },
  {
-  "generated_at": "2026-12-16T17:11:53.803154+00:00",
+  "generated_at": "2026-12-17T12:58:58.521833+00:00",
   "season": 2026,
   "date": "2026-12-20",
   "kickoff_utc": "2026-12-20T20:00:00+00:00",
   "home": "La Coruna",
   "away": "Real Madrid",
-  "p_home": 0.1146,
-  "p_draw": 0.1872,
-  "p_away": 0.6982,
+  "p_home": 0.1147,
+  "p_draw": 0.1873,
+  "p_away": 0.698,
   "model": "stacker",
   "p_model": [
-   0.1146,
-   0.1872,
-   0.6982
+   0.1147,
+   0.1873,
+   0.698
   ],
   "polymarket": {
    "p": [
-    0.085,
-    0.135,
-    0.78
+    0.0846,
+    0.1343,
+    0.7811
    ],
-   "volume": 5543,
-   "liquidity": 139930,
+   "volume": 5723,
+   "liquidity": 136771,
    "url": "https://polymarket.com/event/lal-dep-rea-2026-12-20",
    "slug": "lal-dep-rea-2026-12-20",
-   "overround": 0.0,
+   "overround": 0.005,
    "used": false,
-   "reason": "poco volumen (5.543 $)",
+   "reason": "poco volumen (5.723 $)",
    "model_weight": null,
    "more": {}
   },
   "dc": {
    "p_home": 0.1265,
-   "p_draw": 0.1997,
+   "p_draw": 0.1996,
    "p_away": 0.6738,
-   "xg_home": 0.8501,
-   "xg_away": 2.191,
-   "p_over25": 0.586,
-   "p_btts": 0.5145,
+   "xg_home": 0.8503,
+   "xg_away": 2.1914,
+   "p_over25": 0.5861,
+   "p_btts": 0.5146,
    "top_scores": [
     [
      "0-2",
-     0.1146868772199547
+     0.11466899253574513
     ],
     [
      "0-1",
-     0.09879475978063047
+     0.09876279089627714
     ],
     [
      "1-2",
-     0.09749983871692244
+     0.09749851055087663
     ]
    ]
   },
@@ -11471,9 +11413,9 @@
   "elo_diff": -176.4,
   "referee": null,
   "weather": {
-   "temp_c": 12.1,
-   "precip_mm": 0.2,
-   "wind_kmh": 14.0
+   "temp_c": 12.2,
+   "precip_mm": 0.4,
+   "wind_kmh": 15.5
   },
   "market": null,
   "lineup_confirmed": false,
@@ -11507,6 +11449,12 @@
      "status": "out",
      "reason": "injury",
      "source": "futbolfantasy: Lesión en el sóleo · Baja confirmada para la jornada 17"
+    },
+    {
+     "player": "Zakaria Eddahchouri",
+     "status": "doubtful",
+     "reason": "injury",
+     "source": "futbolfantasy: Lesión en los isquiotibiales · Duda para la jornada 17"
     },
     {
      "player": "Bright Ede",
@@ -11646,6 +11594,13 @@
       "imp": 0.0
      },
      {
+      "name": "Zakaria Eddahchouri",
+      "status": "doubtful",
+      "reason": "injury",
+      "source": "futbolfantasy: Lesión en los isquiotibiales · Duda para la jornada 17",
+      "imp": 0.0
+     },
+     {
       "name": "Bright Ede",
       "status": "doubtful",
       "reason": "injury",
@@ -11779,84 +11734,84 @@
   "b365": null,
   "b365_ou": null,
   "ou": {
-   "p_over": 0.586,
-   "p_over_model": 0.586,
+   "p_over": 0.5861,
+   "p_over_model": 0.5861,
    "p_over_market": null,
    "market_src": null,
-   "p_btts": 0.5145
+   "p_btts": 0.5146
   },
   "odds_market": null,
   "markets": {
    "double_chance": {
-    "1X": 0.3071,
-    "X2": 0.8938,
+    "1X": 0.3072,
+    "X2": 0.8937,
     "12": 0.7991
    },
    "draw_no_bet": {
-    "1": 0.1328,
-    "2": 0.8672
+    "1": 0.133,
+    "2": 0.867
    },
    "totals": {
-    "0.5": 0.9331,
-    "1.5": 0.7743,
-    "2.5": 0.5298,
-    "3.5": 0.3074,
-    "4.5": 0.1518
+    "0.5": 0.9332,
+    "1.5": 0.7747,
+    "2.5": 0.5303,
+    "3.5": 0.3078,
+    "4.5": 0.1522
    },
    "team_totals": {
     "home": {
-     "0.5": 0.5029,
-     "1.5": 0.1555,
-     "2.5": 0.034
+     "0.5": 0.5034,
+     "1.5": 0.1558,
+     "2.5": 0.0341
     },
     "away": {
-     "0.5": 0.8773,
-     "1.5": 0.6199,
-     "2.5": 0.3498
+     "0.5": 0.8774,
+     "1.5": 0.6201,
+     "2.5": 0.3501
     }
    },
-   "btts": 0.4471,
+   "btts": 0.4476,
    "clean_sheet": {
-    "home": 0.1227,
-    "away": 0.4971
+    "home": 0.1226,
+    "away": 0.4966
    },
    "margin": {
     "home3+": 0.0059,
     "home2": 0.0237,
-    "home1": 0.0766,
+    "home1": 0.0767,
     "draw": 0.2009,
-    "away1": 0.2418,
+    "away1": 0.2417,
     "away2": 0.2131,
-    "away3+": 0.2379
+    "away3+": 0.238
    },
    "exact": [
     {
      "score": "0-2",
-     "p": 0.1342
+     "p": 0.1341
     },
     {
      "score": "0-1",
-     "p": 0.122
+     "p": 0.1218
     },
     {
      "score": "1-1",
      "p": 0.0954
     },
     {
-     "score": "0-3",
+     "score": "1-2",
      "p": 0.0939
     },
     {
-     "score": "1-2",
+     "score": "0-3",
      "p": 0.0938
     },
     {
      "score": "0-0",
-     "p": 0.0669
+     "p": 0.0668
     },
     {
      "score": "1-3",
-     "p": 0.0656
+     "p": 0.0657
     },
     {
      "score": "0-4",
@@ -11868,103 +11823,103 @@
      "win": 0.0059,
      "push": 0.0,
      "lose": 0.9941,
-     "fair_home": 170.162,
+     "fair_home": 169.621,
      "fair_away": 1.006
     },
     "-2.25": {
      "win": 0.0059,
      "push": 0.0118,
      "lose": 0.9823,
-     "fair_home": 168.149,
+     "fair_home": 167.612,
      "fair_away": 1.006
     },
     "-2.0": {
      "win": 0.0059,
      "push": 0.0237,
-     "lose": 0.9705,
-     "fair_home": 166.136,
+     "lose": 0.9704,
+     "fair_home": 165.602,
      "fair_away": 1.006
     },
     "-1.75": {
      "win": 0.0177,
      "push": 0.0118,
-     "lose": 0.9705,
-     "fair_home": 55.809,
+     "lose": 0.9704,
+     "fair_home": 55.686,
      "fair_away": 1.018
     },
     "-1.5": {
-     "win": 0.0295,
+     "win": 0.0296,
      "push": 0.0,
-     "lose": 0.9705,
-     "fair_home": 33.857,
+     "lose": 0.9704,
+     "fair_home": 33.79,
      "fair_away": 1.03
     },
     "-1.25": {
-     "win": 0.0295,
+     "win": 0.0296,
      "push": 0.0383,
-     "lose": 0.9322,
-     "fair_home": 32.56,
+     "lose": 0.9321,
+     "fair_home": 32.495,
      "fair_away": 1.032
     },
     "-1.0": {
-     "win": 0.0295,
-     "push": 0.0766,
-     "lose": 0.8938,
-     "fair_home": 31.263,
+     "win": 0.0296,
+     "push": 0.0767,
+     "lose": 0.8937,
+     "fair_home": 31.199,
      "fair_away": 1.033
     },
     "-0.75": {
-     "win": 0.0678,
+     "win": 0.0679,
      "push": 0.0383,
-     "lose": 0.8938,
-     "fair_home": 14.175,
+     "lose": 0.8937,
+     "fair_home": 14.157,
      "fair_away": 1.076
     },
     "-0.5": {
-     "win": 0.1062,
+     "win": 0.1063,
      "push": 0.0,
-     "lose": 0.8938,
-     "fair_home": 9.42,
+     "lose": 0.8937,
+     "fair_home": 9.411,
      "fair_away": 1.119
     },
     "-0.25": {
-     "win": 0.1062,
-     "push": 0.1005,
-     "lose": 0.7934,
-     "fair_home": 8.474,
+     "win": 0.1063,
+     "push": 0.1004,
+     "lose": 0.7933,
+     "fair_home": 8.465,
      "fair_away": 1.134
     },
     "0.0": {
-     "win": 0.1062,
+     "win": 0.1063,
      "push": 0.2009,
-     "lose": 0.6929,
-     "fair_home": 7.527,
+     "lose": 0.6928,
+     "fair_home": 7.52,
      "fair_away": 1.153
     },
     "0.25": {
-     "win": 0.2066,
-     "push": 0.1005,
-     "lose": 0.6929,
-     "fair_home": 4.353,
+     "win": 0.2067,
+     "push": 0.1004,
+     "lose": 0.6928,
+     "fair_home": 4.352,
      "fair_away": 1.298
     },
     "0.5": {
-     "win": 0.3071,
+     "win": 0.3072,
      "push": 0.0,
-     "lose": 0.6929,
+     "lose": 0.6928,
      "fair_home": 3.256,
      "fair_away": 1.443
     },
     "0.75": {
-     "win": 0.3071,
+     "win": 0.3072,
      "push": 0.1209,
      "lose": 0.572,
-     "fair_home": 2.863,
+     "fair_home": 2.862,
      "fair_away": 1.537
     },
     "1.0": {
-     "win": 0.3071,
-     "push": 0.2418,
+     "win": 0.3072,
+     "push": 0.2417,
      "lose": 0.4511,
      "fair_home": 2.469,
      "fair_away": 1.681
@@ -11985,66 +11940,66 @@
     }
    },
    "half_time": {
-    "1": 0.12,
-    "X": 0.3807,
-    "2": 0.4992,
-    "over_0.5": 0.7084,
-    "over_1.5": 0.349
+    "1": 0.1202,
+    "X": 0.3806,
+    "2": 0.4993,
+    "over_0.5": 0.7087,
+    "over_1.5": 0.3494
    },
    "ht_ft": {
     "1/1": 0.0583,
     "1/X": 0.0343,
-    "1/2": 0.0275,
+    "1/2": 0.0276,
     "X/1": 0.0469,
-    "X/X": 0.1206,
-    "X/2": 0.2132,
+    "X/X": 0.1205,
+    "X/2": 0.2131,
     "2/1": 0.0069,
     "2/X": 0.0343,
     "2/2": 0.4581
    },
    "quinigol": {
     "home": [
-     0.4971,
-     0.3475,
-     0.1214,
-     0.034
+     0.4966,
+     0.3476,
+     0.1217,
+     0.0341
     ],
     "away": [
-     0.1227,
-     0.2574,
+     0.1226,
+     0.2573,
      0.27,
-     0.3498
+     0.3501
     ],
     "joint": [
      [
-      0.0669,
-      0.122,
-      0.1342,
-      0.1739
+      0.0668,
+      0.1218,
+      0.1341,
+      0.1738
      ],
      [
       0.0367,
       0.0954,
-      0.0938,
-      0.1215
+      0.0939,
+      0.1217
      ],
      [
       0.0149,
       0.0313,
-      0.0328,
-      0.0425
+      0.0329,
+      0.0426
      ],
      [
       0.0042,
       0.0088,
       0.0092,
-      0.0119
+      0.012
      ]
     ]
    },
    "goals": [
-    0.699,
-    2.098
+    0.7,
+    2.099
    ]
   },
   "espn_id": "401882763",
@@ -12277,7 +12232,8 @@
      "att": null,
      "goals": 2,
      "minutes": 74,
-     "status": "disponible"
+     "status": "duda",
+     "source": "futbolfantasy: Lesión en los isquiotibiales · Duda para la jornada 17"
     },
     {
      "name": "Kevin Sanchez",
@@ -12672,7 +12628,7 @@
    "p_corners_over": {
     "8.5": 0.769,
     "9.5": 0.661,
-    "10.5": 0.542
+    "10.5": 0.541
    },
    "p_red": 0.236,
    "referee_factor": 1.0,
@@ -12734,41 +12690,63 @@
     2.19
    ],
    "p_full": [
-    0.1383,
-    0.2116,
+    0.1382,
+    0.2115,
     0.6502
    ],
    "p_adj": [
     0.1265,
-    0.1997,
+    0.1996,
     0.6738
    ]
   },
   "ratings_mercado": {
    "p": [
-    0.1225,
-    0.1818,
-    0.6957
+    0.1226,
+    0.182,
+    0.6954
    ],
    "w": 0.75
   },
-  "movement": null
+  "movement": {
+   "home": "La Coruna",
+   "away": "Real Madrid",
+   "date": "2026-12-20",
+   "from_ts": "2026-12-16T02:18:10.874828+00:00",
+   "to_ts": "2026-12-17T12:58:58.521833+00:00",
+   "p_from": [
+    0.1146,
+    0.1872,
+    0.6982
+   ],
+   "p_to": [
+    0.1147,
+    0.1873,
+    0.698
+   ],
+   "delta_pts": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "important": false
+  }
  },
  {
-  "generated_at": "2026-12-16T17:11:53.803154+00:00",
+  "generated_at": "2026-12-17T12:58:58.521833+00:00",
   "season": 2026,
   "date": "2026-12-21",
   "kickoff_utc": "2026-12-21T20:00:00+00:00",
   "home": "Ath Bilbao",
   "away": "Betis",
-  "p_home": 0.4759,
+  "p_home": 0.4758,
   "p_draw": 0.2631,
-  "p_away": 0.261,
+  "p_away": 0.2611,
   "model": "stacker",
   "p_model": [
-   0.4759,
+   0.4758,
    0.2631,
-   0.261
+   0.2611
   ],
   "polymarket": {
    "p": [
@@ -12776,36 +12754,36 @@
     0.2537,
     0.2637
    ],
-   "volume": 644,
-   "liquidity": 41033,
+   "volume": 808,
+   "liquidity": 42621,
    "url": "https://polymarket.com/event/lal-bil-bet-2026-12-21",
    "slug": "lal-bil-bet-2026-12-21",
    "overround": 0.005,
    "used": false,
-   "reason": "poco volumen (644 $)",
+   "reason": "poco volumen (808 $)",
    "model_weight": null,
    "more": {}
   },
   "dc": {
-   "p_home": 0.438,
+   "p_home": 0.4378,
    "p_draw": 0.2674,
-   "p_away": 0.2947,
-   "xg_home": 1.535,
-   "xg_away": 1.22,
+   "p_away": 0.2948,
+   "xg_home": 1.5346,
+   "xg_away": 1.2202,
    "p_over25": 0.5197,
    "p_btts": 0.5608,
    "top_scores": [
     [
      "1-1",
-     0.1270137251469007
+     0.127020666991407
     ],
     [
      "2-1",
-     0.09142454652915244
+     0.0914103891825351
     ],
     [
      "1-0",
-     0.0897542734175075
+     0.08974418101397992
     ]
    ]
   },
@@ -12816,9 +12794,9 @@
   "elo_diff": -1.3,
   "referee": null,
   "weather": {
-   "temp_c": 12.3,
-   "precip_mm": 7.2,
-   "wind_kmh": 30.4
+   "temp_c": 12.0,
+   "precip_mm": 2.8,
+   "wind_kmh": 26.7
   },
   "market": null,
   "lineup_confirmed": false,
@@ -13299,7 +13277,7 @@
     "-1.25": {
      "win": 0.2394,
      "push": 0.1149,
-     "lose": 0.6458,
+     "lose": 0.6457,
      "fair_home": 3.698,
      "fair_away": 1.371
     },
@@ -13311,7 +13289,7 @@
      "fair_away": 1.451
     },
     "-0.75": {
-     "win": 0.3542,
+     "win": 0.3543,
      "push": 0.1149,
      "lose": 0.5309,
      "fair_home": 2.499,
@@ -13476,7 +13454,7 @@
    "away": [
     {
      "name": "Troy Parrott",
-     "p": 0.288,
+     "p": 0.289,
      "xg90": 0.6
     },
     {
@@ -14117,14 +14095,14 @@
     1.22
    ],
    "p_full": [
-    0.4202,
+    0.4201,
     0.2698,
-    0.31
+    0.3101
    ],
    "p_adj": [
-    0.438,
+    0.4378,
     0.2674,
-    0.2947
+    0.2948
    ]
   },
   "ratings_mercado": {
