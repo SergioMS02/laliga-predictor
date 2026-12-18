@@ -1,6 +1,6 @@
 # Evolución de las probabilidades
 
-Actualizado: 2026-12-17 12:59 UTC. Umbral de cambio importante: 4 puntos.
+Actualizado: 2026-12-18 12:40 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Sevilla – Santander (2026-12-19)
 
@@ -16,7 +16,7 @@ Actualizado: 2026-12-17 12:59 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Valencia – Espanol (2026-12-19)
 
-1 ▄▄▄▄▄ · X ▃▃▃▃▃ · 2 ▃▃▃▃▃
+1 ▄▄▄▄▄▄ · X ▃▃▃▃▃▃ · 2 ▃▃▃▃▃▃
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -25,16 +25,18 @@ Actualizado: 2026-12-17 12:59 UTC. Umbral de cambio importante: 4 puntos.
 | 13/12 22:28 | 44% | 29% | 27% |  |
 | 15/12 02:33 | 44% | 29% | 27% |  |
 | 16/12 03:18 | 44% | 29% | 27% |  |
+| 18/12 13:40 | 44% | 29% | 27% |  |
 
 ## Osasuna – Villarreal (2026-12-19)
 
-1 ▃▃▃ · X ▃▃▃ · 2 ▄▄▄
+1 ▃▃▃▃ · X ▃▃▃▃ · 2 ▄▄▄▄
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 12/12 00:25 | 31% | 27% | 42% |  |
 | 12/12 23:05 | 31% | 27% | 42% |  |
 | 15/12 02:33 | 30% | 26% | 44% |  |
+| 18/12 13:40 | 30% | 26% | 44% |  |
 
 ## Barcelona – Sociedad (2026-12-19)
 
@@ -48,7 +50,7 @@ Actualizado: 2026-12-17 12:59 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Vallecano – Malaga (2026-12-20)
 
-1 ▆▆▆▆ · X ▂▂▂▂ · 2 ▂▂▂▂
+1 ▆▆▆▆▆ · X ▂▂▂▂▂ · 2 ▂▂▂▂▂
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -56,19 +58,21 @@ Actualizado: 2026-12-17 12:59 UTC. Umbral de cambio importante: 4 puntos.
 | 15/12 02:33 | 63% | 21% | 16% |  |
 | 16/12 03:18 | 63% | 21% | 16% |  |
 | 16/12 18:11 | 63% | 21% | 16% |  |
+| 18/12 13:40 | 63% | 21% | 16% |  |
 
 ## Celta – Ath Madrid (2026-12-20)
 
-1 ▃▃ · X ▃▃ · 2 ▄▄
+1 ▃▃▃ · X ▃▃▃ · 2 ▄▄▄
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 13/12 22:28 | 27% | 27% | 46% |  |
 | 15/12 02:33 | 27% | 27% | 46% |  |
+| 18/12 13:40 | 27% | 27% | 46% |  |
 
 ## Alaves – Elche (2026-12-20)
 
-1 ▅▅▅▅▅ · X ▃▃▃▃▃ · 2 ▂▂▂▂▂
+1 ▅▅▅▅▅▅ · X ▃▃▃▃▃▃ · 2 ▂▂▂▂▂▂
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -77,6 +81,7 @@ Actualizado: 2026-12-17 12:59 UTC. Umbral de cambio importante: 4 puntos.
 | 16/12 03:18 | 51% | 26% | 23% |  |
 | 16/12 18:11 | 51% | 26% | 23% |  |
 | 17/12 13:58 | 51% | 26% | 23% |  |
+| 18/12 13:40 | 51% | 26% | 23% |  |
 
 ## Getafe – Levante (2026-12-20)
 
@@ -90,7 +95,7 @@ Actualizado: 2026-12-17 12:59 UTC. Umbral de cambio importante: 4 puntos.
 
 ## La Coruna – Real Madrid (2026-12-20)
 
-1 ▁▁▁▁ · X ▂▂▂▂ · 2 ▆▆▆▆
+1 ▁▁▁▁▁ · X ▂▂▂▂▂ · 2 ▆▆▆▆▆
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -98,6 +103,7 @@ Actualizado: 2026-12-17 12:59 UTC. Umbral de cambio importante: 4 puntos.
 | 15/12 02:33 | 11% | 19% | 70% |  |
 | 16/12 03:18 | 11% | 19% | 70% |  |
 | 17/12 13:58 | 11% | 19% | 70% |  |
+| 18/12 13:40 | 11% | 19% | 70% |  |
 
 ## Ath Bilbao – Betis (2026-12-21)
 
