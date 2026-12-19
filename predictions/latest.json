@@ -4398,32 +4398,32 @@
   }
  },
  {
-  "generated_at": "2026-12-19T12:00:20.110193+00:00",
+  "generated_at": "2026-12-19T19:17:31.019910+00:00",
   "season": 2026,
   "date": "2026-12-19",
   "kickoff_utc": "2026-12-19T20:00:00+00:00",
   "home": "Barcelona",
   "away": "Sociedad",
-  "p_home": 0.8624,
-  "p_draw": 0.0832,
-  "p_away": 0.0544,
+  "p_home": 0.8641,
+  "p_draw": 0.0822,
+  "p_away": 0.0536,
   "model": "stacker_mercado",
   "p_model": [
-   0.8906,
-   0.0632,
-   0.0462
+   0.895,
+   0.0609,
+   0.0441
   ],
   "polymarket": {
    "p": [
-    0.8593,
-    0.0854,
-    0.0553
+    0.8607,
+    0.0846,
+    0.0547
    ],
-   "volume": 114626,
-   "liquidity": 912458,
+   "volume": 261619,
+   "liquidity": 1444547,
    "url": "https://polymarket.com/event/lal-bar-rso-2026-12-19",
    "slug": "lal-bar-rso-2026-12-19",
-   "overround": -0.005,
+   "overround": 0.005,
    "used": true,
    "reason": "ok",
    "model_weight": 0.1,
@@ -4431,71 +4431,83 @@
     "totals": {
      "0.5": {
       "p": 0.992,
-      "volume": 5682
+      "volume": 9551
      },
      "2.5": {
-      "p": 0.84,
-      "volume": 8708
+      "p": 0.845,
+      "volume": 11251
+     },
+     "3.5": {
+      "p": 0.685,
+      "volume": 8734
      },
      "4.5": {
-      "p": 0.465,
-      "volume": 8358
+      "p": 0.475,
+      "volume": 15579
+     },
+     "6.5": {
+      "p": 0.175,
+      "volume": 12213
+     },
+     "7.5": {
+      "p": 0.085,
+      "volume": 2802
      }
     },
     "btts": {
      "p": 0.615,
-     "volume": 5699
+     "volume": 7460
     }
    }
   },
   "dc": {
-   "p_home": 0.851,
-   "p_draw": 0.0926,
-   "p_away": 0.0563,
-   "xg_home": 3.7854,
-   "xg_away": 1.0403,
-   "p_over25": 0.8596,
-   "p_btts": 0.6341,
+   "p_home": 0.8686,
+   "p_draw": 0.0836,
+   "p_away": 0.0479,
+   "xg_home": 3.9196,
+   "xg_away": 0.9967,
+   "p_over25": 0.8678,
+   "p_btts": 0.6203,
    "top_scores": [
     [
-     "3-1",
-     0.07557550217548992
-    ],
-    [
      "3-0",
-     0.07264715368486707
+     0.07370759062533547
     ],
     [
-     "4-1",
-     0.0715210539231824
+     "3-1",
+     0.07346468369983014
+    ],
+    [
+     "4-0",
+     0.07222579204003392
     ]
    ]
   },
   "xg_base": [
    3.87,
-   1.024
+   1.023
   ],
   "elo_diff": 370.8,
   "referee": null,
   "weather": {
-   "temp_c": 14.2,
-   "precip_mm": 0.0,
-   "wind_kmh": 8.0
+   "temp_c": 14.3,
+   "precip_mm": 0.3,
+   "wind_kmh": 10.1
   },
   "market": [
    0.8789,
    0.0731,
    0.0479
   ],
-  "lineup_confirmed": false,
-  "availability_source": "lesionados y sancionados",
+  "lineup_confirmed": true,
+  "availability_source": "alineación oficial",
   "deficit": [
-   0.263,
-   0.087
+   0.05,
+   0.259
   ],
   "deficit_defence": [
-   0.093,
-   0.034
+   0.017,
+   0.066
   ],
   "context": {
    "stake_diff_late": -0.054,
@@ -4511,47 +4523,39 @@
    "red_prev_away": 0.0,
    "post_break": 0.0
   },
-  "absences": {
-   "Barcelona": [
-    {
-     "player": "Lamine Yamal",
-     "status": "out",
-     "reason": "injury",
-     "source": "futbolfantasy: Lesión en el bíceps femoral · Baja hasta finales de diciembre"
-    },
-    {
-     "player": "Andreas Christensen",
-     "status": "out",
-     "reason": "injury",
-     "source": "futbolfantasy: Lesión indeterminada · Baja hasta principios de enero"
-    },
-    {
-     "player": "Roony Bardghji",
-     "status": "out",
-     "reason": "injury",
-     "source": "futbolfantasy: Rotura de lig. cruzado anterior · Baja hasta marzo"
-    },
-    {
-     "player": "Frenkie de Jong",
-     "status": "out",
-     "reason": "injury",
-     "source": "futbolfantasy: Lesión de gemelo · Baja hasta principios de enero"
-    }
+  "absences": {},
+  "lineups": {
+   "home": [
+    "Joan García",
+    "Eric García",
+    "Pau Cubarsí",
+    "Gerard Martín",
+    "Jules Koundé",
+    "Rodri",
+    "Dani Olmo",
+    "Fermín López",
+    "Raphinha",
+    "Anthony Gordon",
+    "Karim Adeyemi"
    ],
-   "Sociedad": [
-    {
-     "player": "Ander Barrenetxea",
-     "status": "out",
-     "reason": "injury",
-     "source": "futbolfantasy: Rotura en los isquiotibiales · Baja hasta mayo"
-    }
+   "away": [
+    "Álex Remiro",
+    "Mamadou Sarr",
+    "Jon Martín",
+    "Sergio Gómez",
+    "Héctor Fort",
+    "Takefusa Kubo",
+    "Beñat Turrientes",
+    "Jon Gorrotxategi",
+    "Mikel Oyarzabal",
+    "Gonçalo Guedes",
+    "Luka Sucic"
    ]
   },
-  "lineups": null,
   "squads": {
    "home": {
-    "confirmed": false,
-    "formation": null,
+    "confirmed": true,
+    "formation": "4-3-3",
     "xi": [
      {
       "name": "Joan García",
@@ -4560,79 +4564,7 @@
       "imp": 1.0,
       "att": 0.01,
       "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Gerard Martín",
-      "pos": "LB",
-      "role": "D",
-      "imp": 0.8,
-      "att": 0.06,
-      "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Karim Adeyemi",
-      "pos": "RF",
-      "role": "M",
-      "imp": 0.5,
-      "att": 1.5,
-      "absent": null,
-      "usual": false,
-      "replaces": "Lamine Yamal"
-     },
-     {
-      "name": "Pau Cubarsí",
-      "pos": "CD-R",
-      "role": "D",
-      "imp": 0.8,
-      "att": 0.06,
-      "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Anthony Gordon",
-      "pos": "LF",
-      "role": "M",
-      "imp": 0.7,
-      "att": 0.85,
-      "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Raphinha",
-      "pos": "F",
-      "role": "F",
-      "imp": 0.7,
-      "att": 1.3,
-      "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Rodri",
-      "pos": "CM",
-      "role": "M",
-      "imp": 0.7,
-      "att": 0.44,
-      "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Pedri",
-      "pos": "SUB",
-      "role": "M",
-      "imp": 0.7,
-      "att": 0.33,
-      "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Fermín López",
-      "pos": "RM",
-      "role": "M",
-      "imp": 0.7,
-      "att": 0.83,
-      "absent": null,
+      "jersey": "1",
       "usual": true
      },
      {
@@ -4642,52 +4574,121 @@
       "imp": 0.6,
       "att": 0.19,
       "absent": null,
+      "jersey": "24",
       "usual": true
      },
      {
-      "name": "João Cancelo",
-      "pos": "SUB",
+      "name": "Pau Cubarsí",
+      "pos": "CD-R",
       "role": "D",
-      "imp": 0.6,
-      "att": 0.34,
+      "imp": 0.8,
+      "att": 0.06,
       "absent": null,
+      "jersey": "5",
+      "usual": true
+     },
+     {
+      "name": "Gerard Martín",
+      "pos": "LB",
+      "role": "D",
+      "imp": 0.8,
+      "att": 0.06,
+      "absent": null,
+      "jersey": "18",
+      "usual": true
+     },
+     {
+      "name": "Jules Koundé",
+      "pos": "RB",
+      "role": "D",
+      "imp": 0.5,
+      "att": 0.27,
+      "absent": null,
+      "jersey": "23",
+      "usual": true
+     },
+     {
+      "name": "Rodri",
+      "pos": "CM",
+      "role": "M",
+      "imp": 0.7,
+      "att": 0.44,
+      "absent": null,
+      "jersey": "16",
+      "usual": true
+     },
+     {
+      "name": "Dani Olmo",
+      "pos": "LM",
+      "role": "M",
+      "imp": 0.4,
+      "att": 0.74,
+      "absent": null,
+      "jersey": "20",
+      "usual": false
+     },
+     {
+      "name": "Fermín López",
+      "pos": "RM",
+      "role": "M",
+      "imp": 0.7,
+      "att": 0.83,
+      "absent": null,
+      "jersey": "7",
+      "usual": true
+     },
+     {
+      "name": "Raphinha",
+      "pos": "F",
+      "role": "F",
+      "imp": 0.7,
+      "att": 1.3,
+      "absent": null,
+      "jersey": "11",
+      "usual": true
+     },
+     {
+      "name": "Anthony Gordon",
+      "pos": "LF",
+      "role": "M",
+      "imp": 0.7,
+      "att": 0.85,
+      "absent": null,
+      "jersey": "17",
+      "usual": true
+     },
+     {
+      "name": "Karim Adeyemi",
+      "pos": "RF",
+      "role": "M",
+      "imp": 0.5,
+      "att": 1.5,
+      "absent": null,
+      "jersey": "14",
       "usual": true
      }
     ],
     "out": [
      {
       "name": "Lamine Yamal",
-      "status": "out",
-      "reason": "injury",
-      "source": "futbolfantasy: Lesión en el bíceps femoral · Baja hasta finales de diciembre",
+      "status": "no titular",
       "imp": 0.8
      },
      {
-      "name": "Andreas Christensen",
-      "status": "out",
-      "reason": "injury",
-      "source": "futbolfantasy: Lesión indeterminada · Baja hasta principios de enero",
-      "imp": 0.0
+      "name": "Pedri",
+      "status": "no titular",
+      "imp": 0.7
      },
      {
-      "name": "Roony Bardghji",
-      "status": "out",
-      "reason": "injury",
-      "source": "futbolfantasy: Rotura de lig. cruzado anterior · Baja hasta marzo",
-      "imp": 0
-     },
-     {
-      "name": "Frenkie de Jong",
-      "status": "out",
-      "reason": "injury",
-      "source": "futbolfantasy: Lesión de gemelo · Baja hasta principios de enero",
-      "imp": 0.3
+      "name": "João Cancelo",
+      "status": "no titular",
+      "imp": 0.6
      }
     ]
    },
    "away": {
-    "confirmed": false,
-    "formation": null,
+    "confirmed": true,
+    "formation": "4-2-3-1",
     "xi": [
      {
       "name": "Álex Remiro",
@@ -4696,33 +4697,7 @@
       "imp": 1.0,
       "att": 0.01,
       "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Jon Martín",
-      "pos": "CD-R",
-      "role": "D",
-      "imp": 0.9,
-      "att": 0.1,
-      "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Luka Sucic",
-      "pos": "SUB",
-      "role": "F",
-      "imp": 0.8,
-      "att": 0.26,
-      "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Carlos Soler",
-      "pos": "LM",
-      "role": "M",
-      "imp": 0.8,
-      "att": 0.33,
-      "absent": null,
+      "jersey": "1",
       "usual": true
      },
      {
@@ -4732,16 +4707,58 @@
       "imp": 0.8,
       "att": 0.01,
       "absent": null,
+      "jersey": "19",
       "usual": true
      },
      {
-      "name": "Mikel Oyarzabal",
+      "name": "Jon Martín",
+      "pos": "CD-R",
+      "role": "D",
+      "imp": 0.9,
+      "att": 0.1,
+      "absent": null,
+      "jersey": "6",
+      "usual": true
+     },
+     {
+      "name": "Sergio Gómez",
+      "pos": "LB",
+      "role": "D",
+      "imp": 0.6,
+      "att": 0.24,
+      "absent": null,
+      "jersey": "17",
+      "usual": true
+     },
+     {
+      "name": "Héctor Fort",
+      "pos": "RB",
+      "role": "D",
+      "imp": 0.4,
+      "att": 0.25,
+      "absent": null,
+      "jersey": "22",
+      "usual": false
+     },
+     {
+      "name": "Takefusa Kubo",
       "pos": "AM",
       "role": "M",
-      "imp": 0.7,
-      "att": 0.68,
+      "imp": 0.4,
+      "att": 0.4,
       "absent": null,
-      "usual": true
+      "jersey": "14",
+      "usual": false
+     },
+     {
+      "name": "Beñat Turrientes",
+      "pos": "LM",
+      "role": "M",
+      "imp": 0.4,
+      "att": 0.13,
+      "absent": null,
+      "jersey": "8",
+      "usual": false
      },
      {
       "name": "Jon Gorrotxategi",
@@ -4750,52 +4767,55 @@
       "imp": 0.7,
       "att": 0.07,
       "absent": null,
+      "jersey": "4",
       "usual": true
      },
      {
-      "name": "Orri Óskarsson",
+      "name": "Mikel Oyarzabal",
       "pos": "F",
       "role": "F",
-      "imp": 0.6,
-      "att": 0.92,
+      "imp": 0.7,
+      "att": 0.68,
       "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Sergio Gómez",
-      "pos": "SUB",
-      "role": "D",
-      "imp": 0.6,
-      "att": 0.24,
-      "absent": null,
+      "jersey": "10",
       "usual": true
      },
      {
       "name": "Gonçalo Guedes",
-      "pos": "SUB",
+      "pos": "AM-L",
       "role": "M",
       "imp": 0.6,
       "att": 0.41,
       "absent": null,
+      "jersey": "11",
       "usual": true
      },
      {
-      "name": "Jon Aramburu",
-      "pos": "RB",
-      "role": "D",
-      "imp": 0.5,
-      "att": 0.07,
+      "name": "Luka Sucic",
+      "pos": "AM-R",
+      "role": "M",
+      "imp": 0.8,
+      "att": 0.26,
       "absent": null,
+      "jersey": "24",
       "usual": true
      }
     ],
     "out": [
      {
-      "name": "Ander Barrenetxea",
-      "status": "out",
-      "reason": "injury",
-      "source": "futbolfantasy: Rotura en los isquiotibiales · Baja hasta mayo",
-      "imp": 0.4
+      "name": "Carlos Soler",
+      "status": "no titular",
+      "imp": 0.8
+     },
+     {
+      "name": "Orri Óskarsson",
+      "status": "no titular",
+      "imp": 0.6
+     },
+     {
+      "name": "Jon Aramburu",
+      "status": "no titular",
+      "imp": 0.5
      }
     ]
    }
@@ -4810,11 +4830,11 @@
    5.5
   ],
   "ou": {
-   "p_over": 0.8644,
-   "p_over_model": 0.8596,
-   "p_over_market": 0.84,
+   "p_over": 0.8695,
+   "p_over_model": 0.8678,
+   "p_over_market": 0.845,
    "market_src": "Polymarket",
-   "p_btts": 0.6341
+   "p_btts": 0.6203
   },
   "odds_market": {
    "max": [
@@ -4830,263 +4850,263 @@
   },
   "markets": {
    "double_chance": {
-    "1X": 0.949,
-    "X2": 0.1355,
-    "12": 0.9154
+    "1X": 0.9516,
+    "X2": 0.1359,
+    "12": 0.9125
    },
    "draw_no_bet": {
-    "1": 0.9443,
-    "2": 0.0557
+    "1": 0.947,
+    "2": 0.053
    },
    "totals": {
-    "0.5": 0.9915,
-    "1.5": 0.9619,
-    "2.5": 0.8766,
-    "3.5": 0.7369,
-    "4.5": 0.5617
+    "0.5": 0.9889,
+    "1.5": 0.951,
+    "2.5": 0.8494,
+    "3.5": 0.6929,
+    "4.5": 0.5082
    },
    "team_totals": {
     "home": {
-     "0.5": 0.981,
-     "1.5": 0.9056,
-     "2.5": 0.7561
+     "0.5": 0.977,
+     "1.5": 0.8904,
+     "2.5": 0.7267
     },
     "away": {
-     "0.5": 0.6515,
-     "1.5": 0.2841,
-     "2.5": 0.0905
+     "0.5": 0.6109,
+     "1.5": 0.2437,
+     "2.5": 0.0703
     }
    },
-   "btts": 0.6409,
+   "btts": 0.599,
    "clean_sheet": {
-    "home": 0.3485,
-    "away": 0.019
+    "home": 0.3891,
+    "away": 0.023
    },
    "margin": {
-    "home3+": 0.5551,
-    "home2": 0.1753,
-    "home1": 0.1342,
-    "draw": 0.0846,
-    "away1": 0.0343,
-    "away2": 0.0124,
-    "away3+": 0.0043
+    "home3+": 0.5415,
+    "home2": 0.1824,
+    "home1": 0.1402,
+    "draw": 0.0875,
+    "away1": 0.0334,
+    "away2": 0.0114,
+    "away3+": 0.0036
    },
    "exact": [
     {
-     "score": "3-1",
-     "p": 0.0726
-    },
-    {
-     "score": "4-1",
-     "p": 0.072
-    },
-    {
      "score": "3-0",
-     "p": 0.0689
+     "p": 0.0801
     },
     {
      "score": "4-0",
-     "p": 0.0683
+     "p": 0.0757
     },
     {
-     "score": "5-1",
-     "p": 0.0571
+     "score": "3-1",
+     "p": 0.0757
     },
     {
-     "score": "2-1",
-     "p": 0.0549
-    },
-    {
-     "score": "5-0",
-     "p": 0.0541
+     "score": "4-1",
+     "p": 0.0714
     },
     {
      "score": "2-0",
-     "p": 0.0521
+     "p": 0.0637
+    },
+    {
+     "score": "2-1",
+     "p": 0.0601
+    },
+    {
+     "score": "5-0",
+     "p": 0.0571
+    },
+    {
+     "score": "5-1",
+     "p": 0.0539
     }
    ],
    "asian": {
     "-2.5": {
-     "win": 0.5551,
+     "win": 0.5415,
      "push": 0.0,
-     "lose": 0.4449,
-     "fair_home": 1.802,
-     "fair_away": 2.247
+     "lose": 0.4585,
+     "fair_home": 1.847,
+     "fair_away": 2.181
     },
     "-2.25": {
-     "win": 0.5551,
-     "push": 0.0876,
-     "lose": 0.3573,
-     "fair_home": 1.644,
-     "fair_away": 2.553
+     "win": 0.5415,
+     "push": 0.0912,
+     "lose": 0.3673,
+     "fair_home": 1.678,
+     "fair_away": 2.475
     },
     "-2.0": {
-     "win": 0.5551,
-     "push": 0.1753,
-     "lose": 0.2697,
-     "fair_home": 1.486,
-     "fair_away": 3.058
+     "win": 0.5415,
+     "push": 0.1824,
+     "lose": 0.2761,
+     "fair_home": 1.51,
+     "fair_away": 2.962
     },
     "-1.75": {
-     "win": 0.6427,
-     "push": 0.0876,
-     "lose": 0.2697,
-     "fair_home": 1.42,
-     "fair_away": 3.383
+     "win": 0.6327,
+     "push": 0.0912,
+     "lose": 0.2761,
+     "fair_home": 1.436,
+     "fair_away": 3.292
     },
     "-1.5": {
-     "win": 0.7303,
+     "win": 0.7239,
      "push": 0.0,
-     "lose": 0.2697,
-     "fair_home": 1.369,
-     "fair_away": 3.708
+     "lose": 0.2761,
+     "fair_home": 1.381,
+     "fair_away": 3.622
     },
     "-1.25": {
-     "win": 0.7303,
-     "push": 0.0671,
-     "lose": 0.2026,
-     "fair_home": 1.277,
-     "fair_away": 4.605
+     "win": 0.7239,
+     "push": 0.0701,
+     "lose": 0.206,
+     "fair_home": 1.285,
+     "fair_away": 4.514
     },
     "-1.0": {
-     "win": 0.7303,
-     "push": 0.1342,
-     "lose": 0.1355,
-     "fair_home": 1.186,
-     "fair_away": 6.388
+     "win": 0.7239,
+     "push": 0.1402,
+     "lose": 0.1359,
+     "fair_home": 1.188,
+     "fair_away": 6.326
     },
     "-0.75": {
-     "win": 0.7974,
-     "push": 0.0671,
-     "lose": 0.1355,
-     "fair_home": 1.17,
-     "fair_away": 6.883
+     "win": 0.794,
+     "push": 0.0701,
+     "lose": 0.1359,
+     "fair_home": 1.171,
+     "fair_away": 6.841
     },
     "-0.5": {
-     "win": 0.8645,
+     "win": 0.8641,
      "push": 0.0,
-     "lose": 0.1355,
+     "lose": 0.1359,
      "fair_home": 1.157,
-     "fair_away": 7.378
+     "fair_away": 7.357
     },
     "-0.25": {
-     "win": 0.8645,
-     "push": 0.0423,
-     "lose": 0.0933,
-     "fair_home": 1.108,
-     "fair_away": 10.27
+     "win": 0.8641,
+     "push": 0.0438,
+     "lose": 0.0922,
+     "fair_home": 1.107,
+     "fair_away": 10.376
     },
     "0.0": {
-     "win": 0.8645,
-     "push": 0.0846,
-     "lose": 0.051,
-     "fair_home": 1.059,
-     "fair_away": 17.96
+     "win": 0.8641,
+     "push": 0.0875,
+     "lose": 0.0484,
+     "fair_home": 1.056,
+     "fair_away": 18.858
     },
     "0.25": {
-     "win": 0.9067,
-     "push": 0.0423,
-     "lose": 0.051,
-     "fair_home": 1.056,
-     "fair_away": 18.79
+     "win": 0.9078,
+     "push": 0.0438,
+     "lose": 0.0484,
+     "fair_home": 1.053,
+     "fair_away": 19.763
     },
     "0.5": {
-     "win": 0.949,
+     "win": 0.9516,
      "push": 0.0,
-     "lose": 0.051,
-     "fair_home": 1.054,
-     "fair_away": 19.619
+     "lose": 0.0484,
+     "fair_home": 1.051,
+     "fair_away": 20.667
     },
     "0.75": {
-     "win": 0.949,
-     "push": 0.0172,
-     "lose": 0.0338,
-     "fair_home": 1.036,
-     "fair_away": 29.065
+     "win": 0.9516,
+     "push": 0.0167,
+     "lose": 0.0317,
+     "fair_home": 1.033,
+     "fair_away": 31.05
     },
     "1.0": {
-     "win": 0.949,
-     "push": 0.0343,
-     "lose": 0.0167,
-     "fair_home": 1.018,
-     "fair_away": 57.964
+     "win": 0.9516,
+     "push": 0.0334,
+     "lose": 0.0149,
+     "fair_home": 1.016,
+     "fair_away": 64.654
     },
     "1.25": {
-     "win": 0.9662,
-     "push": 0.0172,
-     "lose": 0.0167,
-     "fair_home": 1.017,
-     "fair_away": 58.993
+     "win": 0.9683,
+     "push": 0.0167,
+     "lose": 0.0149,
+     "fair_home": 1.015,
+     "fair_away": 65.772
     },
     "1.5": {
-     "win": 0.9833,
+     "win": 0.9851,
      "push": 0.0,
-     "lose": 0.0167,
-     "fair_home": 1.017,
-     "fair_away": 60.023
+     "lose": 0.0149,
+     "fair_home": 1.015,
+     "fair_away": 66.89
     }
    },
    "half_time": {
-    "1": 0.6895,
-    "X": 0.2182,
-    "2": 0.0924,
-    "over_0.5": 0.8905,
-    "over_1.5": 0.6482
+    "1": 0.6847,
+    "X": 0.2276,
+    "2": 0.0877,
+    "over_0.5": 0.875,
+    "over_1.5": 0.6151
    },
    "ht_ft": {
-    "1/1": 0.6615,
-    "1/X": 0.0219,
-    "1/2": 0.0061,
-    "X/1": 0.163,
-    "X/X": 0.0369,
-    "X/2": 0.0183,
-    "2/1": 0.0422,
-    "2/X": 0.0219,
-    "2/2": 0.0283
+    "1/1": 0.6577,
+    "1/X": 0.0215,
+    "1/2": 0.0055,
+    "X/1": 0.1694,
+    "X/X": 0.0401,
+    "X/2": 0.0182,
+    "2/1": 0.0393,
+    "2/X": 0.0215,
+    "2/2": 0.0268
    },
    "quinigol": {
     "home": [
-     0.019,
-     0.0754,
-     0.1495,
-     0.7561
+     0.023,
+     0.0867,
+     0.1637,
+     0.7267
     ],
     "away": [
-     0.3485,
-     0.3674,
-     0.1936,
-     0.0905
+     0.3891,
+     0.3673,
+     0.1734,
+     0.0703
     ],
     "joint": [
      [
-      0.0085,
-      0.0051,
-      0.0037,
-      0.0017
+      0.0111,
+      0.0063,
+      0.004,
+      0.0016
      ],
      [
-      0.0244,
-      0.0295,
-      0.0146,
-      0.0068
+      0.0316,
+      0.034,
+      0.015,
+      0.0061
      ],
      [
-      0.0521,
-      0.0549,
-      0.0289,
-      0.0135
+      0.0637,
+      0.0601,
+      0.0284,
+      0.0115
      ],
      [
-      0.2635,
-      0.2778,
-      0.1464,
-      0.0684
+      0.2827,
+      0.2669,
+      0.126,
+      0.0511
      ]
     ]
    },
    "goals": [
-    3.965,
-    1.054
+    3.776,
+    0.944
    ],
    "ah_market": null
   },
@@ -5095,55 +5115,55 @@
    "home": [
     {
      "name": "Karim Adeyemi",
-     "p": 0.661,
+     "p": 0.647,
      "xg90": 1.08
     },
     {
      "name": "Raphinha",
-     "p": 0.633,
+     "p": 0.619,
      "xg90": 1.04
     },
     {
      "name": "Anthony Gordon",
-     "p": 0.417,
+     "p": 0.405,
      "xg90": 0.54
     },
     {
      "name": "Fermín López",
-     "p": 0.321,
+     "p": 0.311,
      "xg90": 0.39
     },
     {
-     "name": "Rodri",
-     "p": 0.151,
-     "xg90": 0.16
+     "name": "Dani Olmo",
+     "p": 0.303,
+     "xg90": 0.38
     }
    ],
    "away": [
     {
-     "name": "Orri Óskarsson",
-     "p": 0.335,
-     "xg90": 0.92
-    },
-    {
      "name": "Mikel Oyarzabal",
-     "p": 0.189,
+     "p": 0.203,
      "xg90": 0.45
     },
     {
      "name": "Gonçalo Guedes",
-     "p": 0.13,
+     "p": 0.145,
      "xg90": 0.3
     },
     {
+     "name": "Takefusa Kubo",
+     "p": 0.084,
+     "xg90": 0.17
+    },
+    {
      "name": "Luka Sucic",
-     "p": 0.064,
+     "p": 0.075,
      "xg90": 0.15
     },
     {
-     "name": "Carlos Soler",
-     "p": 0.063,
-     "xg90": 0.14
+     "name": "Jon Martín",
+     "p": 0.047,
+     "xg90": 0.08
     }
    ]
   },
@@ -5156,7 +5176,7 @@
      "att": 0.0,
      "goals": 0,
      "minutes": 861,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Dominik Livakovic",
@@ -5165,7 +5185,7 @@
      "att": null,
      "goals": 0,
      "minutes": 90,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Pau Cubarsí",
@@ -5174,7 +5194,7 @@
      "att": 0.16,
      "goals": 0,
      "minutes": 699,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Gerard Martín",
@@ -5183,7 +5203,7 @@
      "att": 0.1,
      "goals": 0,
      "minutes": 676,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Eric García",
@@ -5192,7 +5212,7 @@
      "att": 0.25,
      "goals": 1,
      "minutes": 599,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "João Cancelo",
@@ -5201,7 +5221,7 @@
      "att": 0.18,
      "goals": 1,
      "minutes": 348,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Jules Koundé",
@@ -5210,7 +5230,7 @@
      "att": 0.23,
      "goals": 1,
      "minutes": 343,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Xavi Espart",
@@ -5219,7 +5239,7 @@
      "att": 0.26,
      "goals": 1,
      "minutes": 655,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Brian Fariñas",
@@ -5228,7 +5248,7 @@
      "att": null,
      "goals": 0,
      "minutes": 90,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Andreas Christensen",
@@ -5237,8 +5257,7 @@
      "att": 0.22,
      "goals": 0,
      "minutes": 392,
-     "status": "baja",
-     "source": "futbolfantasy: Lesión indeterminada · Baja hasta principios de enero"
+     "status": "suplente"
     },
     {
      "name": "Lamine Yamal",
@@ -5247,8 +5266,7 @@
      "att": 1.45,
      "goals": 10,
      "minutes": 927,
-     "status": "baja",
-     "source": "futbolfantasy: Lesión en el bíceps femoral · Baja hasta finales de diciembre"
+     "status": "suplente"
     },
     {
      "name": "Pedri",
@@ -5257,7 +5275,7 @@
      "att": 0.26,
      "goals": 1,
      "minutes": 787,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Fermín López",
@@ -5266,7 +5284,7 @@
      "att": 0.98,
      "goals": 5,
      "minutes": 714,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Rodri",
@@ -5275,7 +5293,7 @@
      "att": 0.44,
      "goals": 1,
      "minutes": 705,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Anthony Gordon",
@@ -5284,7 +5302,7 @@
      "att": 0.85,
      "goals": 2,
      "minutes": 612,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Karim Adeyemi",
@@ -5293,7 +5311,7 @@
      "att": 1.56,
      "goals": 2,
      "minutes": 399,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Dani Olmo",
@@ -5302,7 +5320,7 @@
      "att": 1.29,
      "goals": 1,
      "minutes": 323,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Frenkie de Jong",
@@ -5311,8 +5329,7 @@
      "att": null,
      "goals": 0,
      "minutes": 100,
-     "status": "baja",
-     "source": "futbolfantasy: Lesión de gemelo · Baja hasta principios de enero"
+     "status": "suplente"
     },
     {
      "name": "Marc Bernal",
@@ -5321,7 +5338,7 @@
      "att": 0.47,
      "goals": 0,
      "minutes": 339,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Gavi",
@@ -5330,7 +5347,7 @@
      "att": null,
      "goals": 0,
      "minutes": 137,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Álex Balde",
@@ -5339,7 +5356,7 @@
      "att": null,
      "goals": 0,
      "minutes": 92,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Wojciech Szczesny",
@@ -5348,7 +5365,7 @@
      "att": null,
      "goals": 0,
      "minutes": 39,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Hamza Abdelkarim",
@@ -5357,7 +5374,7 @@
      "att": null,
      "goals": 0,
      "minutes": 5,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Alejandro Balde",
@@ -5366,7 +5383,7 @@
      "att": null,
      "goals": null,
      "minutes": null,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Jesse Bisiwu",
@@ -5375,7 +5392,7 @@
      "att": null,
      "goals": null,
      "minutes": null,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Guillem Víctor",
@@ -5384,7 +5401,7 @@
      "att": null,
      "goals": null,
      "minutes": null,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Orian Goren",
@@ -5393,7 +5410,7 @@
      "att": null,
      "goals": null,
      "minutes": null,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Ebrima Tunkara",
@@ -5402,7 +5419,7 @@
      "att": null,
      "goals": null,
      "minutes": null,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Álex Campos",
@@ -5411,7 +5428,7 @@
      "att": null,
      "goals": null,
      "minutes": null,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Raphinha",
@@ -5420,7 +5437,7 @@
      "att": 1.72,
      "goals": 15,
      "minutes": 744,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Gabriel Jesus",
@@ -5429,7 +5446,7 @@
      "att": null,
      "goals": 3,
      "minutes": 217,
-     "status": "disponible"
+     "status": "suplente"
     }
    ],
    "away": [
@@ -5440,7 +5457,7 @@
      "att": 0.01,
      "goals": 0,
      "minutes": 810,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Unai Marrero",
@@ -5449,7 +5466,7 @@
      "att": null,
      "goals": 0,
      "minutes": 90,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Jon Martín",
@@ -5458,7 +5475,7 @@
      "att": 0.08,
      "goals": 1,
      "minutes": 726,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Mamadou Sarr",
@@ -5467,7 +5484,7 @@
      "att": 0.01,
      "goals": 0,
      "minutes": 421,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Sergio Gómez",
@@ -5476,7 +5493,7 @@
      "att": 0.12,
      "goals": 0,
      "minutes": 791,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Jon Aramburu",
@@ -5485,7 +5502,7 @@
      "att": 0.04,
      "goals": 0,
      "minutes": 625,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Héctor Fort",
@@ -5494,7 +5511,7 @@
      "att": null,
      "goals": 0,
      "minutes": 134,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Aihen Muñoz",
@@ -5503,7 +5520,7 @@
      "att": null,
      "goals": 0,
      "minutes": 109,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Igor Zubeldia",
@@ -5512,7 +5529,7 @@
      "att": 0.02,
      "goals": 0,
      "minutes": 437,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Pablo Marín",
@@ -5521,7 +5538,7 @@
      "att": null,
      "goals": 0,
      "minutes": 68,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Luken Beitia",
@@ -5530,7 +5547,7 @@
      "att": 0.21,
      "goals": 0,
      "minutes": 270,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Carlos Soler",
@@ -5539,7 +5556,7 @@
      "att": 0.36,
      "goals": 1,
      "minutes": 622,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Mikel Oyarzabal",
@@ -5548,7 +5565,7 @@
      "att": 0.49,
      "goals": 2,
      "minutes": 696,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Jon Gorrotxategi",
@@ -5557,7 +5574,7 @@
      "att": 0.03,
      "goals": 0,
      "minutes": 307,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Gonçalo Guedes",
@@ -5566,7 +5583,7 @@
      "att": 0.73,
      "goals": 2,
      "minutes": 436,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Ander Barrenetxea",
@@ -5575,8 +5592,7 @@
      "att": 0.33,
      "goals": 2,
      "minutes": 500,
-     "status": "baja",
-     "source": "futbolfantasy: Rotura en los isquiotibiales · Baja hasta mayo"
+     "status": "suplente"
     },
     {
      "name": "Beñat Turrientes",
@@ -5585,7 +5601,7 @@
      "att": 0.12,
      "goals": 1,
      "minutes": 333,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Takefusa Kubo",
@@ -5594,7 +5610,7 @@
      "att": 0.26,
      "goals": 1,
      "minutes": 300,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Job Ochieng",
@@ -5603,7 +5619,7 @@
      "att": 0.35,
      "goals": 1,
      "minutes": 290,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Yangel Herrera",
@@ -5612,7 +5628,7 @@
      "att": 0.1,
      "goals": 1,
      "minutes": 516,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Alex Marchal",
@@ -5621,7 +5637,7 @@
      "att": null,
      "goals": 0,
      "minutes": 103,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Jon Pacheco",
@@ -5630,7 +5646,7 @@
      "att": null,
      "goals": 0,
      "minutes": 17,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Kazunari Kita",
@@ -5639,7 +5655,7 @@
      "att": null,
      "goals": null,
      "minutes": null,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Aitor Fraga",
@@ -5648,7 +5664,7 @@
      "att": null,
      "goals": null,
      "minutes": null,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Alex Lebarbier",
@@ -5657,7 +5673,7 @@
      "att": null,
      "goals": null,
      "minutes": null,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Daniel Díaz",
@@ -5666,7 +5682,7 @@
      "att": null,
      "goals": null,
      "minutes": null,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Gorka Carrera",
@@ -5675,7 +5691,7 @@
      "att": null,
      "goals": null,
      "minutes": null,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Luka Sucic",
@@ -5684,7 +5700,7 @@
      "att": 0.35,
      "goals": 3,
      "minutes": 708,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Orri Óskarsson",
@@ -5693,7 +5709,7 @@
      "att": 1.03,
      "goals": 3,
      "minutes": 480,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Arsen Zakharyan",
@@ -5702,7 +5718,7 @@
      "att": null,
      "goals": 1,
      "minutes": 69,
-     "status": "disponible"
+     "status": "suplente"
     }
    ]
   },
@@ -5733,46 +5749,46 @@
    "players": {
     "home": [
      {
-      "name": "João Cancelo",
-      "yellows": 3,
-      "p": 0.251
-     },
-     {
       "name": "Fermín López",
       "yellows": 4,
-      "p": 0.24
+      "p": 0.261
      },
      {
       "name": "Karim Adeyemi",
       "yellows": 2,
-      "p": 0.207
+      "p": 0.226
      },
      {
-      "name": "Gerard Martín",
+      "name": "Dani Olmo",
+      "yellows": 1,
+      "p": 0.165
+     },
+     {
+      "name": "Pau Cubarsí",
       "yellows": 2,
-      "p": 0.139
+      "p": 0.153
      }
     ],
     "away": [
      {
-      "name": "Jon Aramburu",
-      "yellows": 5,
-      "p": 0.347
-     },
-     {
       "name": "Mamadou Sarr",
       "yellows": 4,
-      "p": 0.332
+      "p": 0.339
+     },
+     {
+      "name": "Beñat Turrientes",
+      "yellows": 2,
+      "p": 0.266
+     },
+     {
+      "name": "Héctor Fort",
+      "yellows": 1,
+      "p": 0.241
      },
      {
       "name": "Jon Martín",
       "yellows": 3,
-      "p": 0.221
-     },
-     {
-      "name": "Luka Sucic",
-      "yellows": 3,
-      "p": 0.221
+      "p": 0.226
      }
     ]
    }
@@ -5783,107 +5799,44 @@
     1.02
    ],
    "xg_adj": [
-    3.79,
-    1.04
+    3.92,
+    1.0
    ],
    "p_full": [
-    0.8607,
+    0.8608,
     0.0875,
     0.0518
    ],
    "p_adj": [
-    0.851,
-    0.0926,
-    0.0563
+    0.8686,
+    0.0836,
+    0.0479
    ],
-   "market_weight": 0.005
+   "market_weight": 0.011
   },
   "ratings_mercado": null,
   "movement": {
    "home": "Barcelona",
    "away": "Sociedad",
    "date": "2026-12-19",
-   "from_ts": "2026-12-13T21:28:45.418516+00:00",
-   "to_ts": "2026-12-19T12:00:20.110193+00:00",
+   "from_ts": "2026-12-19T12:00:20.110193+00:00",
+   "to_ts": "2026-12-19T19:17:31.019910+00:00",
    "p_from": [
-    0.82,
-    0.112,
-    0.068
-   ],
-   "p_to": [
     0.8624,
     0.0832,
     0.0544
    ],
-   "delta_pts": [
-    4.2,
-    -2.9,
-    -1.4
+   "p_to": [
+    0.8641,
+    0.0822,
+    0.0536
    ],
-   "important": true,
-   "focus": "X",
-   "reasons": [
-    {
-     "factor": "Cuotas de mercado",
-     "key": "mercado",
-     "effect_pts": [
-      23.9,
-      -13.9,
-      -10.0
-     ],
-     "detail": "primeras cuotas disponibles 1.12/9.94/14.41"
-    },
-    {
-     "factor": "Precio de Polymarket",
-     "key": "polymarket",
-     "effect_pts": [
-      18.9,
-      -10.6,
-      -8.2
-     ],
-     "detail": "empieza a usarse (86 / 9 / 6 %, 90 % del peso)"
-    },
-    {
-     "factor": "Bajas y alineaciones",
-     "key": "bajas",
-     "effect_pts": [
-      0.6,
-      -0.2,
-      -0.4
-     ],
-     "detail": "Barcelona: recupera: Pedri, Xavi Espart; déficit ataque 37%→26%, defensa 22%→9%"
-    },
-    {
-     "factor": "Modelo",
-     "key": "modelo",
-     "effect_pts": [
-      -5.7,
-      3.2,
-      2.6
-     ],
-     "detail": "cambio de modelo (stacker → stacker_mercado)"
-    },
-    {
-     "factor": "Fuerza según las cuotas",
-     "key": "mercado",
-     "effect_pts": [
-      -11.3,
-      6.0,
-      5.3
-     ],
-     "detail": "cuotas de los partidos ya jugados"
-    },
-    {
-     "factor": "Efecto combinado de varios factores",
-     "key": "combinado",
-     "effect_pts": [
-      -22.0,
-      12.9,
-      9.0
-     ],
-     "detail": ""
-    }
-   ]
+   "delta_pts": [
+    0.2,
+    -0.1,
+    -0.1
+   ],
+   "important": false
   }
  },
  {

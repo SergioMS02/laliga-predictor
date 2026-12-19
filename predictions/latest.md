@@ -7,7 +7,7 @@ Generado: 2026-12-19 12:00 UTC
 | 19/12 14:00 | Sevilla – Santander | 66% | 19% | 15% | ▅▅▅▅▅▆ 61→66% ▲ | 2.49–1.29 | 2-1 (9%) | 73% | 67% | 🚑 Alfonso González, Peque, José Ángel Carmona, Miguel Sierra, Alvaro Mantilla, Pablo Ramon |
 | 19/12 16:15 | Valencia – Espanol | 43% | 31% | 26% | ▄▄▄▄▄▄▄▄ 44→43% ▼ | 1.23–0.94 | 1-1 (14%) | 37% | 44% | ✅ alineaciones |
 | 19/12 18:30 | Osasuna – Villarreal | 26% | 27% | 47% | ▃▃▃▃▃ 31→26% ▼ | 1.26–1.71 | 1-1 (12%) | 57% | 59% | 🚑 Aitor Fernández, Alassane Diatta, Renato Veiga, Tajon Buchanan, Nathan Saliba |
-| 19/12 21:00 | Barcelona – Sociedad | 86% | 8% | 5% | ▇▇▇▇ 82→86% ▲ | 3.79–1.04 | 3-1 (8%) | 86% | 63% | 🚑 Lamine Yamal, Andreas Christensen, Roony Bardghji, Frenkie de Jong, Ander Barrenetxea |
+| 19/12 21:00 | Barcelona – Sociedad | 86% | 8% | 5% | ▇▇▇▇▇ 82→86% ▲ | 3.92–1.00 | 3-0 (7%) | 87% | 62% | ✅ alineaciones |
 | 20/12 14:00 | Vallecano – Malaga | 68% | 18% | 14% | ▆▆▆▆▆▆ 63→68% ▲ | 2.34–0.81 | 2-0 (12%) | 61% | 51% | 🚑 Luiz Felipe, Augusto Batalla, Florian Lejeune, Alexandre Alemão?, Pedro Díaz, Carlos Dotor |
 | 20/12 16:15 | Celta – Ath Madrid | 24% | 27% | 49% | ▃▃▃▂ 27→24% ▼ | 1.22–1.53 | 1-1 (13%) | 52% | 56% | 🚑 Iago Aspas, Álvaro Núñez, Sebastián Cáceres, Aleix Febas, Álex Baena, Ademola Lookman |
 | 20/12 18:30 | Alaves – Elche | 50% | 26% | 23% | ▅▅▅▅▅▅▅ 51→50% ▼ | 1.58–1.17 | 1-1 (13%) | 52% | 56% | 🚑 Facundo Garcés, Ander Guevara, Hugo Novoa, Mikel Rodríguez, Lucas Boyé?, Antonio Sivera |

@@ -1,6 +1,6 @@
 # Evolución de las probabilidades
 
-Actualizado: 2026-12-19 15:21 UTC. Umbral de cambio importante: 4 puntos.
+Actualizado: 2026-12-19 19:17 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Sevilla – Santander (2026-12-19)
 
@@ -52,7 +52,7 @@ Actualizado: 2026-12-19 15:21 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Barcelona – Sociedad (2026-12-19)
 
-1 ▇▇▇▇ · X ▁▁▁▁ · 2 ▁▁▁▁
+1 ▇▇▇▇▇ · X ▁▁▁▁▁ · 2 ▁▁▁▁▁
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -60,6 +60,7 @@ Actualizado: 2026-12-19 15:21 UTC. Umbral de cambio importante: 4 puntos.
 | 12/12 23:05 | 82% | 11% | 7% |  |
 | 13/12 22:28 | 82% | 11% | 7% |  |
 | 19/12 13:00 | 86% | 8% | 5% |  |
+| 19/12 20:17 | 86% | 8% | 5% | ✅ |
 
 **Cambios importantes**
 
