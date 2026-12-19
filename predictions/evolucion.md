@@ -1,6 +1,6 @@
 # Evolución de las probabilidades
 
-Actualizado: 2026-12-19 12:00 UTC. Umbral de cambio importante: 4 puntos.
+Actualizado: 2026-12-19 15:21 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Sevilla – Santander (2026-12-19)
 
@@ -25,7 +25,7 @@ Actualizado: 2026-12-19 12:00 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Valencia – Espanol (2026-12-19)
 
-1 ▄▄▄▄▄▄▄ · X ▃▃▃▃▃▃▃ · 2 ▃▃▃▃▃▃▃
+1 ▄▄▄▄▄▄▄▄ · X ▃▃▃▃▃▃▃▃ · 2 ▃▃▃▃▃▃▃▃
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -36,6 +36,7 @@ Actualizado: 2026-12-19 12:00 UTC. Umbral de cambio importante: 4 puntos.
 | 16/12 03:18 | 44% | 29% | 27% |  |
 | 18/12 13:40 | 44% | 29% | 27% |  |
 | 19/12 13:00 | 42% | 31% | 27% |  |
+| 19/12 16:21 | 43% | 31% | 26% | ✅ |
 
 ## Osasuna – Villarreal (2026-12-19)
 

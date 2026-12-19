@@ -5,7 +5,7 @@ Generado: 2026-12-19 12:00 UTC
 | Fecha | Partido | 1 | X | 2 | Evolución 1 | xG | Marcador más probable | +2.5 | Ambos marcan | Info |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 19/12 14:00 | Sevilla – Santander | 66% | 19% | 15% | ▅▅▅▅▅▆ 61→66% ▲ | 2.49–1.29 | 2-1 (9%) | 73% | 67% | 🚑 Alfonso González, Peque, José Ángel Carmona, Miguel Sierra, Alvaro Mantilla, Pablo Ramon |
-| 19/12 16:15 | Valencia – Espanol | 42% | 31% | 27% | ▄▄▄▄▄▄▄ 44→42% ▼ | 1.20–0.96 | 1-1 (14%) | 36% | 44% | 🚑 Aliou Dieng, Diego López, Hugo Duro, Hugo Duro, Gabriel Moscardo, Álex Calatrava |
+| 19/12 16:15 | Valencia – Espanol | 43% | 31% | 26% | ▄▄▄▄▄▄▄▄ 44→43% ▼ | 1.23–0.94 | 1-1 (14%) | 37% | 44% | ✅ alineaciones |
 | 19/12 18:30 | Osasuna – Villarreal | 26% | 27% | 47% | ▃▃▃▃▃ 31→26% ▼ | 1.26–1.71 | 1-1 (12%) | 57% | 59% | 🚑 Aitor Fernández, Alassane Diatta, Renato Veiga, Tajon Buchanan, Nathan Saliba |
 | 19/12 21:00 | Barcelona – Sociedad | 86% | 8% | 5% | ▇▇▇▇ 82→86% ▲ | 3.79–1.04 | 3-1 (8%) | 86% | 63% | 🚑 Lamine Yamal, Andreas Christensen, Roony Bardghji, Frenkie de Jong, Ander Barrenetxea |
 | 20/12 14:00 | Vallecano – Malaga | 68% | 18% | 14% | ▆▆▆▆▆▆ 63→68% ▲ | 2.34–0.81 | 2-0 (12%) | 61% | 51% | 🚑 Luiz Felipe, Augusto Batalla, Florian Lejeune, Alexandre Alemão?, Pedro Díaz, Carlos Dotor |

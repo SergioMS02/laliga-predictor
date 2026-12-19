@@ -1,5 +1,5 @@
 {
- "at": "2026-12-19T12:00+00:00",
+ "at": "2026-12-19T15:22+00:00",
  "sources": {
   "football-data (histórico)": {
    "ok": true,
@@ -57,7 +57,7 @@
   },
   "ESPN (alineaciones y árbitro del partido)": {
    "ok": true,
-   "rows": 10,
+   "rows": 1,
    "error": null,
    "note": null
   },
@@ -69,7 +69,7 @@
   },
   "Polymarket (precios de partidos)": {
    "ok": true,
-   "rows": 10,
+   "rows": 9,
    "error": null,
    "note": null
   }
