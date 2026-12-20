@@ -1,6 +1,6 @@
 # Evolución de las probabilidades
 
-Actualizado: 2026-12-20 12:10 UTC. Umbral de cambio importante: 4 puntos.
+Actualizado: 2026-12-20 19:35 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Vallecano – Malaga (2026-12-20)
 
@@ -64,7 +64,7 @@ Actualizado: 2026-12-20 12:10 UTC. Umbral de cambio importante: 4 puntos.
 
 ## La Coruna – Real Madrid (2026-12-20)
 
-1 ▁▁▁▁▁▁▁ · X ▂▂▂▂▂▂▂ · 2 ▆▆▆▆▆▇▇
+1 ▁▁▁▁▁▁▁▁ · X ▂▂▂▂▂▂▂▁ · 2 ▆▆▆▆▆▇▇▇
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -75,6 +75,7 @@ Actualizado: 2026-12-20 12:10 UTC. Umbral de cambio importante: 4 puntos.
 | 18/12 13:40 | 11% | 19% | 70% |  |
 | 19/12 13:00 | 10% | 14% | 76% |  |
 | 20/12 13:10 | 10% | 15% | 75% |  |
+| 20/12 20:35 | 7% | 12% | 81% | ✅ |
 
 **Cambios importantes**
 
@@ -82,6 +83,8 @@ Actualizado: 2026-12-20 12:10 UTC. Umbral de cambio importante: 4 puntos.
   - -12.7 pts · Cuotas de mercado: primeras cuotas disponibles 10.27/6.57/1.22
   - +1.7 pts · Modelo: cambio de modelo (stacker → stacker_mercado)
   - +6.7 pts · Fuerza según las cuotas: cuotas de los partidos ya jugados
+- 20/12 20:35 — La Coruna – Real Madrid: gana La Coruna 10% → 7%
+  - -3.4 pts · Precio de Polymarket: empieza a usarse (6 / 11 / 82 %, 90 % del peso)
 
 ## Ath Bilbao – Betis (2026-12-21)
 

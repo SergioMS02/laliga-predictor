@@ -965,3 +965,9 @@ generated_at,season,date,home,away,p_home,p_draw,p_away,model,lineup_confirmed
 2026-12-20T12:10:25.753061+00:00,2026,2026-12-20,Getafe,Levante,0.3852,0.3173,0.2975,stacker_mercado,False
 2026-12-20T12:10:25.753061+00:00,2026,2026-12-20,La Coruna,Real Madrid,0.102,0.1465,0.7515,stacker_mercado,False
 2026-12-20T12:10:25.753061+00:00,2026,2026-12-21,Ath Bilbao,Betis,0.5,0.2566,0.2434,stacker_mercado,False
+2026-12-20T12:10:25.753061+00:00,2026,2026-12-20,Vallecano,Malaga,0.6781,0.1798,0.1421,stacker_mercado,False
+2026-12-20T12:10:25.753061+00:00,2026,2026-12-20,Celta,Ath Madrid,0.2454,0.2846,0.47,stacker_mercado,False
+2026-12-20T12:10:25.753061+00:00,2026,2026-12-20,Alaves,Elche,0.5076,0.2598,0.2327,stacker_mercado,False
+2026-12-20T12:10:25.753061+00:00,2026,2026-12-20,Getafe,Levante,0.3852,0.3173,0.2975,stacker_mercado,False
+2026-12-20T19:35:19.401303+00:00,2026,2026-12-20,La Coruna,Real Madrid,0.0682,0.1173,0.8144,stacker_mercado,True
+2026-12-20T12:10:25.753061+00:00,2026,2026-12-21,Ath Bilbao,Betis,0.5,0.2566,0.2434,stacker_mercado,False
