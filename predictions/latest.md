@@ -1,31 +1,18 @@
 # Predicciones LaLiga
 
-Generado: 2026-12-19 12:00 UTC
+Generado: 2026-12-20 12:10 UTC
 
 | Fecha | Partido | 1 | X | 2 | Evolución 1 | xG | Marcador más probable | +2.5 | Ambos marcan | Info |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 19/12 14:00 | Sevilla – Santander | 66% | 19% | 15% | ▅▅▅▅▅▆ 61→66% ▲ | 2.49–1.29 | 2-1 (9%) | 73% | 67% | 🚑 Alfonso González, Peque, José Ángel Carmona, Miguel Sierra, Alvaro Mantilla, Pablo Ramon |
-| 19/12 16:15 | Valencia – Espanol | 43% | 31% | 26% | ▄▄▄▄▄▄▄▄ 44→43% ▼ | 1.23–0.94 | 1-1 (14%) | 37% | 44% | ✅ alineaciones |
-| 19/12 18:30 | Osasuna – Villarreal | 26% | 27% | 47% | ▃▃▃▃▃ 31→26% ▼ | 1.26–1.71 | 1-1 (12%) | 57% | 59% | 🚑 Aitor Fernández, Alassane Diatta, Renato Veiga, Tajon Buchanan, Nathan Saliba |
-| 19/12 21:00 | Barcelona – Sociedad | 86% | 8% | 5% | ▇▇▇▇▇ 82→86% ▲ | 3.92–1.00 | 3-0 (7%) | 87% | 62% | ✅ alineaciones |
-| 20/12 14:00 | Vallecano – Malaga | 68% | 18% | 14% | ▆▆▆▆▆▆ 63→68% ▲ | 2.34–0.81 | 2-0 (12%) | 61% | 51% | 🚑 Luiz Felipe, Augusto Batalla, Florian Lejeune, Alexandre Alemão?, Pedro Díaz, Carlos Dotor |
-| 20/12 16:15 | Celta – Ath Madrid | 24% | 27% | 49% | ▃▃▃▂ 27→24% ▼ | 1.22–1.53 | 1-1 (13%) | 52% | 56% | 🚑 Iago Aspas, Álvaro Núñez, Sebastián Cáceres, Aleix Febas, Álex Baena, Ademola Lookman |
-| 20/12 18:30 | Alaves – Elche | 50% | 26% | 23% | ▅▅▅▅▅▅▅ 51→50% ▼ | 1.58–1.17 | 1-1 (13%) | 52% | 56% | 🚑 Facundo Garcés, Ander Guevara, Hugo Novoa, Mikel Rodríguez, Lucas Boyé?, Antonio Sivera |
-| 20/12 18:30 | Getafe – Levante | 38% | 32% | 30% | ▄▄▄▄ 42→38% ▼ | 1.14–1.06 | 1-1 (14%) | 38% | 46% | 🚑 Juanmi Jiménez, Christantus Uche, Daniel Carvajal?, Djené?, Ramón Terrats?, Orel Mangala? |
-| 20/12 21:00 | La Coruna – Real Madrid | 10% | 14% | 76% | ▁▁▁▁▁▁ 12→10% ▼ | 0.85–2.19 | 0-2 (11%) | 59% | 51% | 🚑 Noé Carrillo, Zakaria Eddahchouri?, Bright Ede?, José María Giménez, Raúl Asencio, Rodrygo Goes |
-| 21/12 21:00 | Ath Bilbao – Betis | 50% | 26% | 24% | ▄▄▄ 48→50% ▲ | 1.53–1.22 | 1-1 (13%) | 52% | 56% | 🚑 Yeray, Gorka Guruzeta, Unai Egiluz, Antony, Valentín Gómez, Giovani Lo Celso |
+| 20/12 14:00 | Vallecano – Malaga | 68% | 18% | 14% | ▆▆▆▆▆▆▆ 63→68% ▲ | 2.27–0.81 | 2-0 (12%) | 60% | 50% | 🚑 Luiz Felipe, Augusto Batalla, Florian Lejeune, Pedro Díaz, Carlos Dotor, José Salinas |
+| 20/12 16:15 | Celta – Ath Madrid | 25% | 28% | 47% | ▃▃▃▂▂ 27→25% ▼ | 1.22–1.54 | 1-1 (13%) | 52% | 56% | 🚑 Borja Iglesias, Iago Aspas, Álvaro Núñez, Sebastián Cáceres, Aleix Febas, Álex Baena |
+| 20/12 18:30 | Alaves – Elche | 51% | 26% | 23% | ▅▅▅▅▅▅▅▅ 51→51% ▼ | 1.61–1.16 | 1-1 (12%) | 52% | 56% | 🚑 Facundo Garcés, Ander Guevara, Hugo Novoa, Mikel Rodríguez, Antonio Sivera, Thomas Lemar |
+| 20/12 18:30 | Getafe – Levante | 39% | 32% | 30% | ▄▄▄▄▄ 42→39% ▼ | 1.13–1.05 | 1-1 (14%) | 37% | 45% | 🚑 Juanmi Jiménez, Ramón Terrats, Kiko Femenía, Christantus Uche, Orel Mangala, Davinchi |
+| 20/12 21:00 | La Coruna – Real Madrid | 10% | 15% | 75% | ▁▁▁▁▁▁▁ 12→10% ▼ | 0.86–2.11 | 0-2 (11%) | 57% | 51% | 🚑 Noé Carrillo, Zakaria Eddahchouri?, Bright Ede?, Raúl Asencio, Rodrygo Goes |
+| 21/12 21:00 | Ath Bilbao – Betis | 50% | 26% | 24% | ▄▄▄▅ 48→50% ▲ | 1.55–1.21 | 1-1 (13%) | 52% | 56% | 🚑 Yeray, Gorka Guruzeta, Unai Egiluz, Antony, Pablo Fornals, Valentín Gómez |
 
 ## Cambios importantes
 
-- 19/12 13:00 — Sevilla – Santander: gana Santander 18% → 15%
-  - -6.8 pts · Precio de Polymarket: empieza a usarse (66 / 19 / 14 %, 90 % del peso)
-  - -5.4 pts · Cuotas de mercado: primeras cuotas disponibles 1.53/4.53/5.22
-  - +1.5 pts · Modelo: cambio de modelo (stacker → stacker_mercado)
-  - +2.6 pts · Fuerza según las cuotas: cuotas de los partidos ya jugados
-- 19/12 13:00 — Barcelona – Sociedad: empate 11% → 8%
-  - -13.9 pts · Cuotas de mercado: primeras cuotas disponibles 1.12/9.94/14.41
-  - -10.6 pts · Precio de Polymarket: empieza a usarse (86 / 9 / 6 %, 90 % del peso)
-  - +3.2 pts · Modelo: cambio de modelo (stacker → stacker_mercado)
 - 19/12 13:00 — Vallecano – Malaga: empate 21% → 18%
   - -4.3 pts · Cuotas de mercado: primeras cuotas disponibles 1.57/4.20/5.24
   - -0.9 pts · Fuerza según las cuotas: cuotas de los partidos ya jugados
