@@ -1,71 +1,89 @@
 [
  {
-  "generated_at": "2026-12-21T15:09:51.394750+00:00",
+  "generated_at": "2026-12-21T19:40:47.207270+00:00",
   "season": 2026,
   "date": "2026-12-21",
   "kickoff_utc": "2026-12-21T20:00:00+00:00",
   "home": "Ath Bilbao",
   "away": "Betis",
-  "p_home": 0.5,
-  "p_draw": 0.2567,
-  "p_away": 0.2433,
+  "p_home": 0.5243,
+  "p_draw": 0.2473,
+  "p_away": 0.2284,
   "model": "stacker_mercado",
   "p_model": [
-   0.5,
-   0.2567,
-   0.2433
+   0.4944,
+   0.2572,
+   0.2484
   ],
   "polymarket": {
    "p": [
-    0.5025,
-    0.2438,
-    0.2537
+    0.5276,
+    0.2462,
+    0.2261
    ],
-   "volume": 35528,
-   "liquidity": 1162184,
+   "volume": 152081,
+   "liquidity": 1403856,
    "url": "https://polymarket.com/event/lal-bil-bet-2026-12-21",
    "slug": "lal-bil-bet-2026-12-21",
-   "overround": 0.005,
-   "used": false,
-   "reason": "poco volumen (35.528 $)",
-   "model_weight": null,
+   "overround": -0.005,
+   "used": true,
+   "reason": "ok",
+   "model_weight": 0.1,
    "more": {
     "totals": {
      "0.5": {
       "p": 0.955,
-      "volume": 2130
+      "volume": 2137
+     },
+     "1.5": {
+      "p": 0.825,
+      "volume": 4394
      },
      "2.5": {
       "p": 0.615,
-      "volume": 6987
+      "volume": 14758
+     },
+     "3.5": {
+      "p": 0.385,
+      "volume": 68447
+     },
+     "6.5": {
+      "p": 0.0365,
+      "volume": 5492
      }
     },
     "btts": {
      "p": 0.625,
-     "volume": 5980
+     "volume": 14469
+    },
+    "corners": {
+     "10.5": {
+      "p": 0.505,
+      "volume": 20148
+     }
     }
    }
   },
   "dc": {
-   "p_home": 0.4444,
-   "p_draw": 0.2653,
-   "p_away": 0.2903,
-   "xg_home": 1.5502,
-   "xg_away": 1.2108,
-   "p_over25": 0.5212,
-   "p_btts": 0.5604,
+   "p_home": 0.4312,
+   "p_draw": 0.264,
+   "p_away": 0.3048,
+   "xg_home": 1.5456,
+   "xg_away": 1.2656,
+   "p_over25": 0.5332,
+   "p_btts": 0.5721,
    "top_scores": [
     [
      "1-1",
-     0.12600238267272368
+     0.12488600772190786
     ],
     [
      "2-1",
-     0.09198818365350214
+     0.09090267196213289
     ],
     [
      "1-0",
-     0.0906903235260186
+     0.08568328178364744
     ]
    ]
   },
@@ -76,24 +94,24 @@
   "elo_diff": -1.3,
   "referee": null,
   "weather": {
-   "temp_c": 12.0,
-   "precip_mm": 0.1,
-   "wind_kmh": 17.3
+   "temp_c": 11.6,
+   "precip_mm": 0.6,
+   "wind_kmh": 13.0
   },
   "market": [
    0.5018,
    0.2466,
    0.2516
   ],
-  "lineup_confirmed": false,
-  "availability_source": "lesionados y sancionados",
+  "lineup_confirmed": true,
+  "availability_source": "alineación oficial",
   "deficit": [
-   0.018,
-   0.326
+   0.137,
+   0.247
   ],
   "deficit_defence": [
-   0.024,
-   0.143
+   0.147,
+   0.183
   ],
   "context": {
    "stake_diff_late": 0.095,
@@ -109,65 +127,39 @@
    "red_prev_away": 0.0,
    "post_break": 0.0
   },
-  "absences": {
-   "Ath Bilbao": [
-    {
-     "player": "Yeray",
-     "status": "out",
-     "reason": "injury",
-     "source": "futbolfantasy: Lesión en el sóleo · Baja hasta enero"
-    },
-    {
-     "player": "Gorka Guruzeta",
-     "status": "out",
-     "reason": "injury",
-     "source": "futbolfantasy: Rotura de lig. cruzado anterior · Baja hasta mayo"
-    },
-    {
-     "player": "Unai Egiluz",
-     "status": "out",
-     "reason": "injury",
-     "source": "futbolfantasy: Rotura de lig. cruzado anterior · Baja hasta enero 2027"
-    }
+  "absences": {},
+  "lineups": {
+   "home": [
+    "Unai Simón",
+    "Aymeric Laporte",
+    "Dani Vivian",
+    "Yuri Berchiche",
+    "Hugo Rincón",
+    "Oihan Sancet",
+    "Beñat Gerenabarrena",
+    "Iñigo Ruiz de Galarreta",
+    "Iñaki Williams",
+    "Nico Williams",
+    "Robert Navarro"
    ],
-   "Betis": [
-    {
-     "player": "Antony",
-     "status": "out",
-     "reason": "injury",
-     "source": "futbolfantasy: Lesión en los isquiotibiales · Baja hasta enero"
-    },
-    {
-     "player": "Pablo Fornals",
-     "status": "out",
-     "reason": "injury",
-     "source": "futbolfantasy: Molestias sin determinar · Baja confirmada para la jornada 17"
-    },
-    {
-     "player": "Valentín Gómez",
-     "status": "out",
-     "reason": "injury",
-     "source": "futbolfantasy: Molestias en la espalda · Baja confirmada para la jornada 17"
-    },
-    {
-     "player": "Giovani Lo Celso",
-     "status": "out",
-     "reason": "injury",
-     "source": "futbolfantasy: Lesión de rodilla · Baja hasta enero"
-    },
-    {
-     "player": "Dani Ceballos",
-     "status": "out",
-     "reason": "injury",
-     "source": "futbolfantasy: Lesión indeterminada · Baja hasta enero"
-    }
+   "away": [
+    "Álvaro Valles",
+    "Natan",
+    "Marc Bartra",
+    "Junior Firpo",
+    "Héctor Bellerín",
+    "Isco",
+    "Marc Roca",
+    "Nelson Deossa",
+    "Cucho Hernández",
+    "Abde Ezzalzouli",
+    "Aitor Ruibal"
    ]
   },
-  "lineups": null,
   "squads": {
    "home": {
-    "confirmed": false,
-    "formation": null,
+    "confirmed": true,
+    "formation": "4-2-3-1",
     "xi": [
      {
       "name": "Unai Simón",
@@ -176,33 +168,7 @@
       "imp": 1.0,
       "att": 0.01,
       "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Álex Berenguer",
-      "pos": "AM-R",
-      "role": "M",
-      "imp": 1.0,
-      "att": 0.47,
-      "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Iñaki Williams",
-      "pos": "F",
-      "role": "F",
-      "imp": 0.9,
-      "att": 0.53,
-      "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Yuri Berchiche",
-      "pos": "LB",
-      "role": "D",
-      "imp": 0.9,
-      "att": 0.19,
-      "absent": null,
+      "jersey": "1",
       "usual": true
      },
      {
@@ -212,42 +178,57 @@
       "imp": 0.8,
       "att": 0.1,
       "absent": null,
+      "jersey": "14",
+      "usual": true
+     },
+     {
+      "name": "Dani Vivian",
+      "pos": "CD-R",
+      "role": "D",
+      "imp": 0.3,
+      "att": 0.11,
+      "absent": null,
+      "jersey": "3",
+      "usual": false
+     },
+     {
+      "name": "Yuri Berchiche",
+      "pos": "LB",
+      "role": "D",
+      "imp": 0.9,
+      "att": 0.19,
+      "absent": null,
+      "jersey": "17",
       "usual": true
      },
      {
       "name": "Hugo Rincón",
-      "pos": "SUB",
+      "pos": "RB",
       "role": "D",
       "imp": 0.8,
       "att": 0.1,
       "absent": null,
+      "jersey": "15",
       "usual": true
      },
      {
-      "name": "Nico Williams",
-      "pos": "AM-L",
+      "name": "Oihan Sancet",
+      "pos": "AM",
       "role": "M",
-      "imp": 0.7,
-      "att": 0.52,
+      "imp": 0.4,
+      "att": 0.47,
       "absent": null,
-      "usual": true
+      "jersey": "8",
+      "usual": false
      },
      {
-      "name": "Peio Canales",
-      "pos": "SUB",
+      "name": "Beñat Gerenabarrena",
+      "pos": "LM",
       "role": "M",
-      "imp": 0.7,
-      "att": 0.15,
-      "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Aitor Paredes",
-      "pos": "CD-R",
-      "role": "D",
       "imp": 0.6,
-      "att": 0.13,
+      "att": 0.03,
       "absent": null,
+      "jersey": "24",
       "usual": true
      },
      {
@@ -257,45 +238,61 @@
       "imp": 0.6,
       "att": 0.16,
       "absent": null,
+      "jersey": "16",
       "usual": true
      },
      {
-      "name": "Beñat Gerenabarrena",
-      "pos": "RM",
-      "role": "M",
-      "imp": 0.6,
-      "att": 0.03,
+      "name": "Iñaki Williams",
+      "pos": "F",
+      "role": "F",
+      "imp": 0.9,
+      "att": 0.53,
       "absent": null,
+      "jersey": "9",
       "usual": true
+     },
+     {
+      "name": "Nico Williams",
+      "pos": "AM-L",
+      "role": "M",
+      "imp": 0.7,
+      "att": 0.52,
+      "absent": null,
+      "jersey": "10",
+      "usual": true
+     },
+     {
+      "name": "Robert Navarro",
+      "pos": "AM-R",
+      "role": "M",
+      "imp": 0.4,
+      "att": 0.4,
+      "absent": null,
+      "jersey": "23",
+      "usual": false
      }
     ],
     "out": [
      {
-      "name": "Yeray",
-      "status": "out",
-      "reason": "injury",
-      "source": "futbolfantasy: Lesión en el sóleo · Baja hasta enero",
-      "imp": 0.3
+      "name": "Álex Berenguer",
+      "status": "no titular",
+      "imp": 1.0
      },
      {
-      "name": "Gorka Guruzeta",
-      "status": "out",
-      "reason": "injury",
-      "source": "futbolfantasy: Rotura de lig. cruzado anterior · Baja hasta mayo",
-      "imp": 0.0
+      "name": "Peio Canales",
+      "status": "no titular",
+      "imp": 0.7
      },
      {
-      "name": "Unai Egiluz",
-      "status": "out",
-      "reason": "injury",
-      "source": "futbolfantasy: Rotura de lig. cruzado anterior · Baja hasta enero 2027",
-      "imp": 0
+      "name": "Aitor Paredes",
+      "status": "no titular",
+      "imp": 0.6
      }
     ]
    },
    "away": {
-    "confirmed": false,
-    "formation": null,
+    "confirmed": true,
+    "formation": "4-2-3-1",
     "xi": [
      {
       "name": "Álvaro Valles",
@@ -304,61 +301,7 @@
       "imp": 1.0,
       "att": 0.01,
       "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Abde Ezzalzouli",
-      "pos": "AM-L",
-      "role": "M",
-      "imp": 1.0,
-      "att": 0.25,
-      "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Marc Roca",
-      "pos": "LM",
-      "role": "M",
-      "imp": 0.9,
-      "att": 0.15,
-      "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Nelson Deossa",
-      "pos": "RM",
-      "role": "M",
-      "imp": 0.4,
-      "att": 0.23,
-      "absent": null,
-      "usual": false,
-      "replaces": "Pablo Fornals"
-     },
-     {
-      "name": "Fran García",
-      "pos": "LB",
-      "role": "D",
-      "imp": 0.8,
-      "att": 0.1,
-      "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Héctor Bellerín",
-      "pos": "SUB",
-      "role": "D",
-      "imp": 0.8,
-      "att": 0.21,
-      "absent": null,
-      "usual": true
-     },
-     {
-      "name": "Isco",
-      "pos": "AM",
-      "role": "M",
-      "imp": 0.8,
-      "att": 0.72,
-      "absent": null,
+      "jersey": "1",
       "usual": true
      },
      {
@@ -368,6 +311,7 @@
       "imp": 0.8,
       "att": 0.05,
       "absent": null,
+      "jersey": "4",
       "usual": true
      },
      {
@@ -377,7 +321,58 @@
       "imp": 0.7,
       "att": 0.05,
       "absent": null,
+      "jersey": "5",
       "usual": true
+     },
+     {
+      "name": "Junior Firpo",
+      "pos": "LB",
+      "role": "D",
+      "imp": 0.1,
+      "att": 0.15,
+      "absent": null,
+      "jersey": "23",
+      "usual": false
+     },
+     {
+      "name": "Héctor Bellerín",
+      "pos": "RB",
+      "role": "D",
+      "imp": 0.8,
+      "att": 0.21,
+      "absent": null,
+      "jersey": "2",
+      "usual": true
+     },
+     {
+      "name": "Isco",
+      "pos": "AM",
+      "role": "M",
+      "imp": 0.8,
+      "att": 0.72,
+      "absent": null,
+      "jersey": "22",
+      "usual": true
+     },
+     {
+      "name": "Marc Roca",
+      "pos": "LM",
+      "role": "M",
+      "imp": 0.9,
+      "att": 0.15,
+      "absent": null,
+      "jersey": "21",
+      "usual": true
+     },
+     {
+      "name": "Nelson Deossa",
+      "pos": "RM",
+      "role": "M",
+      "imp": 0.4,
+      "att": 0.23,
+      "absent": null,
+      "jersey": "18",
+      "usual": false
      },
      {
       "name": "Cucho Hernández",
@@ -386,54 +381,45 @@
       "imp": 0.6,
       "att": 0.5,
       "absent": null,
+      "jersey": "9",
       "usual": true
      },
      {
-      "name": "Troy Parrott",
-      "pos": "SUB",
-      "role": "F",
-      "imp": 0.2,
-      "att": 0.82,
+      "name": "Abde Ezzalzouli",
+      "pos": "AM-L",
+      "role": "M",
+      "imp": 1.0,
+      "att": 0.25,
       "absent": null,
-      "usual": false,
-      "replaces": "Antony"
+      "jersey": "10",
+      "usual": true
+     },
+     {
+      "name": "Aitor Ruibal",
+      "pos": "AM-R",
+      "role": "M",
+      "imp": 0.1,
+      "att": 0.31,
+      "absent": null,
+      "jersey": "24",
+      "usual": false
      }
     ],
     "out": [
      {
-      "name": "Antony",
-      "status": "out",
-      "reason": "injury",
-      "source": "futbolfantasy: Lesión en los isquiotibiales · Baja hasta enero",
-      "imp": 0.5
-     },
-     {
       "name": "Pablo Fornals",
-      "status": "out",
-      "reason": "injury",
-      "source": "futbolfantasy: Molestias sin determinar · Baja confirmada para la jornada 17",
+      "status": "no titular",
       "imp": 0.8
      },
      {
-      "name": "Valentín Gómez",
-      "status": "out",
-      "reason": "injury",
-      "source": "futbolfantasy: Molestias en la espalda · Baja confirmada para la jornada 17",
-      "imp": 0.2
+      "name": "Fran García",
+      "status": "no titular",
+      "imp": 0.8
      },
      {
-      "name": "Giovani Lo Celso",
-      "status": "out",
-      "reason": "injury",
-      "source": "futbolfantasy: Lesión de rodilla · Baja hasta enero",
-      "imp": 0.1
-     },
-     {
-      "name": "Dani Ceballos",
-      "status": "out",
-      "reason": "injury",
-      "source": "futbolfantasy: Lesión indeterminada · Baja hasta enero",
-      "imp": 0.2
+      "name": "Antony",
+      "status": "no titular",
+      "imp": 0.5
      }
     ]
    }
@@ -448,11 +434,11 @@
    2.2
   ],
   "ou": {
-   "p_over": 0.6203,
-   "p_over_model": 0.5212,
+   "p_over": 0.6212,
+   "p_over_model": 0.5332,
    "p_over_market": 0.615,
    "market_src": "Polymarket",
-   "p_btts": 0.5604
+   "p_btts": 0.5721
   },
   "odds_market": {
    "max": [
@@ -468,263 +454,263 @@
   },
   "markets": {
    "double_chance": {
-    "1X": 0.7653,
-    "X2": 0.5047,
-    "12": 0.7299
+    "1X": 0.7751,
+    "X2": 0.482,
+    "12": 0.7429
    },
    "draw_no_bet": {
-    "1": 0.6785,
-    "2": 0.3215
+    "1": 0.6973,
+    "2": 0.3027
    },
    "totals": {
-    "0.5": 0.9137,
-    "1.5": 0.7283,
-    "2.5": 0.4664,
-    "3.5": 0.251,
-    "4.5": 0.1142
+    "0.5": 0.9256,
+    "1.5": 0.7583,
+    "2.5": 0.5061,
+    "3.5": 0.2857,
+    "4.5": 0.1369
    },
    "team_totals": {
     "home": {
-     "0.5": 0.7875,
-     "1.5": 0.4584,
-     "2.5": 0.2035
+     "0.5": 0.8123,
+     "1.5": 0.4983,
+     "2.5": 0.2357
     },
     "away": {
-     "0.5": 0.6288,
-     "1.5": 0.2609,
-     "2.5": 0.0787
+     "0.5": 0.6416,
+     "1.5": 0.2738,
+     "2.5": 0.0851
     }
    },
-   "btts": 0.5027,
+   "btts": 0.5283,
    "clean_sheet": {
-    "home": 0.3712,
-    "away": 0.2125
+    "home": 0.3584,
+    "away": 0.1877
    },
    "margin": {
-    "home3+": 0.1062,
-    "home2": 0.1533,
-    "home1": 0.2358,
-    "draw": 0.2701,
-    "away1": 0.1481,
-    "away2": 0.0628,
-    "away3+": 0.0238
+    "home3+": 0.1231,
+    "home2": 0.161,
+    "home1": 0.234,
+    "draw": 0.2571,
+    "away1": 0.1407,
+    "away2": 0.0605,
+    "away3+": 0.0236
    },
    "exact": [
     {
      "score": "1-1",
-     "p": 0.1285
+     "p": 0.1226
     },
     {
      "score": "1-0",
-     "p": 0.1147
-    },
-    {
-     "score": "2-0",
-     "p": 0.0946
+     "p": 0.1054
     },
     {
      "score": "2-1",
-     "p": 0.0938
+     "p": 0.0966
+    },
+    {
+     "score": "2-0",
+     "p": 0.0941
     },
     {
      "score": "0-0",
-     "p": 0.0863
+     "p": 0.0744
     },
     {
      "score": "0-1",
-     "p": 0.0707
+     "p": 0.0619
     },
     {
      "score": "1-2",
-     "p": 0.06
+     "p": 0.0592
     },
     {
-     "score": "3-0",
-     "p": 0.0489
+     "score": "3-1",
+     "p": 0.0539
     }
    ],
    "asian": {
     "-2.5": {
-     "win": 0.1062,
+     "win": 0.1231,
      "push": 0.0,
-     "lose": 0.8938,
-     "fair_home": 9.418,
-     "fair_away": 1.119
+     "lose": 0.8769,
+     "fair_home": 8.127,
+     "fair_away": 1.14
     },
     "-2.25": {
-     "win": 0.1062,
-     "push": 0.0767,
-     "lose": 0.8172,
-     "fair_home": 8.696,
-     "fair_away": 1.13
+     "win": 0.1231,
+     "push": 0.0805,
+     "lose": 0.7965,
+     "fair_home": 7.473,
+     "fair_away": 1.154
     },
     "-2.0": {
-     "win": 0.1062,
-     "push": 0.1533,
-     "lose": 0.7405,
-     "fair_home": 7.974,
-     "fair_away": 1.143
+     "win": 0.1231,
+     "push": 0.161,
+     "lose": 0.716,
+     "fair_home": 6.818,
+     "fair_away": 1.172
     },
     "-1.75": {
-     "win": 0.1828,
-     "push": 0.0767,
-     "lose": 0.7405,
-     "fair_home": 5.05,
-     "fair_away": 1.247
+     "win": 0.2035,
+     "push": 0.0805,
+     "lose": 0.716,
+     "fair_home": 4.517,
+     "fair_away": 1.284
     },
     "-1.5": {
-     "win": 0.2595,
+     "win": 0.284,
      "push": 0.0,
-     "lose": 0.7405,
-     "fair_home": 3.853,
-     "fair_away": 1.35
+     "lose": 0.716,
+     "fair_home": 3.521,
+     "fair_away": 1.397
     },
     "-1.25": {
-     "win": 0.2595,
-     "push": 0.1179,
-     "lose": 0.6226,
-     "fair_home": 3.399,
-     "fair_away": 1.417
+     "win": 0.284,
+     "push": 0.117,
+     "lose": 0.599,
+     "fair_home": 3.109,
+     "fair_away": 1.474
     },
     "-1.0": {
-     "win": 0.2595,
-     "push": 0.2358,
-     "lose": 0.5047,
-     "fair_home": 2.945,
-     "fair_away": 1.514
+     "win": 0.284,
+     "push": 0.234,
+     "lose": 0.482,
+     "fair_home": 2.697,
+     "fair_away": 1.589
     },
     "-0.75": {
-     "win": 0.3774,
-     "push": 0.1179,
-     "lose": 0.5047,
-     "fair_home": 2.337,
-     "fair_away": 1.748
+     "win": 0.401,
+     "push": 0.117,
+     "lose": 0.482,
+     "fair_home": 2.202,
+     "fair_away": 1.832
     },
     "-0.5": {
-     "win": 0.4953,
+     "win": 0.518,
      "push": 0.0,
-     "lose": 0.5047,
-     "fair_home": 2.019,
-     "fair_away": 1.981
+     "lose": 0.482,
+     "fair_home": 1.93,
+     "fair_away": 2.075
     },
     "-0.25": {
-     "win": 0.4953,
-     "push": 0.135,
-     "lose": 0.3697,
-     "fair_home": 1.746,
-     "fair_away": 2.34
+     "win": 0.518,
+     "push": 0.1285,
+     "lose": 0.3535,
+     "fair_home": 1.682,
+     "fair_away": 2.466
     },
     "0.0": {
-     "win": 0.4953,
-     "push": 0.2701,
-     "lose": 0.2347,
-     "fair_home": 1.474,
-     "fair_away": 3.111
+     "win": 0.518,
+     "push": 0.2571,
+     "lose": 0.2249,
+     "fair_home": 1.434,
+     "fair_away": 3.303
     },
     "0.25": {
-     "win": 0.6303,
-     "push": 0.135,
-     "lose": 0.2347,
-     "fair_home": 1.372,
-     "fair_away": 3.686
+     "win": 0.6465,
+     "push": 0.1285,
+     "lose": 0.2249,
+     "fair_home": 1.348,
+     "fair_away": 3.875
     },
     "0.5": {
-     "win": 0.7653,
+     "win": 0.7751,
      "push": 0.0,
-     "lose": 0.2347,
-     "fair_home": 1.307,
-     "fair_away": 4.262
+     "lose": 0.2249,
+     "fair_home": 1.29,
+     "fair_away": 4.446
     },
     "0.75": {
-     "win": 0.7653,
-     "push": 0.0741,
-     "lose": 0.1606,
-     "fair_home": 1.21,
-     "fair_away": 5.766
+     "win": 0.7751,
+     "push": 0.0704,
+     "lose": 0.1545,
+     "fair_home": 1.199,
+     "fair_away": 6.015
     },
     "1.0": {
-     "win": 0.7653,
-     "push": 0.1481,
-     "lose": 0.0865,
-     "fair_home": 1.113,
-     "fair_away": 9.846
+     "win": 0.7751,
+     "push": 0.1407,
+     "lose": 0.0842,
+     "fair_home": 1.109,
+     "fair_away": 10.207
     },
     "1.25": {
-     "win": 0.8394,
-     "push": 0.0741,
-     "lose": 0.0865,
-     "fair_home": 1.103,
-     "fair_away": 10.702
+     "win": 0.8455,
+     "push": 0.0704,
+     "lose": 0.0842,
+     "fair_home": 1.1,
+     "fair_away": 11.043
     },
     "1.5": {
-     "win": 0.9135,
+     "win": 0.9158,
      "push": 0.0,
-     "lose": 0.0865,
-     "fair_home": 1.095,
-     "fair_away": 11.558
+     "lose": 0.0842,
+     "fair_home": 1.092,
+     "fair_away": 11.879
     }
    },
    "half_time": {
-    "1": 0.3639,
-    "X": 0.4314,
-    "2": 0.2047,
-    "over_0.5": 0.6734,
-    "over_1.5": 0.308
+    "1": 0.383,
+    "X": 0.4147,
+    "2": 0.2023,
+    "over_0.5": 0.6955,
+    "over_1.5": 0.3335
    },
    "ht_ft": {
-    "1/1": 0.3024,
-    "1/X": 0.0473,
-    "1/2": 0.0143,
-    "X/1": 0.1755,
-    "X/X": 0.1606,
-    "X/2": 0.0953,
-    "2/1": 0.0249,
-    "2/X": 0.0473,
-    "2/2": 0.1325
+    "1/1": 0.3208,
+    "1/X": 0.0475,
+    "1/2": 0.0148,
+    "X/1": 0.177,
+    "X/X": 0.1479,
+    "X/2": 0.0898,
+    "2/1": 0.0274,
+    "2/X": 0.0475,
+    "2/2": 0.1275
    },
    "quinigol": {
     "home": [
-     0.2125,
-     0.3291,
-     0.2549,
-     0.2035
+     0.1877,
+     0.314,
+     0.2627,
+     0.2357
     ],
     "away": [
-     0.3712,
-     0.3679,
-     0.1823,
-     0.0787
+     0.3584,
+     0.3678,
+     0.1887,
+     0.0851
     ],
     "joint": [
      [
-      0.0863,
-      0.0707,
-      0.0387,
-      0.0167
-     ],
-     [
-      0.1147,
-      0.1285,
-      0.06,
-      0.0259
-     ],
-     [
-      0.0946,
-      0.0938,
-      0.0465,
-      0.02
-     ],
-     [
-      0.0756,
-      0.0749,
-      0.0371,
+      0.0744,
+      0.0619,
+      0.0354,
       0.016
+     ],
+     [
+      0.1054,
+      0.1226,
+      0.0592,
+      0.0267
+     ],
+     [
+      0.0941,
+      0.0966,
+      0.0496,
+      0.0224
+     ],
+     [
+      0.0845,
+      0.0867,
+      0.0445,
+      0.0201
      ]
     ]
    },
    "goals": [
-    1.549,
-    0.991
+    1.673,
+    1.026
    ],
    "ah_market": {
     "line": -0.5,
@@ -733,12 +719,12 @@
      1.85
     ],
     "fair": [
-     2.019,
-     1.981
+     1.93,
+     2.075
     ],
     "ev": [
-     -0.0787,
-     -0.0663
+     -0.0365,
+     -0.1083
     ]
    }
   },
@@ -746,24 +732,24 @@
   "scorers": {
    "home": [
     {
+     "name": "Oihan Sancet",
+     "p": 0.285,
+     "xg90": 0.39
+    },
+    {
      "name": "Iñaki Williams",
-     "p": 0.273,
+     "p": 0.272,
      "xg90": 0.38
     },
     {
      "name": "Nico Williams",
-     "p": 0.237,
+     "p": 0.236,
      "xg90": 0.31
     },
     {
-     "name": "Álex Berenguer",
-     "p": 0.171,
-     "xg90": 0.22
-    },
-    {
-     "name": "Aitor Paredes",
-     "p": 0.083,
-     "xg90": 0.09
+     "name": "Robert Navarro",
+     "p": 0.218,
+     "xg90": 0.28
     },
     {
      "name": "Aymeric Laporte",
@@ -773,28 +759,28 @@
    ],
    "away": [
     {
-     "name": "Troy Parrott",
-     "p": 0.287,
-     "xg90": 0.6
-    },
-    {
      "name": "Isco",
-     "p": 0.261,
+     "p": 0.271,
      "xg90": 0.51
     },
     {
+     "name": "Aitor Ruibal",
+     "p": 0.125,
+     "xg90": 0.22
+    },
+    {
      "name": "Nelson Deossa",
-     "p": 0.076,
+     "p": 0.079,
      "xg90": 0.13
     },
     {
      "name": "Héctor Bellerín",
-     "p": 0.039,
+     "p": 0.041,
      "xg90": 0.06
     },
     {
      "name": "Marc Bartra",
-     "p": 0.033,
+     "p": 0.034,
      "xg90": 0.05
     }
    ]
@@ -808,7 +794,7 @@
      "att": 0.0,
      "goals": 0,
      "minutes": 810,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Álex Padilla",
@@ -817,7 +803,7 @@
      "att": null,
      "goals": null,
      "minutes": null,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Yuri Berchiche",
@@ -826,7 +812,7 @@
      "att": 0.21,
      "goals": 1,
      "minutes": 546,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Aymeric Laporte",
@@ -835,7 +821,7 @@
      "att": 0.1,
      "goals": 0,
      "minutes": 644,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Hugo Rincón",
@@ -844,7 +830,7 @@
      "att": 0.1,
      "goals": 0,
      "minutes": 366,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Aitor Paredes",
@@ -853,7 +839,7 @@
      "att": 0.13,
      "goals": 2,
      "minutes": 483,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Yeray",
@@ -862,8 +848,7 @@
      "att": 0.21,
      "goals": 0,
      "minutes": 411,
-     "status": "baja",
-     "source": "futbolfantasy: Lesión en el sóleo · Baja hasta enero"
+     "status": "suplente"
     },
     {
      "name": "Dani Vivian",
@@ -872,7 +857,7 @@
      "att": null,
      "goals": 0,
      "minutes": 90,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Jesús Areso",
@@ -881,7 +866,7 @@
      "att": 0.1,
      "goals": 0,
      "minutes": 374,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Johaneko Louis Jean",
@@ -890,7 +875,7 @@
      "att": 0.07,
      "goals": 0,
      "minutes": 278,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Álex Berenguer",
@@ -899,7 +884,7 @@
      "att": 0.57,
      "goals": 3,
      "minutes": 541,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Nico Williams",
@@ -908,7 +893,7 @@
      "att": 0.52,
      "goals": 1,
      "minutes": 446,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Peio Canales",
@@ -917,7 +902,7 @@
      "att": 0.15,
      "goals": 0,
      "minutes": 438,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Beñat Gerenabarrena",
@@ -926,7 +911,7 @@
      "att": 0.03,
      "goals": 0,
      "minutes": 492,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Iñigo Ruiz de Galarreta",
@@ -935,7 +920,7 @@
      "att": 0.19,
      "goals": 0,
      "minutes": 455,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Oihan Sancet",
@@ -944,7 +929,7 @@
      "att": 0.65,
      "goals": 1,
      "minutes": 517,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Robert Navarro",
@@ -953,7 +938,7 @@
      "att": 0.43,
      "goals": 2,
      "minutes": 493,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Beñat Prados",
@@ -962,7 +947,7 @@
      "att": null,
      "goals": 0,
      "minutes": 2,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Mikel Jauregizar",
@@ -971,7 +956,7 @@
      "att": 0.04,
      "goals": 0,
      "minutes": 300,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Alejandro Rego",
@@ -980,7 +965,7 @@
      "att": null,
      "goals": 0,
      "minutes": 52,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Christian Imga",
@@ -989,7 +974,7 @@
      "att": null,
      "goals": 0,
      "minutes": 19,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Álvaro Djaló",
@@ -998,7 +983,7 @@
      "att": null,
      "goals": 0,
      "minutes": 5,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Nico Serrano",
@@ -1007,7 +992,7 @@
      "att": null,
      "goals": 0,
      "minutes": 4,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Jesús Vizcay Hurtado",
@@ -1016,7 +1001,7 @@
      "att": null,
      "goals": null,
      "minutes": null,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Beñat Larrea Martín",
@@ -1025,7 +1010,7 @@
      "att": null,
      "goals": null,
      "minutes": null,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Iñaki Williams",
@@ -1034,7 +1019,7 @@
      "att": 0.53,
      "goals": 2,
      "minutes": 600,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Maroan Sannadi",
@@ -1043,7 +1028,7 @@
      "att": null,
      "goals": 0,
      "minutes": 248,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Gorka Guruzeta",
@@ -1052,8 +1037,7 @@
      "att": null,
      "goals": 0,
      "minutes": 183,
-     "status": "baja",
-     "source": "futbolfantasy: Rotura de lig. cruzado anterior · Baja hasta mayo"
+     "status": "suplente"
     }
    ],
    "away": [
@@ -1064,7 +1048,7 @@
      "att": 0.01,
      "goals": 0,
      "minutes": 990,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Natan",
@@ -1073,7 +1057,7 @@
      "att": 0.12,
      "goals": 1,
      "minutes": 810,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Héctor Bellerín",
@@ -1082,7 +1066,7 @@
      "att": 0.21,
      "goals": 0,
      "minutes": 758,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Fran García",
@@ -1091,7 +1075,7 @@
      "att": 0.1,
      "goals": 0,
      "minutes": 747,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Marc Bartra",
@@ -1100,7 +1084,7 @@
      "att": 0.11,
      "goals": 2,
      "minutes": 445,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Diego Llorente",
@@ -1109,7 +1093,7 @@
      "att": 0.02,
      "goals": 0,
      "minutes": 376,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Valentín Gómez",
@@ -1118,8 +1102,7 @@
      "att": 0.18,
      "goals": 1,
      "minutes": 439,
-     "status": "baja",
-     "source": "futbolfantasy: Molestias en la espalda · Baja confirmada para la jornada 17"
+     "status": "suplente"
     },
     {
      "name": "Ángel Ortiz",
@@ -1128,7 +1111,7 @@
      "att": null,
      "goals": 0,
      "minutes": 232,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Junior Firpo",
@@ -1137,7 +1120,7 @@
      "att": null,
      "goals": 0,
      "minutes": 153,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Abde Ezzalzouli",
@@ -1146,7 +1129,7 @@
      "att": null,
      "goals": null,
      "minutes": null,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Marc Roca",
@@ -1155,7 +1138,7 @@
      "att": 0.2,
      "goals": 0,
      "minutes": 697,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Pablo Fornals",
@@ -1164,8 +1147,7 @@
      "att": 0.4,
      "goals": 1,
      "minutes": 738,
-     "status": "baja",
-     "source": "futbolfantasy: Molestias sin determinar · Baja confirmada para la jornada 17"
+     "status": "suplente"
     },
     {
      "name": "Isco",
@@ -1174,7 +1156,7 @@
      "att": 0.72,
      "goals": 2,
      "minutes": 544,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Nelson Deossa",
@@ -1183,7 +1165,7 @@
      "att": 0.38,
      "goals": 0,
      "minutes": 414,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Rodrigo Riquelme",
@@ -1192,7 +1174,7 @@
      "att": 0.39,
      "goals": 2,
      "minutes": 469,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Dani Ceballos",
@@ -1201,8 +1183,7 @@
      "att": null,
      "goals": 0,
      "minutes": 228,
-     "status": "baja",
-     "source": "futbolfantasy: Lesión indeterminada · Baja hasta enero"
+     "status": "suplente"
     },
     {
      "name": "Facundo Bernal",
@@ -1211,7 +1192,7 @@
      "att": 0.03,
      "goals": 0,
      "minutes": 480,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Giovani Lo Celso",
@@ -1220,8 +1201,7 @@
      "att": null,
      "goals": 0,
      "minutes": 95,
-     "status": "baja",
-     "source": "futbolfantasy: Lesión de rodilla · Baja hasta enero"
+     "status": "suplente"
     },
     {
      "name": "Aitor Ruibal",
@@ -1230,7 +1210,7 @@
      "att": null,
      "goals": 0,
      "minutes": 13,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Pablo García",
@@ -1239,7 +1219,7 @@
      "att": 0.38,
      "goals": 2,
      "minutes": 338,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Álvaro Fidalgo",
@@ -1248,7 +1228,7 @@
      "att": null,
      "goals": 0,
      "minutes": 53,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "José Morante",
@@ -1257,7 +1237,7 @@
      "att": null,
      "goals": 1,
      "minutes": 1,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Diego Conde",
@@ -1266,7 +1246,7 @@
      "att": null,
      "goals": null,
      "minutes": null,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Manu González",
@@ -1275,7 +1255,7 @@
      "att": null,
      "goals": null,
      "minutes": null,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Cucho Hernández",
@@ -1284,7 +1264,7 @@
      "att": null,
      "goals": null,
      "minutes": null,
-     "status": "disponible"
+     "status": "titular"
     },
     {
      "name": "Antony",
@@ -1293,8 +1273,7 @@
      "att": 0.54,
      "goals": 0,
      "minutes": 631,
-     "status": "baja",
-     "source": "futbolfantasy: Lesión en los isquiotibiales · Baja hasta enero"
+     "status": "suplente"
     },
     {
      "name": "Troy Parrott",
@@ -1303,7 +1282,7 @@
      "att": 0.82,
      "goals": 1,
      "minutes": 300,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Juan Camilo Hernández",
@@ -1312,7 +1291,7 @@
      "att": 0.59,
      "goals": 2,
      "minutes": 606,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Abdessamad Ezzalzouli",
@@ -1321,7 +1300,7 @@
      "att": 0.52,
      "goals": 3,
      "minutes": 605,
-     "status": "disponible"
+     "status": "suplente"
     },
     {
      "name": "Iker Losada",
@@ -1330,7 +1309,7 @@
      "att": null,
      "goals": null,
      "minutes": null,
-     "status": "disponible"
+     "status": "suplente"
     }
    ]
   },
@@ -1363,44 +1342,44 @@
      {
       "name": "Beñat Gerenabarrena",
       "yellows": 6,
-      "p": 0.348
+      "p": 0.329
      },
      {
       "name": "Iñigo Ruiz de Galarreta",
       "yellows": 5,
-      "p": 0.305
+      "p": 0.288
+     },
+     {
+      "name": "Robert Navarro",
+      "yellows": 2,
+      "p": 0.174
      },
      {
       "name": "Hugo Rincón",
       "yellows": 2,
-      "p": 0.172
-     },
-     {
-      "name": "Aitor Paredes",
-      "yellows": 2,
-      "p": 0.172
+      "p": 0.162
      }
     ],
     "away": [
      {
+      "name": "Junior Firpo",
+      "yellows": 3,
+      "p": 0.31
+     },
+     {
+      "name": "Aitor Ruibal",
+      "yellows": 1,
+      "p": 0.22
+     },
+     {
       "name": "Nelson Deossa",
       "yellows": 2,
-      "p": 0.238
+      "p": 0.175
      },
      {
       "name": "Héctor Bellerín",
       "yellows": 3,
-      "p": 0.205
-     },
-     {
-      "name": "Cucho Hernández",
-      "yellows": 2,
-      "p": 0.176
-     },
-     {
-      "name": "Marc Roca",
-      "yellows": 2,
-      "p": 0.148
+      "p": 0.15
      }
     ]
    }
@@ -1412,7 +1391,7 @@
    ],
    "xg_adj": [
     1.55,
-    1.21
+    1.27
    ],
    "p_full": [
     0.4208,
@@ -1420,13 +1399,35 @@
     0.3106
    ],
    "p_adj": [
-    0.4444,
-    0.2653,
-    0.2903
+    0.4312,
+    0.264,
+    0.3048
    ],
-   "market_weight": 0.005
+   "market_weight": 0.011
   },
   "ratings_mercado": null,
-  "movement": null
+  "movement": {
+   "home": "Ath Bilbao",
+   "away": "Betis",
+   "date": "2026-12-21",
+   "from_ts": "2026-12-20T12:10:25.753061+00:00",
+   "to_ts": "2026-12-21T19:40:47.207270+00:00",
+   "p_from": [
+    0.5,
+    0.2566,
+    0.2434
+   ],
+   "p_to": [
+    0.5243,
+    0.2473,
+    0.2284
+   ],
+   "delta_pts": [
+    2.4,
+    -0.9,
+    -1.5
+   ],
+   "important": false
+  }
  }
 ]
