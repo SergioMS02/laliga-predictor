@@ -91374,3 +91374,269 @@ event_id,date,team,player_id,name,position,starter
 401882765,2026-12-21,Betis,283827,Álvaro Fidalgo,SUB,False
 401882765,2026-12-21,Betis,411284,José Morante,SUB,False
 401882765,2026-12-21,Betis,213050,Fran García,SUB,False
+401882758,2026-12-19,Sevilla,159135,Odisseas Vlachodimos,G,True
+401882758,2026-12-19,Sevilla,334163,Enrique Salas,CD-L,True
+401882758,2026-12-19,Sevilla,332246,Andrés Castrín,CD-R,True
+401882758,2026-12-19,Sevilla,222037,Gabriel Suazo,LB,True
+401882758,2026-12-19,Sevilla,279738,Juan Iglesias,RB,True
+401882758,2026-12-19,Sevilla,277307,Youssouf Fofana,AM,True
+401882758,2026-12-19,Sevilla,254320,Jon Guridi,LM,True
+401882758,2026-12-19,Sevilla,282289,Lucien Agoumé,RM,True
+401882758,2026-12-19,Sevilla,322993,Robbie Ure,F,True
+401882758,2026-12-19,Sevilla,288900,Felix Correia,AM-L,True
+401882758,2026-12-19,Sevilla,259513,Rubén Vargas,AM-R,True
+401882758,2026-12-19,Sevilla,365821,Isaac Romero,SUB,False
+401882758,2026-12-19,Sevilla,5335050,Adrián Pérez,SUB,False
+401882758,2026-12-19,Sevilla,254270,Chidera Ejuke,SUB,False
+401882758,2026-12-19,Sevilla,5334100,Tamiou Miguel Kpebane,SUB,False
+401882758,2026-12-19,Sevilla,304213,Arouna Sangante,SUB,False
+401882758,2026-12-19,Sevilla,323033,Lucas Stassin,SUB,False
+401882758,2026-12-19,Sevilla,258923,Giorgi Kochorashvili,SUB,False
+401882758,2026-12-19,Sevilla,5334099,Marc Scuri,SUB,False
+401882758,2026-12-19,Sevilla,362874,Fran González,SUB,False
+401882758,2026-12-19,Sevilla,356228,Manu Bueno,SUB,False
+401882758,2026-12-19,Sevilla,415742,Iker Ortín,SUB,False
+401882758,2026-12-19,Sevilla,387493,Julio Díaz,SUB,False
+401882758,2026-12-19,Santander,323970,Julen Agirrezabala,G,True
+401882758,2026-12-19,Santander,367499,Facundo González,CD-L,True
+401882758,2026-12-19,Santander,361455,Pedro Felipe,CD-R,True
+401882758,2026-12-19,Santander,333927,Jeanuël Belocian,LB,True
+401882758,2026-12-19,Santander,178237,Jorge Salinas,RB,True
+401882758,2026-12-19,Santander,125383,Sergio Canales,AM,True
+401882758,2026-12-19,Santander,286604,André Almeida,LM,True
+401882758,2026-12-19,Santander,330545,Iván Martín,RM,True
+401882758,2026-12-19,Santander,390389,Yassir Zabiri,F,True
+401882758,2026-12-19,Santander,284699,Iñigo Vicente,AM-L,True
+401882758,2026-12-19,Santander,417258,Iker Luque,AM-R,True
+401882758,2026-12-19,Santander,279699,Íñigo Sainz,SUB,False
+401882758,2026-12-19,Santander,400222,Simon Eriksson,SUB,False
+401882758,2026-12-19,Santander,3128976,Jorge Castellanos Del Olmo,SUB,False
+401882758,2026-12-19,Santander,259839,Manu,SUB,False
+401882758,2026-12-19,Santander,242007,Aarón Martín,SUB,False
+401882758,2026-12-19,Santander,222365,Asier Villalibre,SUB,False
+401882758,2026-12-19,Santander,107960,Matteo Prati,SUB,False
+401882758,2026-12-19,Santander,334268,Juan Carlos Arana,SUB,False
+401882758,2026-12-19,Santander,3100788,Hugo Pérez Sañudo,SUB,False
+401882758,2026-12-19,Santander,289439,Giorgi Guliashvili,SUB,False
+401882760,2026-12-19,Osasuna,191360,Sergio Herrera,G,True
+401882760,2026-12-19,Osasuna,307905,Enzo Boyomo,CD-L,True
+401882760,2026-12-19,Osasuna,264175,Alejandro Catena,CD-R,True
+401882760,2026-12-19,Osasuna,193943,Diego Rico,LB,True
+401882760,2026-12-19,Osasuna,238252,Valentin Rosier,RB,True
+401882760,2026-12-19,Osasuna,288760,Aimar Oroz,AM,True
+401882760,2026-12-19,Osasuna,169089,Moi Gómez,LM,True
+401882760,2026-12-19,Osasuna,286176,Jon Moncayola,RM,True
+401882760,2026-12-19,Osasuna,207288,Ante Budimir,F,True
+401882760,2026-12-19,Osasuna,303906,Raúl Moro,AM-L,True
+401882760,2026-12-19,Osasuna,178328,Rubén García,AM-R,True
+401882760,2026-12-19,Osasuna,359154,Iker Muñoz,SUB,False
+401882760,2026-12-19,Osasuna,380918,Iñigo Arguibide,SUB,False
+401882760,2026-12-19,Osasuna,307019,Jorge Herrando,SUB,False
+401882760,2026-12-19,Osasuna,366598,Rockson Yeboah,SUB,False
+401882760,2026-12-19,Osasuna,209580,Enrique Barja,SUB,False
+401882760,2026-12-19,Osasuna,296163,Raúl García,SUB,False
+401882760,2026-12-19,Osasuna,403704,Rafa Fernández,SUB,False
+401882760,2026-12-19,Osasuna,381628,Asier Osambela,SUB,False
+401882760,2026-12-19,Osasuna,300284,Abel Bretones,SUB,False
+401882760,2026-12-19,Osasuna,170154,Lucas Torró,SUB,False
+401882760,2026-12-19,Osasuna,409475,Mauro Echegoyen,SUB,False
+401882760,2026-12-19,Osasuna,311969,Jonathan Dubasin,SUB,False
+401882760,2026-12-19,Villarreal,307648,Luiz Júnior,G,True
+401882760,2026-12-19,Villarreal,271129,Logan Costa,CD-L,True
+401882760,2026-12-19,Villarreal,318098,Santiago Mouriño,CD-R,True
+401882760,2026-12-19,Villarreal,289072,Sergi Cardona,LB,True
+401882760,2026-12-19,Villarreal,248276,Alex Freeman,RB,True
+401882760,2026-12-19,Villarreal,240623,Santi Comesaña,CM-L,True
+401882760,2026-12-19,Villarreal,255889,Pape Gueye,CM-R,True
+401882760,2026-12-19,Villarreal,271904,Carlos Romero,LM,True
+401882760,2026-12-19,Villarreal,210397,Nicolas Pépé,RM,True
+401882760,2026-12-19,Villarreal,300002,Georges Mikautadze,CF-L,True
+401882760,2026-12-19,Villarreal,307390,Alberto Moleiro,CF-R,True
+401882760,2026-12-19,Villarreal,119620,Péter Gulácsi,SUB,False
+401882760,2026-12-19,Villarreal,3101325,Cheikh Ahmad Tidiane Thiam,SUB,False
+401882760,2026-12-19,Villarreal,3101324,Nizar El Jmili,SUB,False
+401882760,2026-12-19,Villarreal,415438,Carlos Macià,SUB,False
+401882760,2026-12-19,Villarreal,368878,Pau Navarro,SUB,False
+401882760,2026-12-19,Villarreal,192133,Ayoze Pérez,SUB,False
+401882760,2026-12-19,Villarreal,156172,Gerard Moreno,SUB,False
+401882760,2026-12-19,Villarreal,242710,Juan Foyth,SUB,False
+401882760,2026-12-19,Villarreal,343640,Rubén Gómez,SUB,False
+401882760,2026-12-19,Villarreal,294039,Tani Oluwaseyi,SUB,False
+401882759,2026-12-20,Vallecano,207834,Emil Audero,G,True
+401882759,2026-12-20,Vallecano,294228,Pathé Ciss,CD-L,True
+401882759,2026-12-20,Vallecano,265996,Mujaid Sadick,CD-R,True
+401882759,2026-12-20,Vallecano,277292,Adrià Pedrosa,LB,True
+401882759,2026-12-20,Vallecano,287224,Andrei Ratiu,RB,True
+401882759,2026-12-20,Vallecano,264217,Óscar Valentín,CM,True
+401882759,2026-12-20,Vallecano,203711,Unai López,LM,True
+401882759,2026-12-20,Vallecano,264197,Isi Palazón,RM,True
+401882759,2026-12-20,Vallecano,276652,Sergio Camello,F,True
+401882759,2026-12-20,Vallecano,125200,Álvaro García,LF,True
+401882759,2026-12-20,Vallecano,260740,Jorge de Frutos,RF,True
+401882759,2026-12-20,Vallecano,324505,Fran Pérez,SUB,False
+401882759,2026-12-20,Vallecano,313024,Alexandre Alemão,SUB,False
+401882759,2026-12-20,Vallecano,158151,Iván Balliu,SUB,False
+401882759,2026-12-20,Vallecano,319231,Jozhua Vertrouwd,SUB,False
+401882759,2026-12-20,Vallecano,192893,Daniel Cárdenas,SUB,False
+401882759,2026-12-20,Vallecano,261403,Marash Kumbulla,SUB,False
+401882759,2026-12-20,Vallecano,276847,Randy Nteka,SUB,False
+401882759,2026-12-20,Vallecano,3115984,Gnangoro Bouare Samake,SUB,False
+401882759,2026-12-20,Vallecano,386579,Pelayo Fernández,SUB,False
+401882759,2026-12-20,Vallecano,377843,Rayane Belaid,SUB,False
+401882759,2026-12-20,Vallecano,276067,Giorgi Tsitaishvili,SUB,False
+401882759,2026-12-20,Malaga,240624,Alfonso Herrero,G,True
+401882759,2026-12-20,Malaga,319783,Ángel Recio,CD-L,True
+401882759,2026-12-20,Malaga,261199,Fernando Calero,CD-R,True
+401882759,2026-12-20,Malaga,375796,Óscar González,LB,True
+401882759,2026-12-20,Malaga,350947,Diego Murillo,RB,True
+401882759,2026-12-20,Malaga,271151,Pablo Martínez,CM-L,True
+401882759,2026-12-20,Malaga,357858,Rafa Rodríguez,CM-R,True
+401882759,2026-12-20,Malaga,180444,Joaquín Muñoz,LM,True
+401882759,2026-12-20,Malaga,297828,David Larrubia,RM,True
+401882759,2026-12-20,Malaga,373542,Adrián Niño,CF-L,True
+401882759,2026-12-20,Malaga,388602,Chupete,CF-R,True
+401882759,2026-12-20,Malaga,192430,Einar Galilea,SUB,False
+401882759,2026-12-20,Malaga,145565,Juan Cruz,SUB,False
+401882759,2026-12-20,Malaga,5338399,Adrián López Molina,SUB,False
+401882759,2026-12-20,Malaga,379032,Adam Aznou,SUB,False
+401882759,2026-12-20,Malaga,310869,Álex Pastor,SUB,False
+401882759,2026-12-20,Malaga,274971,Jens Cajuste,SUB,False
+401882759,2026-12-20,Malaga,292225,Ramón Enríquez,SUB,False
+401882759,2026-12-20,Malaga,3110513,Juani,SUB,False
+401882759,2026-12-20,Malaga,270610,Eneko Jauregui,SUB,False
+401882759,2026-12-20,Malaga,262061,Juan Berrocal,SUB,False
+401882759,2026-12-20,Malaga,371564,Izan Merino,SUB,False
+401882759,2026-12-20,Malaga,355503,Carlos López,SUB,False
+401882764,2026-12-20,Celta,144720,Andrei Radu,G,True
+401882764,2026-12-20,Celta,195790,Carl Starfelt,CD,True
+401882764,2026-12-20,Celta,384643,Yoel Lago,CD-L,True
+401882764,2026-12-20,Celta,376147,Javi Rodríguez,CD-R,True
+401882764,2026-12-20,Celta,297829,Ilaix Moriba,CM-L,True
+401882764,2026-12-20,Celta,414293,Hugo Burcio,CM-R,True
+401882764,2026-12-20,Celta,298343,Sergio Carreira,LM,True
+401882764,2026-12-20,Celta,331586,Javi Rueda,RM,True
+401882764,2026-12-20,Celta,138448,Pablo Durán,F,True
+401882764,2026-12-20,Celta,415036,Ángel Arcos,CF-L,True
+401882764,2026-12-20,Celta,188391,Hugo Álvarez,CF-R,True
+401882764,2026-12-20,Celta,231838,Javi Galán,SUB,False
+401882764,2026-12-20,Celta,353736,Miguel Román,SUB,False
+401882764,2026-12-20,Celta,322652,Williot Swedberg,SUB,False
+401882764,2026-12-20,Celta,279904,Ferran Jutglà,SUB,False
+401882764,2026-12-20,Celta,274272,Altay Bayindir,SUB,False
+401882764,2026-12-20,Celta,304592,Couhaib Driouech,SUB,False
+401882764,2026-12-20,Celta,21990,Abdoulaye Faye,SUB,False
+401882764,2026-12-20,Celta,334111,Jones El-Abdellaoui,SUB,False
+401882764,2026-12-20,Celta,146127,Marcos Alonso,SUB,False
+401882764,2026-12-20,Celta,414292,Andrés Antañón,SUB,False
+401882764,2026-12-20,Celta,386167,Aldrine Kibet,SUB,False
+401882764,2026-12-20,Celta,324811,Hugo González,SUB,False
+401882764,2026-12-20,Ath Madrid,149622,Jan Oblak,G,True
+401882764,2026-12-20,Ath Madrid,257786,Dávid Hancko,CD-L,True
+401882764,2026-12-20,Ath Madrid,96970,Cristian Romero,CD-R,True
+401882764,2026-12-20,Ath Madrid,166396,Alejandro Grimaldo,LB,True
+401882764,2026-12-20,Ath Madrid,206474,Marcos Llorente,RB,True
+401882764,2026-12-20,Ath Madrid,290802,Johnny Cardoso,CM-L,True
+401882764,2026-12-20,Ath Madrid,336634,Pablo Barrios,CM-R,True
+401882764,2026-12-20,Ath Madrid,140791,Koke,AM,True
+401882764,2026-12-20,Ath Madrid,328289,Arnau Ortiz,LM,True
+401882764,2026-12-20,Ath Madrid,323838,Giuliano Simeone,RM,True
+401882764,2026-12-20,Ath Madrid,274197,Lee Kang-In,F,True
+401882764,2026-12-20,Ath Madrid,368593,Daniel Martinez,SUB,False
+401882764,2026-12-20,Ath Madrid,318554,Obed Vargas,SUB,False
+401882764,2026-12-20,Ath Madrid,405502,Salvi Esquivel,SUB,False
+401882764,2026-12-20,Ath Madrid,177927,Juan Musso,SUB,False
+401882764,2026-12-20,Ath Madrid,273499,Jonathan David,SUB,False
+401882764,2026-12-20,Ath Madrid,332613,Marc Pubill,SUB,False
+401882764,2026-12-20,Ath Madrid,74630,Rodrigo Mendoza,SUB,False
+401882764,2026-12-20,Ath Madrid,3117200,Romeo Hueso Moya,SUB,False
+401882764,2026-12-20,Ath Madrid,214888,Robin Le Normand,SUB,False
+401882764,2026-12-20,Ath Madrid,184757,Jorge Castillo,SUB,False
+401882766,2026-12-20,Alaves,150374,Adrián Rodríguez,G,True
+401882766,2026-12-20,Alaves,149306,Ville Koski,CD,True
+401882766,2026-12-20,Alaves,176312,Jonny,CD-L,True
+401882766,2026-12-20,Alaves,262491,Nahuel Tenaglia,CD-R,True
+401882766,2026-12-20,Alaves,163068,Denis Suárez,CM-L,True
+401882766,2026-12-20,Alaves,106326,Pablo Ibáñez,CM-R,True
+401882766,2026-12-20,Alaves,265997,Antonio Blanco,AM,True
+401882766,2026-12-20,Alaves,345991,Abde Rebbach,LM,True
+401882766,2026-12-20,Alaves,374621,Ángel Pérez,RM,True
+401882766,2026-12-20,Alaves,207236,Lucas Boyé,CF-L,True
+401882766,2026-12-20,Alaves,181757,Toni Martínez,CF-R,True
+401882766,2026-12-20,Alaves,379231,Aitor Mañas,SUB,False
+401882766,2026-12-20,Alaves,373796,Rúben Montero,SUB,False
+401882766,2026-12-20,Alaves,346534,Grégoire Swiderski,SUB,False
+401882766,2026-12-20,Alaves,83494,Miguel Rodríguez,SUB,False
+401882766,2026-12-20,Alaves,253754,Carlos Protesoni,SUB,False
+401882766,2026-12-20,Alaves,233802,Carles Aleñá,SUB,False
+401882766,2026-12-20,Alaves,318084,Nicolás Valentini,SUB,False
+401882766,2026-12-20,Alaves,198832,Mariano Díaz,SUB,False
+401882766,2026-12-20,Alaves,382532,Youssef Lekhedim,SUB,False
+401882766,2026-12-20,Alaves,415276,Xanet Oláiz,SUB,False
+401882766,2026-12-20,Alaves,367996,Selu Diallo,SUB,False
+401882766,2026-12-20,Elche,173749,Matías Dituro,G,True
+401882766,2026-12-20,Elche,167297,Pedro Bigas,CD-L,True
+401882766,2026-12-20,Elche,265995,Víctor Chust,CD-R,True
+401882766,2026-12-20,Elche,323286,Roy Revivo,LB,True
+401882766,2026-12-20,Elche,371608,Buba Sangaré,RB,True
+401882766,2026-12-20,Elche,301406,Marc Aguado,CM,True
+401882766,2026-12-20,Elche,340677,Martim Neto,LM,True
+401882766,2026-12-20,Elche,421310,Javier Morcillo,RM,True
+401882766,2026-12-20,Elche,301684,Fer Niño,F,True
+401882766,2026-12-20,Elche,297358,Germán Valera,LF,True
+401882766,2026-12-20,Elche,259916,José Antonio Morente,RF,True
+401882766,2026-12-20,Elche,242739,Grady Diangana,SUB,False
+401882766,2026-12-20,Elche,376156,Ali Houary,SUB,False
+401882766,2026-12-20,Elche,330433,Alejandro Iturbe,SUB,False
+401882766,2026-12-20,Elche,194553,Ezequiel Ponce,SUB,False
+401882766,2026-12-20,Elche,336840,Abiel Osorio,SUB,False
+401882766,2026-12-20,Elche,214330,Josan,SUB,False
+401882766,2026-12-20,Elche,389448,Matia Barzic,SUB,False
+401882766,2026-12-20,Elche,367682,Adam Boayar,SUB,False
+401882766,2026-12-20,Elche,319781,Rubén Sánchez,SUB,False
+401882766,2026-12-20,Elche,297052,Kevin Lomónaco,SUB,False
+401882766,2026-12-20,Elche,273424,Gonzalo Villar,SUB,False
+401882766,2026-12-20,Elche,267530,Bambo Diaby,SUB,False
+401882761,2026-12-20,Getafe,196339,David Soria,G,True
+401882761,2026-12-20,Getafe,300111,Zaid Romero,CD-L,True
+401882761,2026-12-20,Getafe,181355,Djené,CD-R,True
+401882761,2026-12-20,Getafe,173247,Johan Mojica,LB,True
+401882761,2026-12-20,Getafe,168531,Dani Carvajal,RB,True
+401882761,2026-12-20,Getafe,136673,Nemanja Gudelj,CM-L,True
+401882761,2026-12-20,Getafe,359826,Sebastián Boselli,CM-R,True
+401882761,2026-12-20,Getafe,357147,Mario Martín,LM,True
+401882761,2026-12-20,Getafe,356080,Andrés García,RM,True
+401882761,2026-12-20,Getafe,310259,Ivan Azón,CF-L,True
+401882761,2026-12-20,Getafe,284854,Martín Satriano,CF-R,True
+401882761,2026-12-20,Getafe,309838,Ramón Terrats,SUB,False
+401882761,2026-12-20,Getafe,395479,Jean Ives Valou,SUB,False
+401882761,2026-12-20,Getafe,383912,Alberto Risco,SUB,False
+401882761,2026-12-20,Getafe,218793,Borja Mayoral,SUB,False
+401882761,2026-12-20,Getafe,388898,Diego Ferrer,SUB,False
+401882761,2026-12-20,Getafe,277876,Abdel Abqar,SUB,False
+401882761,2026-12-20,Getafe,218122,Enes Ünal,SUB,False
+401882761,2026-12-20,Getafe,307186,Francho Serrano,SUB,False
+401882761,2026-12-20,Getafe,314403,Saba Sazonov,SUB,False
+401882761,2026-12-20,Getafe,344245,Jirí Letácek,SUB,False
+401882761,2026-12-20,Levante,141438,Mathew Ryan,G,True
+401882761,2026-12-20,Levante,276841,Adrián de la Fuente,CD-L,True
+401882761,2026-12-20,Levante,150451,Aïssa Mandi,CD-R,True
+401882761,2026-12-20,Levante,317784,Jon Ander Olasagasti,DM,True
+401882761,2026-12-20,Levante,3129043,Marc Santos Gavilán,LB,True
+401882761,2026-12-20,Levante,409383,Nacho Pérez,RB,True
+401882761,2026-12-20,Levante,334794,Enzo Bardeli,CM-L,True
+401882761,2026-12-20,Levante,319114,Hugo Sotelo,CM-R,True
+401882761,2026-12-20,Levante,311054,Iván Romero,LM,True
+401882761,2026-12-20,Levante,267591,Roger Brugué,RM,True
+401882761,2026-12-20,Levante,342136,Petar Ratkov,F,True
+401882761,2026-12-20,Levante,384985,Paco Cortés,SUB,False
+401882761,2026-12-20,Levante,407397,Ifeanyi Ndukwe,SUB,False
+401882761,2026-12-20,Levante,414294,Pablo Rosón,SUB,False
+401882761,2026-12-20,Levante,340744,Alejandro Primo,SUB,False
+401882761,2026-12-20,Levante,346676,Etta Eyong,SUB,False
+401882761,2026-12-20,Levante,3102194,Yanis Kasonga Musuayi,SUB,False
+401882761,2026-12-20,Levante,396655,Axel Tape,SUB,False
+401882761,2026-12-20,Levante,381071,Jorge Cabello,SUB,False
+401882761,2026-12-20,Levante,3129045,Alberto Calatrava Ragull,SUB,False
+401882761,2026-12-20,Levante,203680,Víctor García,SUB,False
+401882761,2026-12-20,Levante,339195,Thiago Fernández,SUB,False
+401882761,2026-12-20,Levante,316040,Pablo Cuñat,SUB,False
