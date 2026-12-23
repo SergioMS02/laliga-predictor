@@ -1,5 +1,5 @@
 {
- "at": "2026-12-22T19:54+00:00",
+ "at": "2026-12-23T13:44+00:00",
  "sources": {
   "football-data (histórico)": {
    "ok": true,
@@ -39,7 +39,7 @@
   },
   "Europa y Copa (calendario)": {
    "ok": true,
-   "rows": 1598,
+   "rows": 1606,
    "error": null,
    "note": null
   },
