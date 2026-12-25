@@ -1,5 +1,5 @@
 {
- "at": "2026-12-24T23:45+00:00",
+ "at": "2026-12-25T13:43+00:00",
  "sources": {
   "football-data (histórico)": {
    "ok": true,
@@ -21,7 +21,7 @@
   },
   "ESPN (calendario, horarios, alineaciones)": {
    "ok": true,
-   "rows": 172,
+   "rows": 176,
    "error": null,
    "note": null
   },
