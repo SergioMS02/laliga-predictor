@@ -1,12 +1,17 @@
 # Predicciones LaLiga
 
-Generado: 2026-12-26 12:59 UTC
+Generado: 2026-12-27 13:10 UTC
 
 | Fecha | Partido | 1 | X | 2 | Evolución 1 | xG | Marcador más probable | +2.5 | Ambos marcan | Info |
 |---|---|---|---|---|---|---|---|---|---|---|
-| 02/01 14:00 | Vallecano – Ath Madrid | 25% | 26% | 50% | — | 1.08–1.70 | 1-1 (12%) | 52% | 55% | 🚑 Luiz Felipe, Augusto Batalla?, Florian Lejeune, Ademola Lookman, Morten Hjulmand |
+| 02/01 14:00 | Vallecano – Ath Madrid | 25% | 26% | 50% | ▂▂ 25→25% = | 1.08–1.70 | 1-1 (12%) | 52% | 55% | 🚑 Luiz Felipe, Augusto Batalla?, Florian Lejeune, Ademola Lookman, Morten Hjulmand |
 | 02/01 16:15 | Levante – Valencia | 40% | 28% | 32% | — | 1.39–1.30 | 1-1 (13%) | 51% | 55% | 🚑 Manu Sánchez, Oriol Rey?, Jeremy Toljan?, Nacho Pérez, Aliou Dieng, Jesús Vázquez |
-| 02/01 18:30 | Sociedad – Osasuna | 53% | 25% | 22% | — | 1.99–1.18 | 1-1 (10%) | 61% | 60% | 🚑 Ander Barrenetxea, Aitor Fernández?, Jon Moncayola, Enzo Boyomo |
-| 02/01 21:00 | Espanol – Barcelona | 11% | 17% | 72% | — | 0.94–2.36 | 0-2 (10%) | 64% | 56% | 🚑 Edu Expósito, Gabriel Moscardo, Álex Calatrava, Kike García?, Roony Bardghji, Andreas Christensen |
+| 02/01 18:30 | Sociedad – Osasuna | 53% | 25% | 22% | ▅▅ 53→53% = | 1.93–1.18 | 1-1 (11%) | 60% | 60% | 🚑 Ander Barrenetxea, Jon Moncayola, Enzo Boyomo |
+| 02/01 21:00 | Espanol – Barcelona | 11% | 17% | 72% | ▁▁ 11→11% = | 0.94–2.36 | 0-2 (10%) | 64% | 56% | 🚑 Edu Expósito, Gabriel Moscardo, Álex Calatrava, Kike García?, Roony Bardghji, Andreas Christensen |
+| 03/01 14:00 | Villarreal – Sevilla | 52% | 24% | 24% | — | 2.03–1.23 | 1-1 (10%) | 63% | 62% | 🚑 Alassane Diatta, Nathan Saliba, Renato Veiga?, Tajon Buchanan?, Santi Comesaña, Alfonso González |
+| 03/01 16:15 | Real Madrid – Getafe | 82% | 13% | 5% | — | 2.15–0.46 | 2-0 (17%) | 48% | 33% | 🚑 Raúl Asencio, Rodrygo Goes, Juanmi Jiménez, Christantus Uche, Kiko Femenía?, Orel Mangala? |
+| 03/01 18:30 | Malaga – Elche | 34% | 27% | 39% | — | 1.16–1.89 | 1-1 (11%) | 59% | 59% | 🚑 Dani Lorenzo, Julen Lobete, Rafa Garrido, Aarón Ochoa, Carlos Dotor?, José Salinas? |
+| 03/01 18:30 | Santander – Ath Bilbao | 23% | 23% | 54% | — | 1.36–2.01 | 1-1 (10%) | 65% | 65% | 🚑 Alvaro Mantilla, Pablo Ramon, Andrés Martín?, Maguette Gueye?, Pablo García?, Iñigo Vicente |
+| 03/01 21:00 | Celta – La Coruna | 51% | 27% | 22% | — | 1.53–0.94 | 1-1 (13%) | 45% | 49% | 🚑 Iago Aspas, Carl Starfelt?, Borja Iglesias?, Álvaro Núñez, Sebastián Cáceres, Zakaria Eddahchouri? |
 
 1/X/2 = modelo final (meta-modelo). xG, marcadores, +2.5 y ambos marcan = Dixon-Coles ajustado por bajas. `?` = duda. Evolución 1 = probabilidad de victoria local en cada actualización (detalle en `evolucion.md`).
