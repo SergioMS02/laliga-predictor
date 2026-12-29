@@ -355,13 +355,23 @@ D1,2026-12-20,Union Berlin,Hoffenheim,0.2443,0.2182,0.5375,1.0,5.0
 D1,2026-12-20,Schalke 04,M'gladbach,0.4456,0.248,0.3064,2.0,1.0
 SP2,2026-12-21,Celta B,Eldense,0.3633,0.2771,0.3596,1.0,3.0
 E0,2026-12-21,Chelsea,Aston Villa,0.4865,0.2423,0.2712,0.0,2.0
-E0,2026-12-26,Aston Villa,Leeds,0.4405,0.268,0.2914,,
-E0,2026-12-26,Everton,Sunderland,0.5146,0.27,0.2154,,
-E0,2026-12-26,Fulham,Brighton,0.2421,0.2551,0.5028,,
-E0,2026-12-26,Ipswich,Brentford,0.2056,0.2245,0.5699,,
-E0,2026-12-26,Tottenham,Bournemouth,0.4277,0.2633,0.309,,
-E0,2026-12-26,Hull,Liverpool,0.1608,0.2025,0.6367,,
-E0,2026-12-26,Newcastle,Man City,0.2474,0.2321,0.5205,,
-E0,2026-12-27,Coventry,Chelsea,0.1967,0.2134,0.5898,,
-E0,2026-12-27,Man United,Nott'm Forest,0.4795,0.2493,0.2712,,
-E0,2026-12-27,Crystal Palace,Arsenal,0.1301,0.1875,0.6824,,
+E0,2026-12-26,Aston Villa,Leeds,0.4405,0.268,0.2914,2.0,0.0
+E0,2026-12-26,Everton,Sunderland,0.5146,0.27,0.2154,0.0,2.0
+E0,2026-12-26,Fulham,Brighton,0.2421,0.2551,0.5028,0.0,4.0
+E0,2026-12-26,Ipswich,Brentford,0.2056,0.2245,0.5699,0.0,0.0
+E0,2026-12-26,Tottenham,Bournemouth,0.4277,0.2633,0.309,1.0,0.0
+E0,2026-12-26,Hull,Liverpool,0.1608,0.2025,0.6367,1.0,1.0
+E0,2026-12-26,Newcastle,Man City,0.2474,0.2321,0.5205,1.0,2.0
+E0,2026-12-27,Coventry,Chelsea,0.1967,0.2134,0.5898,1.0,3.0
+E0,2026-12-27,Man United,Nott'm Forest,0.4795,0.2493,0.2712,2.0,0.0
+E0,2026-12-27,Crystal Palace,Arsenal,0.1301,0.1875,0.6824,1.0,1.0
+E0,2026-12-29,Hull,Leeds,0.2035,0.2622,0.5342,,
+E0,2026-12-29,Tottenham,Brighton,0.3039,0.2725,0.4236,,
+E0,2026-12-29,Everton,Man City,0.1815,0.2159,0.6026,,
+E0,2026-12-30,Coventry,Brentford,0.2184,0.2328,0.5487,,
+E0,2026-12-30,Crystal Palace,Bournemouth,0.2726,0.2505,0.4769,,
+E0,2026-12-30,Fulham,Arsenal,0.1403,0.2072,0.6525,,
+E0,2026-12-30,Man United,Sunderland,0.6195,0.2124,0.1681,,
+E0,2026-12-30,Newcastle,Nott'm Forest,0.4602,0.2644,0.2754,,
+E0,2026-12-30,Aston Villa,Liverpool,0.3702,0.2431,0.3867,,
+E0,2026-12-30,Ipswich,Chelsea,0.1841,0.2184,0.5975,,

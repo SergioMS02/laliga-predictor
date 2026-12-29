@@ -23,8 +23,8 @@
     "stacker_log_loss": 0.9772107510138927
   },
   "availability": {
-    "attack_coef": 0.1244,
-    "defence_coef": 0.2886,
+    "attack_coef": 0.1245,
+    "defence_coef": 0.2888,
     "n_matches": 1972,
     "market_weight_lineup": 0.033,
     "market_weight_eval": {
