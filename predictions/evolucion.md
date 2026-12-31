@@ -1,6 +1,6 @@
 # Evolución de las probabilidades
 
-Actualizado: 2026-12-30 14:16 UTC. Umbral de cambio importante: 4 puntos.
+Actualizado: 2026-12-31 14:29 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Vallecano – Ath Madrid (2027-01-02)
 
@@ -13,7 +13,7 @@ Actualizado: 2026-12-30 14:16 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Levante – Valencia (2027-01-02)
 
-1 ▄▄▄▄ · X ▃▃▃▃ · 2 ▃▃▃▃
+1 ▄▄▄▄▄ · X ▃▃▃▃▃ · 2 ▃▃▃▃▃
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -21,6 +21,7 @@ Actualizado: 2026-12-30 14:16 UTC. Umbral de cambio importante: 4 puntos.
 | 28/12 17:32 | 40% | 28% | 32% |  |
 | 29/12 15:58 | 40% | 28% | 32% |  |
 | 30/12 15:16 | 40% | 28% | 32% |  |
+| 31/12 15:29 | 41% | 28% | 32% |  |
 
 ## Sociedad – Osasuna (2027-01-02)
 
@@ -57,16 +58,17 @@ Actualizado: 2026-12-30 14:16 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Real Madrid – Getafe (2027-01-03)
 
-1 ▇▇ · X ▂▂ · 2 ▁▁
+1 ▇▇▇ · X ▂▂▂ · 2 ▁▁▁
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 27/12 14:10 | 82% | 13% | 5% |  |
 | 30/12 15:16 | 82% | 13% | 5% |  |
+| 31/12 15:29 | 82% | 13% | 5% |  |
 
 ## Malaga – Elche (2027-01-03)
 
-1 ▃▃▃▃ · X ▃▃▃▃ · 2 ▄▄▄▄
+1 ▃▃▃▃▃ · X ▃▃▃▃▃ · 2 ▄▄▄▄▄
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
@@ -74,25 +76,28 @@ Actualizado: 2026-12-30 14:16 UTC. Umbral de cambio importante: 4 puntos.
 | 28/12 17:32 | 34% | 27% | 39% |  |
 | 29/12 15:58 | 34% | 27% | 39% |  |
 | 30/12 15:16 | 34% | 27% | 39% |  |
+| 31/12 15:29 | 34% | 27% | 39% |  |
 
 ## Santander – Ath Bilbao (2027-01-03)
 
-1 ▂▂ · X ▂▂ · 2 ▅▅
+1 ▂▂▂ · X ▂▂▂ · 2 ▅▅▅
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 27/12 14:10 | 23% | 23% | 54% |  |
 | 30/12 15:16 | 23% | 23% | 54% |  |
+| 31/12 15:29 | 23% | 24% | 54% |  |
 
 ## Celta – La Coruna (2027-01-03)
 
-1 ▅▅▅ · X ▃▃▃ · 2 ▂▂▂
+1 ▅▅▅▅ · X ▃▃▃▃ · 2 ▂▂▂▂
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 27/12 14:10 | 51% | 27% | 22% |  |
 | 29/12 15:58 | 51% | 27% | 22% |  |
 | 30/12 15:16 | 51% | 27% | 22% |  |
+| 31/12 15:29 | 51% | 27% | 22% |  |
 
 ## Betis – Alaves (2027-01-04)
 
