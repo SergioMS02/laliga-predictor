@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T13:41+00:00",
+ "at": "2027-01-02T16:47+00:00",
  "sources": {
   "football-data (histórico)": {
    "ok": true,
@@ -51,13 +51,13 @@
   },
   "futbolfantasy (lesionados y sancionados)": {
    "ok": true,
-   "rows": 80,
+   "rows": 82,
    "error": null,
    "note": null
   },
   "ESPN (alineaciones y árbitro del partido)": {
    "ok": true,
-   "rows": 13,
+   "rows": 1,
    "error": null,
    "note": null
   },
@@ -69,7 +69,7 @@
   },
   "Polymarket (precios de partidos)": {
    "ok": true,
-   "rows": 15,
+   "rows": 16,
    "error": null,
    "note": null
   }

@@ -5,7 +5,7 @@ Generado: 2027-01-02 13:41 UTC
 | Fecha | Partido | 1 | X | 2 | Evolución 1 | xG | Marcador más probable | +2.5 | Ambos marcan | Info |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 02/01 16:15 | Levante – Valencia | 40% | 30% | 29% | ▄▄▄▄▄▄▄ 40→40% = | 1.42–1.26 | 1-1 (13%) | 50% | 55% | 🚑 Manu Sánchez, Nacho Pérez, Mouctar Diakhaby, Arnaut Danjuma, Aliou Dieng, Diego López |
-| 02/01 18:30 | Sociedad – Osasuna | 60% | 23% | 17% | ▅▅▅▅ 53→60% ▲ | 1.93–1.18 | 1-1 (11%) | 60% | 60% | 🚑 Ander Barrenetxea, Jon Moncayola, Enzo Boyomo |
+| 02/01 18:30 | Sociedad – Osasuna | 59% | 23% | 18% | ▅▅▅▅ 53→59% ▲ | 1.88–1.26 | 1-1 (11%) | 61% | 61% | ✅ alineaciones |
 | 02/01 21:00 | Espanol – Barcelona | 7% | 12% | 82% | ▁▁▁▁▁ 11→7% ▼ | 0.94–2.36 | 0-2 (10%) | 64% | 56% | 🚑 Edu Expósito, Gabriel Moscardo, Álex Calatrava, Andreas Christensen, Roony Bardghji, Frenkie de Jong |
 | 03/01 14:00 | Villarreal – Sevilla | 52% | 26% | 23% | ▅▅▅▅ 52→52% = | 2.03–1.20 | 1-1 (10%) | 62% | 61% | 🚑 Alassane Diatta, Nathan Saliba, Tajon Buchanan?, Santi Comesaña, Alfonso González, Peque |
 | 03/01 16:15 | Real Madrid – Getafe | 92% | 6% | 3% | ▇▇▇██ 82→92% ▲ | 2.11–0.51 | 2-0 (16%) | 49% | 36% | 🚑 Thibaut Courtois, Raúl Asencio, Dean Huijsen, Endrick, Trent Alexander-Arnold, Juanmi Jiménez |

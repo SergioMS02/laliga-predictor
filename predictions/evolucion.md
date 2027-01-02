@@ -1,6 +1,6 @@
 # Evolución de las probabilidades
 
-Actualizado: 2027-01-02 13:41 UTC. Umbral de cambio importante: 4 puntos.
+Actualizado: 2027-01-02 16:47 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Levante – Valencia (2027-01-02)
 
@@ -18,13 +18,14 @@ Actualizado: 2027-01-02 13:41 UTC. Umbral de cambio importante: 4 puntos.
 
 ## Sociedad – Osasuna (2027-01-02)
 
-1 ▅▅▅ · X ▂▂▂ · 2 ▂▂▂
+1 ▅▅▅▅ · X ▂▂▂▂ · 2 ▂▂▂▂
 
 | Momento (Madrid) | 1 | X | 2 | Alineación |
 |---|---|---|---|---|
 | 26/12 13:59 | 53% | 25% | 22% |  |
 | 27/12 14:10 | 53% | 25% | 22% |  |
 | 01/01 15:55 | 60% | 23% | 17% |  |
+| 02/01 17:46 | 59% | 23% | 18% | ✅ |
 
 **Cambios importantes**
 
